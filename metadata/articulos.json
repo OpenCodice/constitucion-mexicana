@@ -1653,12 +1653,13 @@
    "etiqueta": "Artículo 117.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1966-10-21",
-   "num_reformas": 3,
+   "ultima_reforma": "1981-04-21",
+   "num_reformas": 4,
    "reformas": [
     "1942-10-24",
     "1946-12-30",
-    "1966-10-21"
+    "1966-10-21",
+    "1981-04-21"
    ],
    "archivo": "articulos/117.md"
   },
