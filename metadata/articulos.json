@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1942-12-30",
+ "version": "1943-01-08",
  "articulos": [
   {
    "clave": "001",
@@ -1053,10 +1053,11 @@
    "etiqueta": "Artículo 82.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1927-01-22",
-   "num_reformas": 1,
+   "ultima_reforma": "1943-01-08",
+   "num_reformas": 2,
    "reformas": [
-    "1927-01-22"
+    "1927-01-22",
+    "1943-01-08"
    ],
    "archivo": "articulos/082.md"
   },
@@ -1486,11 +1487,12 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 2,
+   "ultima_reforma": "1943-01-08",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1933-04-29"
+    "1933-04-29",
+    "1943-01-08"
    ],
    "archivo": "articulos/115.md"
   },
