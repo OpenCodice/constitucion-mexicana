@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1960-12-20",
+ "version": "1960-12-29",
  "articulos": [
   {
    "clave": "001",
@@ -329,8 +329,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1960-01-20",
-   "num_reformas": 8,
+   "ultima_reforma": "1960-12-29",
+   "num_reformas": 9,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -339,7 +339,8 @@
     "1945-04-21",
     "1947-02-12",
     "1948-12-02",
-    "1960-01-20"
+    "1960-01-20",
+    "1960-12-29"
    ],
    "archivo": "articulos/027.md"
   },
