@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1999-07-30",
+ "version": "1999-09-13",
  "articulos": [
   {
    "clave": "001",
@@ -1595,13 +1595,14 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 4,
+   "ultima_reforma": "1999-09-13",
+   "num_reformas": 5,
    "reformas": [
     "1940-09-11",
     "1967-10-25",
     "1992-01-28",
-    "1994-12-31"
+    "1994-12-31",
+    "1999-09-13"
    ],
    "archivo": "articulos/102.md"
   },
