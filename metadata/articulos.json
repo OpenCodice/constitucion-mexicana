@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1938-12-31",
+ "version": "1940-09-11",
  "articulos": [
   {
    "clave": "001",
@@ -1248,10 +1248,11 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1940-09-11",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1940-09-11"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1316,9 +1317,11 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1940-09-11",
+   "num_reformas": 1,
+   "reformas": [
+    "1940-09-11"
+   ],
    "archivo": "articulos/102.md"
   },
   {
