@@ -204,9 +204,11 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 1,
+   "reformas": [
+    "1983-02-03"
+   ],
    "archivo": "articulos/016.md"
   },
   {
@@ -322,9 +324,11 @@
    "etiqueta": "Artículo 25.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 1,
+   "reformas": [
+    "1983-02-03"
+   ],
    "archivo": "articulos/025.md"
   },
   {
@@ -334,9 +338,11 @@
    "etiqueta": "Artículo 26.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 1,
+   "reformas": [
+    "1983-02-03"
+   ],
    "archivo": "articulos/026.md"
   },
   {
@@ -346,8 +352,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1976-02-06",
-   "num_reformas": 13,
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 14,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -361,7 +367,8 @@
     "1961-01-07",
     "1974-10-08",
     "1975-02-06",
-    "1976-02-06"
+    "1976-02-06",
+    "1983-02-03"
    ],
    "archivo": "articulos/027.md"
   },
@@ -372,10 +379,11 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1982-11-17",
-   "num_reformas": 1,
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 2,
    "reformas": [
-    "1982-11-17"
+    "1982-11-17",
+    "1983-02-03"
    ],
    "archivo": "articulos/028.md"
   },
@@ -998,8 +1006,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 31,
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 32,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1031,7 +1039,8 @@
     "1976-02-06",
     "1977-12-06",
     "1982-11-17",
-    "1982-12-28"
+    "1982-12-28",
+    "1983-02-03"
    ],
    "archivo": "articulos/073.md"
   },
