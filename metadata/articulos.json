@@ -1532,9 +1532,11 @@
    "etiqueta": "Artículo 106.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1986-04-07",
+   "num_reformas": 1,
+   "reformas": [
+    "1986-04-07"
+   ],
    "archivo": "articulos/106.md"
   },
   {
@@ -1544,8 +1546,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1979-08-06",
-   "num_reformas": 8,
+   "ultima_reforma": "1986-04-07",
+   "num_reformas": 9,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1554,7 +1556,8 @@
     "1974-03-20",
     "1974-10-08",
     "1975-02-17",
-    "1979-08-06"
+    "1979-08-06",
+    "1986-04-07"
    ],
    "archivo": "articulos/107.md"
   },
