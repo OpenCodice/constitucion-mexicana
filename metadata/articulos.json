@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1963-06-22",
+ "version": "1965-02-23",
  "articulos": [
   {
    "clave": "001",
@@ -218,9 +218,11 @@
    "etiqueta": "Artículo 18.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1965-02-23",
+   "num_reformas": 1,
+   "reformas": [
+    "1965-02-23"
+   ],
    "archivo": "articulos/018.md"
   },
   {
