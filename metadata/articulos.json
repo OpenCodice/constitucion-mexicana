@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1981-04-22",
+ "version": "1982-11-17",
  "articulos": [
   {
    "clave": "001",
@@ -367,9 +367,11 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-11-17",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-11-17"
+   ],
    "archivo": "articulos/028.md"
   },
   {
@@ -991,8 +993,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 29,
+   "ultima_reforma": "1982-11-17",
+   "num_reformas": 30,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1022,7 +1024,8 @@
     "1974-10-08",
     "1975-02-06",
     "1976-02-06",
-    "1977-12-06"
+    "1977-12-06",
+    "1982-11-17"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1731,8 +1734,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1978-12-19",
-   "num_reformas": 16,
+   "ultima_reforma": "1982-11-17",
+   "num_reformas": 17,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -1749,7 +1752,8 @@
     "1975-03-17",
     "1978-01-09",
     "1978-01-13",
-    "1978-12-19"
+    "1978-12-19",
+    "1982-11-17"
    ],
    "archivo": "articulos/123.md"
   },
