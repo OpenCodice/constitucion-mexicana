@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1935-01-18",
+ "version": "1937-12-06",
  "articulos": [
   {
    "clave": "001",
@@ -325,11 +325,12 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1934-03-03",
-   "num_reformas": 2,
+   "ultima_reforma": "1937-12-06",
+   "num_reformas": 3,
    "reformas": [
     "1934-01-10",
-    "1934-03-03"
+    "1934-03-03",
+    "1937-12-06"
    ],
    "archivo": "articulos/027.md"
   },
