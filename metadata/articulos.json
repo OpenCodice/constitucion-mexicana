@@ -1132,10 +1132,11 @@
    "etiqueta": "Artículo 78.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1980-12-29",
-   "num_reformas": 1,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 2,
    "reformas": [
-    "1980-12-29"
+    "1980-12-29",
+    "1987-08-10"
    ],
    "archivo": "articulos/078.md"
   },
