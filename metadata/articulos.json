@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1993-03-05",
+ "version": "1993-03-09",
  "articulos": [
   {
    "clave": "001",
@@ -33,14 +33,15 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1993-03-05",
-   "num_reformas": 5,
+   "ultima_reforma": "1993-03-09",
+   "num_reformas": 6,
    "reformas": [
     "1934-12-13",
     "1946-12-30",
     "1980-06-09",
     "1992-01-28",
-    "1993-03-05"
+    "1993-03-05",
+    "1993-03-09"
    ],
    "archivo": "articulos/003.md"
   },
