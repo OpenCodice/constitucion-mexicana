@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1927-01-22",
+ "version": "1928-01-24",
  "articulos": [
   {
    "clave": "001",
@@ -1010,10 +1010,11 @@
    "etiqueta": "Artículo 83.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1927-01-22",
-   "num_reformas": 1,
+   "ultima_reforma": "1928-01-24",
+   "num_reformas": 2,
    "reformas": [
-    "1927-01-22"
+    "1927-01-22",
+    "1928-01-24"
    ],
    "archivo": "articulos/083.md"
   },
