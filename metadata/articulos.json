@@ -361,9 +361,11 @@
    "etiqueta": "Artículo 30.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1934-01-18",
+   "num_reformas": 1,
+   "reformas": [
+    "1934-01-18"
+   ],
    "archivo": "articulos/030.md"
   },
   {
@@ -445,10 +447,11 @@
    "etiqueta": "Artículo 37.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1917-02-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1934-01-18",
+   "num_reformas": 2,
    "reformas": [
-    "1917-02-06"
+    "1917-02-06",
+    "1934-01-18"
    ],
    "archivo": "articulos/037.md"
   },
@@ -905,15 +908,16 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 6,
+   "ultima_reforma": "1934-01-18",
+   "num_reformas": 7,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
     "1928-08-20",
     "1929-09-06",
     "1933-04-27",
-    "1933-04-29"
+    "1933-04-29",
+    "1934-01-18"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1675,9 +1679,11 @@
    "etiqueta": "Artículo 133.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1934-01-18",
+   "num_reformas": 1,
+   "reformas": [
+    "1934-01-18"
+   ],
    "archivo": "articulos/133.md"
   },
   {
