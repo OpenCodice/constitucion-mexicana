@@ -50,13 +50,14 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1983-02-07",
-   "num_reformas": 4,
+   "ultima_reforma": "1992-01-28",
+   "num_reformas": 5,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
     "1983-02-03",
-    "1983-02-07"
+    "1983-02-07",
+    "1992-01-28"
    ],
    "archivo": "articulos/004.md"
   },
