@@ -356,8 +356,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1983-02-03",
-   "num_reformas": 14,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 15,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -372,7 +372,8 @@
     "1974-10-08",
     "1975-02-06",
     "1976-02-06",
-    "1983-02-03"
+    "1983-02-03",
+    "1987-08-10"
    ],
    "archivo": "articulos/027.md"
   },
