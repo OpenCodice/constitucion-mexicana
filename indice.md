@@ -165,7 +165,7 @@
 - [Artículo 113.](articulos/113.md)
 - [Artículo 114.](articulos/114.md)
 
-## Título Quinto. De los Estados de la Federación
+## Título Quinto. De los Estados de la Federación y del Distrito Federal
 
 - [Artículo 115.](articulos/115.md)
 - [Artículo 116.](articulos/116.md)

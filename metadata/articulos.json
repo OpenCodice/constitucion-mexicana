@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1993-09-03",
+ "version": "1993-10-25",
  "articulos": [
   {
    "clave": "001",
@@ -446,10 +446,11 @@
    "etiqueta": "Artículo 31.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-03-05",
-   "num_reformas": 1,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 2,
    "reformas": [
-    "1993-03-05"
+    "1993-03-05",
+    "1993-10-25"
    ],
    "archivo": "articulos/031.md"
   },
@@ -630,9 +631,11 @@
    "etiqueta": "Artículo 44.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 1,
+   "reformas": [
+    "1993-10-25"
+   ],
    "archivo": "articulos/044.md"
   },
   {
@@ -1055,8 +1058,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-08-20",
-   "num_reformas": 35,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 36,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1092,7 +1095,8 @@
     "1983-02-03",
     "1987-08-10",
     "1990-04-06",
-    "1993-08-20"
+    "1993-08-20",
+    "1993-10-25"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1103,8 +1107,8 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 9,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 10,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
@@ -1114,7 +1118,8 @@
     "1982-12-28",
     "1987-03-17",
     "1987-08-10",
-    "1993-09-03"
+    "1993-09-03",
+    "1993-10-25"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1137,14 +1142,15 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 5,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1944-02-10",
     "1974-10-08",
     "1977-12-06",
-    "1982-12-28"
+    "1982-12-28",
+    "1993-10-25"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1184,8 +1190,8 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 8,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 9,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1194,7 +1200,8 @@
     "1971-07-06",
     "1974-10-08",
     "1985-02-08",
-    "1987-08-10"
+    "1987-08-10",
+    "1993-10-25"
    ],
    "archivo": "articulos/079.md"
   },
@@ -1330,8 +1337,8 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1988-05-11",
-   "num_reformas": 8,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 9,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1340,7 +1347,8 @@
     "1974-10-08",
     "1982-12-28",
     "1987-08-10",
-    "1988-05-11"
+    "1988-05-11",
+    "1993-10-25"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1563,14 +1571,15 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 5,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 6,
    "reformas": [
     "1934-01-18",
     "1946-12-30",
     "1967-10-25",
     "1974-10-08",
-    "1987-08-10"
+    "1987-08-10",
+    "1993-10-25"
    ],
    "archivo": "articulos/104.md"
   },
@@ -1581,10 +1590,11 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1967-10-25",
-   "num_reformas": 1,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 2,
    "reformas": [
-    "1967-10-25"
+    "1967-10-25",
+    "1993-10-25"
    ],
    "archivo": "articulos/105.md"
   },
@@ -1609,8 +1619,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 11,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 12,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1622,7 +1632,8 @@
     "1979-08-06",
     "1986-04-07",
     "1987-08-10",
-    "1993-09-03"
+    "1993-09-03",
+    "1993-10-25"
    ],
    "archivo": "articulos/107.md"
   },
@@ -1801,10 +1812,11 @@
    "etiqueta": "Artículo 119.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 1,
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 2,
    "reformas": [
-    "1993-09-03"
+    "1993-09-03",
+    "1993-10-25"
    ],
    "archivo": "articulos/119.md"
   },
@@ -1839,9 +1851,11 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1993-10-25",
+   "num_reformas": 1,
+   "reformas": [
+    "1993-10-25"
+   ],
    "archivo": "articulos/122.md"
   },
   {
