@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1996-07-03",
+ "version": "1996-08-22",
  "articulos": [
   {
    "clave": "001",
@@ -509,10 +509,11 @@
    "etiqueta": "Artículo 35.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1990-04-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 2,
    "reformas": [
-    "1990-04-06"
+    "1990-04-06",
+    "1996-08-22"
    ],
    "archivo": "articulos/035.md"
   },
@@ -523,10 +524,11 @@
    "etiqueta": "Artículo 36.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1990-04-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 2,
    "reformas": [
-    "1990-04-06"
+    "1990-04-06",
+    "1996-08-22"
    ],
    "archivo": "articulos/036.md"
   },
@@ -588,13 +590,14 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1994-04-19",
-   "num_reformas": 4,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 5,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
     "1993-09-03",
-    "1994-04-19"
+    "1994-04-19",
+    "1996-08-22"
    ],
    "archivo": "articulos/041.md"
   },
@@ -789,15 +792,16 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 6,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 7,
    "reformas": [
     "1963-06-22",
     "1972-02-14",
     "1977-12-06",
     "1986-12-15",
     "1990-04-06",
-    "1993-09-03"
+    "1993-09-03",
+    "1996-08-22"
    ],
    "archivo": "articulos/054.md"
   },
@@ -826,12 +830,13 @@
    "etiqueta": "Artículo 56.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 3,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 4,
    "reformas": [
     "1933-04-29",
     "1986-12-15",
-    "1993-09-03"
+    "1993-09-03",
+    "1996-08-22"
    ],
    "archivo": "articulos/056.md"
   },
@@ -883,14 +888,15 @@
    "etiqueta": "Artículo 60.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 5,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 6,
    "reformas": [
     "1977-12-06",
     "1981-04-22",
     "1986-12-15",
     "1990-04-06",
-    "1993-09-03"
+    "1993-09-03",
+    "1996-08-22"
    ],
    "archivo": "articulos/060.md"
   },
@@ -1066,8 +1072,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1996-07-03",
-   "num_reformas": 38,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 39,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1106,7 +1112,8 @@
     "1993-08-20",
     "1993-10-25",
     "1994-12-31",
-    "1996-07-03"
+    "1996-07-03",
+    "1996-08-22"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1117,8 +1124,8 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-10-25",
-   "num_reformas": 10,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 11,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
@@ -1129,7 +1136,8 @@
     "1987-03-17",
     "1987-08-10",
     "1993-09-03",
-    "1993-10-25"
+    "1993-10-25",
+    "1996-08-22"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1429,8 +1437,8 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 9,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 10,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
@@ -1440,7 +1448,8 @@
     "1967-10-25",
     "1982-12-28",
     "1987-08-10",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1501,14 +1510,15 @@
    "etiqueta": "Artículo 98.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 5,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1951-02-19",
     "1951-03-14",
     "1967-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/098.md"
   },
@@ -1519,11 +1529,12 @@
    "etiqueta": "Artículo 99.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/099.md"
   },
@@ -1551,11 +1562,12 @@
    "etiqueta": "Artículo 101.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 3,
    "reformas": [
     "1987-08-10",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/101.md"
   },
@@ -1617,12 +1629,13 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 3,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 4,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/105.md"
   },
@@ -1674,11 +1687,12 @@
    "etiqueta": "Artículo 108.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 3,
    "reformas": [
     "1982-12-28",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/108.md"
   },
@@ -1703,12 +1717,13 @@
    "etiqueta": "Artículo 110.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 3,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 4,
    "reformas": [
     "1982-12-28",
     "1987-08-10",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/110.md"
   },
@@ -1719,15 +1734,16 @@
    "etiqueta": "Artículo 111.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 6,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 7,
    "reformas": [
     "1928-08-20",
     "1944-09-21",
     "1974-10-08",
     "1982-12-28",
     "1987-08-10",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/111.md"
   },
@@ -1802,11 +1818,12 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 3,
    "reformas": [
     "1987-03-17",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-08-22"
    ],
    "archivo": "articulos/116.md"
   },
@@ -1885,12 +1902,13 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1995-01-03",
-   "num_reformas": 3,
+   "ultima_reforma": "1996-08-22",
+   "num_reformas": 4,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
-    "1995-01-03"
+    "1995-01-03",
+    "1996-08-22"
    ],
    "archivo": "articulos/122.md"
   },
