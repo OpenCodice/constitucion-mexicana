@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1949-02-10",
+ "version": "1951-02-19",
  "articulos": [
   {
    "clave": "001",
@@ -929,8 +929,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1949-02-10",
-   "num_reformas": 18,
+   "ultima_reforma": "1951-02-19",
+   "num_reformas": 19,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -949,7 +949,8 @@
     "1944-09-21",
     "1946-12-30",
     "1947-12-29",
-    "1949-02-10"
+    "1949-02-10",
+    "1951-02-19"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1226,12 +1227,13 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1944-09-21",
-   "num_reformas": 3,
+   "ultima_reforma": "1951-02-19",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
-    "1944-09-21"
+    "1944-09-21",
+    "1951-02-19"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1270,11 +1272,12 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1940-09-11",
-   "num_reformas": 2,
+   "ultima_reforma": "1951-02-19",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1940-09-11"
+    "1940-09-11",
+    "1951-02-19"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1285,10 +1288,11 @@
    "etiqueta": "Artículo 98.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1951-02-19",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1951-02-19"
    ],
    "archivo": "articulos/098.md"
   },
@@ -1404,9 +1408,11 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1951-02-19",
+   "num_reformas": 1,
+   "reformas": [
+    "1951-02-19"
+   ],
    "archivo": "articulos/107.md"
   },
   {
