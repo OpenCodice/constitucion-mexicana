@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1974-10-08",
+ "version": "1974-12-31",
  "articulos": [
   {
    "clave": "001",
@@ -48,9 +48,11 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1974-12-31",
+   "num_reformas": 1,
+   "reformas": [
+    "1974-12-31"
+   ],
    "archivo": "articulos/004.md"
   },
   {
@@ -60,10 +62,11 @@
    "etiqueta": "Artículo 5o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1942-11-17",
-   "num_reformas": 1,
+   "ultima_reforma": "1974-12-31",
+   "num_reformas": 2,
    "reformas": [
-    "1942-11-17"
+    "1942-11-17",
+    "1974-12-31"
    ],
    "archivo": "articulos/005.md"
   },
@@ -381,11 +384,12 @@
    "etiqueta": "Artículo 30.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1969-12-26",
-   "num_reformas": 2,
+   "ultima_reforma": "1974-12-31",
+   "num_reformas": 3,
    "reformas": [
     "1934-01-18",
-    "1969-12-26"
+    "1969-12-26",
+    "1974-12-31"
    ],
    "archivo": "articulos/030.md"
   },
@@ -1683,8 +1687,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 10,
+   "ultima_reforma": "1974-12-31",
+   "num_reformas": 11,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -1695,7 +1699,8 @@
     "1962-11-21",
     "1972-02-14",
     "1972-11-10",
-    "1974-10-08"
+    "1974-10-08",
+    "1974-12-31"
    ],
    "archivo": "articulos/123.md"
   },
