@@ -926,8 +926,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1944-09-21",
-   "num_reformas": 15,
+   "ultima_reforma": "1946-12-30",
+   "num_reformas": 16,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -943,7 +943,8 @@
     "1942-10-24",
     "1942-11-18",
     "1944-02-10",
-    "1944-09-21"
+    "1944-09-21",
+    "1946-12-30"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1525,10 +1526,11 @@
    "etiqueta": "Artículo 117.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1942-10-24",
-   "num_reformas": 1,
+   "ultima_reforma": "1946-12-30",
+   "num_reformas": 2,
    "reformas": [
-    "1942-10-24"
+    "1942-10-24",
+    "1946-12-30"
    ],
    "archivo": "articulos/117.md"
   },
