@@ -33,10 +33,11 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1934-12-13",
-   "num_reformas": 1,
+   "ultima_reforma": "1946-12-30",
+   "num_reformas": 2,
    "reformas": [
-    "1934-12-13"
+    "1934-12-13",
+    "1946-12-30"
    ],
    "archivo": "articulos/003.md"
   },
