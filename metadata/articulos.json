@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1952-01-16",
+ "version": "1953-10-17",
  "articulos": [
   {
    "clave": "001",
@@ -426,9 +426,11 @@
    "etiqueta": "Artículo 34.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1953-10-17",
+   "num_reformas": 1,
+   "reformas": [
+    "1953-10-17"
+   ],
    "archivo": "articulos/034.md"
   },
   {
@@ -1517,13 +1519,14 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1947-02-12",
-   "num_reformas": 4,
+   "ultima_reforma": "1953-10-17",
+   "num_reformas": 5,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
     "1943-01-08",
-    "1947-02-12"
+    "1947-02-12",
+    "1953-10-17"
    ],
    "archivo": "articulos/115.md"
   },
