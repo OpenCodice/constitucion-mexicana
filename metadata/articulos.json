@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1980-12-29",
+ "version": "1981-04-21",
  "articulos": [
   {
    "clave": "001",
@@ -379,9 +379,11 @@
    "etiqueta": "Artículo 29.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1981-04-21",
+   "num_reformas": 1,
+   "reformas": [
+    "1981-04-21"
+   ],
    "archivo": "articulos/029.md"
   },
   {
@@ -1263,9 +1265,11 @@
    "etiqueta": "Artículo 90.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1981-04-21",
+   "num_reformas": 1,
+   "reformas": [
+    "1981-04-21"
+   ],
    "archivo": "articulos/090.md"
   },
   {
@@ -1287,9 +1291,11 @@
    "etiqueta": "Artículo 92.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1981-04-21",
+   "num_reformas": 1,
+   "reformas": [
+    "1981-04-21"
+   ],
    "archivo": "articulos/092.md"
   },
   {
