@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1972-02-14",
+ "version": "1972-11-10",
  "articulos": [
   {
    "clave": "001",
@@ -1666,8 +1666,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1972-02-14",
-   "num_reformas": 8,
+   "ultima_reforma": "1972-11-10",
+   "num_reformas": 9,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -1676,7 +1676,8 @@
     "1960-12-05",
     "1961-11-27",
     "1962-11-21",
-    "1972-02-14"
+    "1972-02-14",
+    "1972-11-10"
    ],
    "archivo": "articulos/123.md"
   },
