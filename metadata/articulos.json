@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1935-01-16",
+ "version": "1935-01-18",
  "articulos": [
   {
    "clave": "001",
@@ -916,8 +916,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1934-12-15",
-   "num_reformas": 9,
+   "ultima_reforma": "1935-01-18",
+   "num_reformas": 10,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -927,7 +927,8 @@
     "1933-04-29",
     "1934-01-18",
     "1934-12-13",
-    "1934-12-15"
+    "1934-12-15",
+    "1935-01-18"
    ],
    "archivo": "articulos/073.md"
   },
