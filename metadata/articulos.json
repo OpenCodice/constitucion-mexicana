@@ -1080,8 +1080,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 39,
+   "ultima_reforma": "1999-06-28",
+   "num_reformas": 40,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1121,7 +1121,8 @@
     "1993-10-25",
     "1994-12-31",
     "1996-07-03",
-    "1996-08-22"
+    "1996-08-22",
+    "1999-06-28"
    ],
    "archivo": "articulos/073.md"
   },
