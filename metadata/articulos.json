@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1933-04-27",
+ "version": "1933-04-29",
  "articulos": [
   {
    "clave": "001",
@@ -619,9 +619,11 @@
    "etiqueta": "Artículo 51.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 1,
+   "reformas": [
+    "1933-04-29"
+   ],
    "archivo": "articulos/051.md"
   },
   {
@@ -669,9 +671,11 @@
    "etiqueta": "Artículo 55.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 1,
+   "reformas": [
+    "1933-04-29"
+   ],
    "archivo": "articulos/055.md"
   },
   {
@@ -681,9 +685,11 @@
    "etiqueta": "Artículo 56.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 1,
+   "reformas": [
+    "1933-04-29"
+   ],
    "archivo": "articulos/056.md"
   },
   {
@@ -705,9 +711,11 @@
    "etiqueta": "Artículo 58.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 1,
+   "reformas": [
+    "1933-04-29"
+   ],
    "archivo": "articulos/058.md"
   },
   {
@@ -717,9 +725,11 @@
    "etiqueta": "Artículo 59.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 1,
+   "reformas": [
+    "1933-04-29"
+   ],
    "archivo": "articulos/059.md"
   },
   {
@@ -891,14 +901,15 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-27",
-   "num_reformas": 5,
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 6,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
     "1928-08-20",
     "1929-09-06",
-    "1933-04-27"
+    "1933-04-27",
+    "1933-04-29"
    ],
    "archivo": "articulos/073.md"
   },
@@ -973,11 +984,12 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 2,
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 3,
    "reformas": [
     "1923-11-24",
-    "1928-08-20"
+    "1928-08-20",
+    "1933-04-29"
    ],
    "archivo": "articulos/079.md"
   },
@@ -1026,11 +1038,12 @@
    "etiqueta": "Artículo 83.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1928-01-24",
-   "num_reformas": 2,
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 3,
    "reformas": [
     "1927-01-22",
-    "1928-01-24"
+    "1928-01-24",
+    "1933-04-29"
    ],
    "archivo": "articulos/083.md"
   },
@@ -1041,10 +1054,11 @@
    "etiqueta": "Artículo 84.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1923-11-24",
-   "num_reformas": 1,
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 2,
    "reformas": [
-    "1923-11-24"
+    "1923-11-24",
+    "1933-04-29"
    ],
    "archivo": "articulos/084.md"
   },
@@ -1055,10 +1069,11 @@
    "etiqueta": "Artículo 85.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1917-02-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 2,
    "reformas": [
-    "1917-02-06"
+    "1917-02-06",
+    "1933-04-29"
    ],
    "archivo": "articulos/085.md"
   },
@@ -1434,10 +1449,11 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1933-04-29",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1933-04-29"
    ],
    "archivo": "articulos/115.md"
   },
