@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1990-04-06",
+ "version": "1990-06-27",
  "articulos": [
   {
    "clave": "001",
@@ -385,11 +385,12 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1983-02-03",
-   "num_reformas": 2,
+   "ultima_reforma": "1990-06-27",
+   "num_reformas": 3,
    "reformas": [
     "1982-11-17",
-    "1983-02-03"
+    "1983-02-03",
+    "1990-06-27"
    ],
    "archivo": "articulos/028.md"
   },
@@ -1818,8 +1819,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1986-12-23",
-   "num_reformas": 18,
+   "ultima_reforma": "1990-06-27",
+   "num_reformas": 19,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -1838,7 +1839,8 @@
     "1978-01-13",
     "1978-12-19",
     "1982-11-17",
-    "1986-12-23"
+    "1986-12-23",
+    "1990-06-27"
    ],
    "archivo": "articulos/123.md"
   },
