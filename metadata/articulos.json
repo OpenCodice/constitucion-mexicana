@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1934-03-22",
+ "version": "1934-12-13",
  "articulos": [
   {
    "clave": "001",
@@ -33,9 +33,11 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1934-12-13",
+   "num_reformas": 1,
+   "reformas": [
+    "1934-12-13"
+   ],
    "archivo": "articulos/003.md"
   },
   {
@@ -910,8 +912,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1934-01-18",
-   "num_reformas": 7,
+   "ultima_reforma": "1934-12-13",
+   "num_reformas": 8,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -919,7 +921,8 @@
     "1929-09-06",
     "1933-04-27",
     "1933-04-29",
-    "1934-01-18"
+    "1934-01-18",
+    "1934-12-13"
    ],
    "archivo": "articulos/073.md"
   },
