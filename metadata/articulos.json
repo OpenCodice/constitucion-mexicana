@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1999-02-26",
+ "version": "1999-03-08",
  "articulos": [
   {
    "clave": "001",
@@ -211,12 +211,13 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1996-07-03",
-   "num_reformas": 3,
+   "ultima_reforma": "1999-03-08",
+   "num_reformas": 4,
    "reformas": [
     "1983-02-03",
     "1993-09-03",
-    "1996-07-03"
+    "1996-07-03",
+    "1999-03-08"
    ],
    "archivo": "articulos/016.md"
   },
@@ -256,10 +257,11 @@
    "etiqueta": "Artículo 19.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 1,
+   "ultima_reforma": "1999-03-08",
+   "num_reformas": 2,
    "reformas": [
-    "1993-09-03"
+    "1993-09-03",
+    "1999-03-08"
    ],
    "archivo": "articulos/019.md"
   },
@@ -304,11 +306,12 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1996-07-03",
-   "num_reformas": 2,
+   "ultima_reforma": "1999-03-08",
+   "num_reformas": 3,
    "reformas": [
     "1982-12-28",
-    "1996-07-03"
+    "1996-07-03",
+    "1999-03-08"
    ],
    "archivo": "articulos/022.md"
   },
@@ -1922,8 +1925,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 21,
+   "ultima_reforma": "1999-03-08",
+   "num_reformas": 22,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -1945,7 +1948,8 @@
     "1986-12-23",
     "1990-06-27",
     "1993-08-20",
-    "1994-12-31"
+    "1994-12-31",
+    "1999-03-08"
    ],
    "archivo": "articulos/123.md"
   },
