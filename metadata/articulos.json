@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1962-11-21",
+ "version": "1963-06-22",
  "articulos": [
   {
    "clave": "001",
@@ -700,9 +700,11 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1963-06-22",
+   "num_reformas": 1,
+   "reformas": [
+    "1963-06-22"
+   ],
    "archivo": "articulos/054.md"
   },
   {
@@ -816,9 +818,11 @@
    "etiqueta": "Artículo 63.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1963-06-22",
+   "num_reformas": 1,
+   "reformas": [
+    "1963-06-22"
+   ],
    "archivo": "articulos/063.md"
   },
   {
