@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1928-08-20",
+ "version": "1929-09-06",
  "articulos": [
   {
    "clave": "001",
@@ -885,12 +885,13 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 3,
+   "ultima_reforma": "1929-09-06",
+   "num_reformas": 4,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
-    "1928-08-20"
+    "1928-08-20",
+    "1929-09-06"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1524,9 +1525,11 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1929-09-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1929-09-06"
+   ],
    "archivo": "articulos/123.md"
   },
   {
