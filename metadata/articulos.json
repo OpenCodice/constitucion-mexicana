@@ -1689,8 +1689,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1974-12-31",
-   "num_reformas": 11,
+   "ultima_reforma": "1975-02-06",
+   "num_reformas": 12,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -1702,7 +1702,8 @@
     "1972-02-14",
     "1972-11-10",
     "1974-10-08",
-    "1974-12-31"
+    "1974-12-31",
+    "1975-02-06"
    ],
    "archivo": "articulos/123.md"
   },
