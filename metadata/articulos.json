@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2000-04-07",
+ "version": "2000-04-12",
  "articulos": [
   {
    "clave": "001",
@@ -52,8 +52,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2000-04-07",
-   "num_reformas": 7,
+   "ultima_reforma": "2000-04-12",
+   "num_reformas": 8,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -61,7 +61,8 @@
     "1983-02-07",
     "1992-01-28",
     "1999-06-28",
-    "2000-04-07"
+    "2000-04-07",
+    "2000-04-12"
    ],
    "archivo": "articulos/004.md"
   },
