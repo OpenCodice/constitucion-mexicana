@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1928-01-24",
+ "version": "1928-08-20",
  "articulos": [
   {
    "clave": "001",
@@ -883,11 +883,12 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1921-07-08",
-   "num_reformas": 2,
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 3,
    "reformas": [
     "1917-02-06",
-    "1921-07-08"
+    "1921-07-08",
+    "1928-08-20"
    ],
    "archivo": "articulos/073.md"
   },
@@ -898,9 +899,11 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/074.md"
   },
   {
@@ -922,9 +925,11 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/076.md"
   },
   {
@@ -958,10 +963,11 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1923-11-24",
-   "num_reformas": 1,
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 2,
    "reformas": [
-    "1923-11-24"
+    "1923-11-24",
+    "1928-08-20"
    ],
    "archivo": "articulos/079.md"
   },
@@ -1089,10 +1095,11 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1923-11-24",
-   "num_reformas": 1,
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 2,
    "reformas": [
-    "1923-11-24"
+    "1923-11-24",
+    "1928-08-20"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1151,9 +1158,11 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/094.md"
   },
   {
@@ -1175,9 +1184,11 @@
    "etiqueta": "Artículo 96.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/096.md"
   },
   {
@@ -1187,9 +1198,11 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/097.md"
   },
   {
@@ -1199,9 +1212,11 @@
    "etiqueta": "Artículo 98.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/098.md"
   },
   {
@@ -1211,9 +1226,11 @@
    "etiqueta": "Artículo 99.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/099.md"
   },
   {
@@ -1223,9 +1240,11 @@
    "etiqueta": "Artículo 100.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/100.md"
   },
   {
@@ -1355,9 +1374,11 @@
    "etiqueta": "Artículo 111.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/111.md"
   },
   {
