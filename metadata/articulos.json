@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1999-09-13",
+ "version": "1999-12-23",
  "articulos": [
   {
    "clave": "001",
@@ -1815,8 +1815,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1987-03-17",
-   "num_reformas": 9,
+   "ultima_reforma": "1999-12-23",
+   "num_reformas": 10,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -1826,7 +1826,8 @@
     "1976-02-06",
     "1977-12-06",
     "1983-02-03",
-    "1987-03-17"
+    "1987-03-17",
+    "1999-12-23"
    ],
    "archivo": "articulos/115.md"
   },
