@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1942-10-24",
+ "version": "1942-11-17",
  "articulos": [
   {
    "clave": "001",
@@ -59,9 +59,11 @@
    "etiqueta": "Artículo 5o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1942-11-17",
+   "num_reformas": 1,
+   "reformas": [
+    "1942-11-17"
+   ],
    "archivo": "articulos/005.md"
   },
   {
