@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1929-09-06",
+ "version": "1931-02-07",
  "articulos": [
   {
    "clave": "001",
@@ -517,9 +517,11 @@
    "etiqueta": "Artículo 43.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1931-02-07",
+   "num_reformas": 1,
+   "reformas": [
+    "1931-02-07"
+   ],
    "archivo": "articulos/043.md"
   },
   {
@@ -541,9 +543,11 @@
    "etiqueta": "Artículo 45.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1931-02-07",
+   "num_reformas": 1,
+   "reformas": [
+    "1931-02-07"
+   ],
    "archivo": "articulos/045.md"
   },
   {
