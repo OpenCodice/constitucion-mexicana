@@ -1323,9 +1323,11 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1934-01-18",
+   "num_reformas": 1,
+   "reformas": [
+    "1934-01-18"
+   ],
    "archivo": "articulos/104.md"
   },
   {
