@@ -1659,8 +1659,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 7,
+   "ultima_reforma": "1983-02-03",
+   "num_reformas": 8,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -1668,7 +1668,8 @@
     "1947-02-12",
     "1953-10-17",
     "1976-02-06",
-    "1977-12-06"
+    "1977-12-06",
+    "1983-02-03"
    ],
    "archivo": "articulos/115.md"
   },
