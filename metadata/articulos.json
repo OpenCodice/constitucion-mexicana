@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1966-01-13",
+ "version": "1966-10-21",
  "articulos": [
   {
    "clave": "001",
@@ -948,8 +948,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1966-01-13",
-   "num_reformas": 21,
+   "ultima_reforma": "1966-10-21",
+   "num_reformas": 22,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -971,7 +971,8 @@
     "1949-02-10",
     "1951-02-19",
     "1951-03-14",
-    "1966-01-13"
+    "1966-01-13",
+    "1966-10-21"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1184,12 +1185,13 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1944-02-10",
-   "num_reformas": 3,
+   "ultima_reforma": "1966-10-21",
+   "num_reformas": 4,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
-    "1944-02-10"
+    "1944-02-10",
+    "1966-10-21"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1564,11 +1566,12 @@
    "etiqueta": "Artículo 117.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1946-12-30",
-   "num_reformas": 2,
+   "ultima_reforma": "1966-10-21",
+   "num_reformas": 3,
    "reformas": [
     "1942-10-24",
-    "1946-12-30"
+    "1946-12-30",
+    "1966-10-21"
    ],
    "archivo": "articulos/117.md"
   },
