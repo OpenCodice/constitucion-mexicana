@@ -1514,11 +1514,12 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1967-10-25",
-   "num_reformas": 2,
+   "ultima_reforma": "1992-01-28",
+   "num_reformas": 3,
    "reformas": [
     "1940-09-11",
-    "1967-10-25"
+    "1967-10-25",
+    "1992-01-28"
    ],
    "archivo": "articulos/102.md"
   },
