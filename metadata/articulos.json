@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1993-03-09",
+ "version": "1993-08-20",
  "articulos": [
   {
    "clave": "001",
@@ -1214,12 +1214,13 @@
    "etiqueta": "Artículo 82.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 3,
+   "ultima_reforma": "1993-08-20",
+   "num_reformas": 4,
    "reformas": [
     "1927-01-22",
     "1943-01-08",
-    "1974-10-08"
+    "1974-10-08",
+    "1993-08-20"
    ],
    "archivo": "articulos/082.md"
   },
