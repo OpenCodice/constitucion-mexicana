@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1967-10-24",
+ "version": "1967-10-25",
  "articulos": [
   {
    "clave": "001",
@@ -1255,14 +1255,15 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-03-14",
-   "num_reformas": 5,
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
     "1944-09-21",
     "1951-02-19",
-    "1951-03-14"
+    "1951-03-14",
+    "1967-10-25"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1317,12 +1318,13 @@
    "etiqueta": "Artículo 98.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-03-14",
-   "num_reformas": 3,
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1951-02-19",
-    "1951-03-14"
+    "1951-03-14",
+    "1967-10-25"
    ],
    "archivo": "articulos/098.md"
   },
@@ -1347,10 +1349,11 @@
    "etiqueta": "Artículo 100.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1967-10-25"
    ],
    "archivo": "articulos/100.md"
   },
@@ -1373,10 +1376,11 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1940-09-11",
-   "num_reformas": 1,
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 2,
    "reformas": [
-    "1940-09-11"
+    "1940-09-11",
+    "1967-10-25"
    ],
    "archivo": "articulos/102.md"
   },
@@ -1399,11 +1403,12 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1946-12-30",
-   "num_reformas": 2,
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 3,
    "reformas": [
     "1934-01-18",
-    "1946-12-30"
+    "1946-12-30",
+    "1967-10-25"
    ],
    "archivo": "articulos/104.md"
   },
@@ -1414,9 +1419,11 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 1,
+   "reformas": [
+    "1967-10-25"
+   ],
    "archivo": "articulos/105.md"
   },
   {
@@ -1438,12 +1445,13 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1962-11-02",
-   "num_reformas": 3,
+   "ultima_reforma": "1967-10-25",
+   "num_reformas": 4,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
-    "1962-11-02"
+    "1962-11-02",
+    "1967-10-25"
    ],
    "archivo": "articulos/107.md"
   },
