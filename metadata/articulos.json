@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1969-12-22",
+ "version": "1969-12-26",
  "articulos": [
   {
    "clave": "001",
@@ -378,10 +378,11 @@
    "etiqueta": "Artículo 30.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1934-01-18",
-   "num_reformas": 1,
+   "ultima_reforma": "1969-12-26",
+   "num_reformas": 2,
    "reformas": [
-    "1934-01-18"
+    "1934-01-18",
+    "1969-12-26"
    ],
    "archivo": "articulos/030.md"
   },
