@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1996-08-22",
+ "version": "1997-03-20",
  "articulos": [
   {
    "clave": "001",
@@ -436,12 +436,13 @@
    "etiqueta": "Artículo 30.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-12-31",
-   "num_reformas": 3,
+   "ultima_reforma": "1997-03-20",
+   "num_reformas": 4,
    "reformas": [
     "1934-01-18",
     "1969-12-26",
-    "1974-12-31"
+    "1974-12-31",
+    "1997-03-20"
    ],
    "archivo": "articulos/030.md"
   },
@@ -467,11 +468,12 @@
    "etiqueta": "Artículo 32.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1944-02-10",
-   "num_reformas": 2,
+   "ultima_reforma": "1997-03-20",
+   "num_reformas": 3,
    "reformas": [
     "1934-12-15",
-    "1944-02-10"
+    "1944-02-10",
+    "1997-03-20"
    ],
    "archivo": "articulos/032.md"
   },
@@ -539,11 +541,12 @@
    "etiqueta": "Artículo 37.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1934-01-18",
-   "num_reformas": 2,
+   "ultima_reforma": "1997-03-20",
+   "num_reformas": 3,
    "reformas": [
     "1917-02-06",
-    "1934-01-18"
+    "1934-01-18",
+    "1997-03-20"
    ],
    "archivo": "articulos/037.md"
   },
