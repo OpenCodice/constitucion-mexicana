@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1947-02-12",
+ "version": "1947-12-29",
  "articulos": [
   {
    "clave": "001",
@@ -927,8 +927,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1946-12-30",
-   "num_reformas": 16,
+   "ultima_reforma": "1947-12-29",
+   "num_reformas": 17,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -945,7 +945,8 @@
     "1942-11-18",
     "1944-02-10",
     "1944-09-21",
-    "1946-12-30"
+    "1946-12-30",
+    "1947-12-29"
    ],
    "archivo": "articulos/073.md"
   },
