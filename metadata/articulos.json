@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1947-12-29",
+ "version": "1948-12-02",
  "articulos": [
   {
    "clave": "001",
@@ -242,10 +242,11 @@
    "etiqueta": "Artículo 20.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1917-02-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1948-12-02",
+   "num_reformas": 2,
    "reformas": [
-    "1917-02-06"
+    "1917-02-06",
+    "1948-12-02"
    ],
    "archivo": "articulos/020.md"
   },
