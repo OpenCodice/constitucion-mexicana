@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1993-08-20",
+ "version": "1993-08-23",
  "articulos": [
   {
    "clave": "001",
@@ -394,13 +394,14 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1993-08-20",
-   "num_reformas": 4,
+   "ultima_reforma": "1993-08-23",
+   "num_reformas": 5,
    "reformas": [
     "1982-11-17",
     "1983-02-03",
     "1990-06-27",
-    "1993-08-20"
+    "1993-08-20",
+    "1993-08-23"
    ],
    "archivo": "articulos/028.md"
   },
