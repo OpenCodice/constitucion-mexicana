@@ -211,10 +211,11 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1983-02-03",
-   "num_reformas": 1,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 2,
    "reformas": [
-    "1983-02-03"
+    "1983-02-03",
+    "1993-09-03"
    ],
    "archivo": "articulos/016.md"
   },
@@ -254,9 +255,11 @@
    "etiqueta": "Artículo 19.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 1,
+   "reformas": [
+    "1993-09-03"
+   ],
    "archivo": "articulos/019.md"
   },
   {
@@ -266,12 +269,13 @@
    "etiqueta": "Artículo 20.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1985-01-14",
-   "num_reformas": 3,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 4,
    "reformas": [
     "1917-02-06",
     "1948-12-02",
-    "1985-01-14"
+    "1985-01-14",
+    "1993-09-03"
    ],
    "archivo": "articulos/020.md"
   },
@@ -1605,8 +1609,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 10,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 11,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1617,7 +1621,8 @@
     "1975-02-17",
     "1979-08-06",
     "1986-04-07",
-    "1987-08-10"
+    "1987-08-10",
+    "1993-09-03"
    ],
    "archivo": "articulos/107.md"
   },
@@ -1796,9 +1801,11 @@
    "etiqueta": "Artículo 119.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 1,
+   "reformas": [
+    "1993-09-03"
+   ],
    "archivo": "articulos/119.md"
   },
   {
