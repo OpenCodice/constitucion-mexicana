@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1923-11-24",
+ "version": "1927-01-22",
  "articulos": [
   {
    "clave": "001",
@@ -996,9 +996,11 @@
    "etiqueta": "Artículo 82.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1927-01-22",
+   "num_reformas": 1,
+   "reformas": [
+    "1927-01-22"
+   ],
    "archivo": "articulos/082.md"
   },
   {
@@ -1008,9 +1010,11 @@
    "etiqueta": "Artículo 83.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1927-01-22",
+   "num_reformas": 1,
+   "reformas": [
+    "1927-01-22"
+   ],
    "archivo": "articulos/083.md"
   },
   {
