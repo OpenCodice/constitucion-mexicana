@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1987-03-17",
+ "version": "1987-08-10",
  "articulos": [
   {
    "clave": "001",
@@ -1021,8 +1021,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1983-02-03",
-   "num_reformas": 32,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 33,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1055,7 +1055,8 @@
     "1977-12-06",
     "1982-11-17",
     "1982-12-28",
-    "1983-02-03"
+    "1983-02-03",
+    "1987-08-10"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1362,8 +1363,8 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 7,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 8,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
@@ -1371,7 +1372,8 @@
     "1951-02-19",
     "1951-03-14",
     "1967-10-25",
-    "1982-12-28"
+    "1982-12-28",
+    "1987-08-10"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1410,14 +1412,15 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 5,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1940-09-11",
     "1951-02-19",
     "1977-12-06",
-    "1982-12-28"
+    "1982-12-28",
+    "1987-08-10"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1474,9 +1477,11 @@
    "etiqueta": "Artículo 101.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 1,
+   "reformas": [
+    "1987-08-10"
+   ],
    "archivo": "articulos/101.md"
   },
   {
@@ -1513,13 +1518,14 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 4,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 5,
    "reformas": [
     "1934-01-18",
     "1946-12-30",
     "1967-10-25",
-    "1974-10-08"
+    "1974-10-08",
+    "1987-08-10"
    ],
    "archivo": "articulos/104.md"
   },
@@ -1558,8 +1564,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1986-04-07",
-   "num_reformas": 9,
+   "ultima_reforma": "1987-08-10",
+   "num_reformas": 10,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1569,7 +1575,8 @@
     "1974-10-08",
     "1975-02-17",
     "1979-08-06",
-    "1986-04-07"
+    "1986-04-07",
+    "1987-08-10"
    ],
    "archivo": "articulos/107.md"
   },
