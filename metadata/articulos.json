@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1981-04-21",
+ "version": "1981-04-22",
  "articulos": [
   {
    "clave": "001",
@@ -818,10 +818,11 @@
    "etiqueta": "Artículo 60.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1981-04-22",
+   "num_reformas": 2,
    "reformas": [
-    "1977-12-06"
+    "1977-12-06",
+    "1981-04-22"
    ],
    "archivo": "articulos/060.md"
   },
