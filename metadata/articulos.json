@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1980-03-18",
+ "version": "1980-06-09",
  "articulos": [
   {
    "clave": "001",
@@ -33,11 +33,12 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1946-12-30",
-   "num_reformas": 2,
+   "ultima_reforma": "1980-06-09",
+   "num_reformas": 3,
    "reformas": [
     "1934-12-13",
-    "1946-12-30"
+    "1946-12-30",
+    "1980-06-09"
    ],
    "archivo": "articulos/003.md"
   },
