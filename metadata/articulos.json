@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1951-02-19",
+ "version": "1951-03-14",
  "articulos": [
   {
    "clave": "001",
@@ -929,8 +929,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1951-02-19",
-   "num_reformas": 19,
+   "ultima_reforma": "1951-03-14",
+   "num_reformas": 20,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -950,7 +950,8 @@
     "1946-12-30",
     "1947-12-29",
     "1949-02-10",
-    "1951-02-19"
+    "1951-02-19",
+    "1951-03-14"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1227,13 +1228,14 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-02-19",
-   "num_reformas": 4,
+   "ultima_reforma": "1951-03-14",
+   "num_reformas": 5,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
     "1944-09-21",
-    "1951-02-19"
+    "1951-02-19",
+    "1951-03-14"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1288,11 +1290,12 @@
    "etiqueta": "Artículo 98.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-02-19",
-   "num_reformas": 2,
+   "ultima_reforma": "1951-03-14",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1951-02-19"
+    "1951-02-19",
+    "1951-03-14"
    ],
    "archivo": "articulos/098.md"
   },
@@ -1408,10 +1411,11 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-02-19",
-   "num_reformas": 1,
+   "ultima_reforma": "1951-03-14",
+   "num_reformas": 2,
    "reformas": [
-    "1951-02-19"
+    "1951-02-19",
+    "1951-03-14"
    ],
    "archivo": "articulos/107.md"
   },
