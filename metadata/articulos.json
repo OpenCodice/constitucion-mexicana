@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2003-09-29",
+ "version": "2003-10-29",
  "articulos": [
   {
    "clave": "001",
@@ -953,11 +953,12 @@
    "etiqueta": "Artículo 63.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 2,
+   "ultima_reforma": "2003-10-29",
+   "num_reformas": 3,
    "reformas": [
     "1963-06-22",
-    "1993-09-03"
+    "1993-09-03",
+    "2003-10-29"
    ],
    "archivo": "articulos/063.md"
   },
@@ -1205,10 +1206,11 @@
    "etiqueta": "Artículo 77.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1986-12-15",
-   "num_reformas": 1,
+   "ultima_reforma": "2003-10-29",
+   "num_reformas": 2,
    "reformas": [
-    "1986-12-15"
+    "1986-12-15",
+    "2003-10-29"
    ],
    "archivo": "articulos/077.md"
   },
