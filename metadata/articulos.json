@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1985-01-14",
+ "version": "1985-02-08",
  "articulos": [
   {
    "clave": "001",
@@ -1128,15 +1128,16 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 6,
+   "ultima_reforma": "1985-02-08",
+   "num_reformas": 7,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
     "1933-04-29",
     "1966-10-21",
     "1971-07-06",
-    "1974-10-08"
+    "1974-10-08",
+    "1985-02-08"
    ],
    "archivo": "articulos/079.md"
   },
