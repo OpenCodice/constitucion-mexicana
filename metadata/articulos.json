@@ -577,11 +577,12 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1990-04-06",
-   "num_reformas": 2,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 3,
    "reformas": [
     "1977-12-06",
-    "1990-04-06"
+    "1990-04-06",
+    "1993-09-03"
    ],
    "archivo": "articulos/041.md"
   },
@@ -774,14 +775,15 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1990-04-06",
-   "num_reformas": 5,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 6,
    "reformas": [
     "1963-06-22",
     "1972-02-14",
     "1977-12-06",
     "1986-12-15",
-    "1990-04-06"
+    "1990-04-06",
+    "1993-09-03"
    ],
    "archivo": "articulos/054.md"
   },
@@ -809,11 +811,12 @@
    "etiqueta": "Artículo 56.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1986-12-15",
-   "num_reformas": 2,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 3,
    "reformas": [
     "1933-04-29",
-    "1986-12-15"
+    "1986-12-15",
+    "1993-09-03"
    ],
    "archivo": "articulos/056.md"
   },
@@ -865,13 +868,14 @@
    "etiqueta": "Artículo 60.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1990-04-06",
-   "num_reformas": 4,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 5,
    "reformas": [
     "1977-12-06",
     "1981-04-22",
     "1986-12-15",
-    "1990-04-06"
+    "1990-04-06",
+    "1993-09-03"
    ],
    "archivo": "articulos/060.md"
   },
@@ -908,10 +912,11 @@
    "etiqueta": "Artículo 63.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1963-06-22",
-   "num_reformas": 1,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 2,
    "reformas": [
-    "1963-06-22"
+    "1963-06-22",
+    "1993-09-03"
    ],
    "archivo": "articulos/063.md"
   },
@@ -1094,8 +1099,8 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 8,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 9,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
@@ -1104,7 +1109,8 @@
     "1982-11-17",
     "1982-12-28",
     "1987-03-17",
-    "1987-08-10"
+    "1987-08-10",
+    "1993-09-03"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1495,11 +1501,12 @@
    "etiqueta": "Artículo 100.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1967-10-25",
-   "num_reformas": 2,
+   "ultima_reforma": "1993-09-03",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1967-10-25"
+    "1967-10-25",
+    "1993-09-03"
    ],
    "archivo": "articulos/100.md"
   },
