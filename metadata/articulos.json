@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1946-12-30",
+ "version": "1947-02-12",
  "articulos": [
   {
    "clave": "001",
@@ -328,14 +328,15 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1945-04-21",
-   "num_reformas": 5,
+   "ultima_reforma": "1947-02-12",
+   "num_reformas": 6,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
     "1937-12-06",
     "1940-11-09",
-    "1945-04-21"
+    "1945-04-21",
+    "1947-02-12"
    ],
    "archivo": "articulos/027.md"
   },
