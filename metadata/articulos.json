@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1966-10-21",
+ "version": "1966-10-22",
  "articulos": [
   {
    "clave": "001",
@@ -948,8 +948,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1966-10-21",
-   "num_reformas": 22,
+   "ultima_reforma": "1966-10-22",
+   "num_reformas": 23,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -972,7 +972,8 @@
     "1951-02-19",
     "1951-03-14",
     "1966-01-13",
-    "1966-10-21"
+    "1966-10-21",
+    "1966-10-22"
    ],
    "archivo": "articulos/073.md"
   },
