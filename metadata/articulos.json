@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1994-12-31",
+ "version": "1995-01-03",
  "articulos": [
   {
    "clave": "001",
@@ -1879,11 +1879,12 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1995-01-03",
+   "num_reformas": 3,
    "reformas": [
     "1993-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "1995-01-03"
    ],
    "archivo": "articulos/122.md"
   },
