@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1980-06-09",
+ "version": "1980-12-29",
  "articulos": [
   {
    "clave": "001",
@@ -1088,9 +1088,11 @@
    "etiqueta": "Artículo 78.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1980-12-29",
+   "num_reformas": 1,
+   "reformas": [
+    "1980-12-29"
+   ],
    "archivo": "articulos/078.md"
   },
   {
