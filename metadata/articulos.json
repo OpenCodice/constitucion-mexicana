@@ -390,9 +390,11 @@
    "etiqueta": "Artículo 32.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1934-12-15",
+   "num_reformas": 1,
+   "reformas": [
+    "1934-12-15"
+   ],
    "archivo": "articulos/032.md"
   },
   {
