@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1943-01-08",
+ "version": "1944-02-10",
  "articulos": [
   {
    "clave": "001",
@@ -394,10 +394,11 @@
    "etiqueta": "Artículo 32.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1934-12-15",
-   "num_reformas": 1,
+   "ultima_reforma": "1944-02-10",
+   "num_reformas": 2,
    "reformas": [
-    "1934-12-15"
+    "1934-12-15",
+    "1944-02-10"
    ],
    "archivo": "articulos/032.md"
   },
@@ -923,8 +924,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1942-11-18",
-   "num_reformas": 13,
+   "ultima_reforma": "1944-02-10",
+   "num_reformas": 14,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -938,7 +939,8 @@
     "1935-01-18",
     "1940-12-14",
     "1942-10-24",
-    "1942-11-18"
+    "1942-11-18",
+    "1944-02-10"
    ],
    "archivo": "articulos/073.md"
   },
@@ -975,10 +977,11 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1944-02-10",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1944-02-10"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1150,11 +1153,12 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 2,
+   "ultima_reforma": "1944-02-10",
+   "num_reformas": 3,
    "reformas": [
     "1923-11-24",
-    "1928-08-20"
+    "1928-08-20",
+    "1944-02-10"
    ],
    "archivo": "articulos/089.md"
   },
