@@ -967,8 +967,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1975-02-06",
-   "num_reformas": 27,
+   "ultima_reforma": "1976-02-06",
+   "num_reformas": 28,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -996,7 +996,8 @@
     "1967-10-24",
     "1971-07-06",
     "1974-10-08",
-    "1975-02-06"
+    "1975-02-06",
+    "1976-02-06"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1585,14 +1586,15 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1953-10-17",
-   "num_reformas": 5,
+   "ultima_reforma": "1976-02-06",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
     "1943-01-08",
     "1947-02-12",
-    "1953-10-17"
+    "1953-10-17",
+    "1976-02-06"
    ],
    "archivo": "articulos/115.md"
   },
