@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1982-11-17",
+ "version": "1982-12-28",
  "articulos": [
   {
    "clave": "001",
@@ -281,9 +281,11 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/022.md"
   },
   {
@@ -993,8 +995,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1982-11-17",
-   "num_reformas": 30,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 31,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1025,7 +1027,8 @@
     "1975-02-06",
     "1976-02-06",
     "1977-12-06",
-    "1982-11-17"
+    "1982-11-17",
+    "1982-12-28"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1036,14 +1039,15 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1982-11-17",
-   "num_reformas": 5,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
     "1974-10-08",
     "1977-12-06",
-    "1982-11-17"
+    "1982-11-17",
+    "1982-12-28"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1066,13 +1070,14 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 4,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 5,
    "reformas": [
     "1928-08-20",
     "1944-02-10",
     "1974-10-08",
-    "1977-12-06"
+    "1977-12-06",
+    "1982-12-28"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1252,14 +1257,15 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 5,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 6,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
     "1944-02-10",
     "1966-10-21",
-    "1974-10-08"
+    "1974-10-08",
+    "1982-12-28"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1325,15 +1331,16 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1967-10-25",
-   "num_reformas": 6,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 7,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
     "1944-09-21",
     "1951-02-19",
     "1951-03-14",
-    "1967-10-25"
+    "1967-10-25",
+    "1982-12-28"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1372,13 +1379,14 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 4,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 5,
    "reformas": [
     "1928-08-20",
     "1940-09-11",
     "1951-02-19",
-    "1977-12-06"
+    "1977-12-06",
+    "1982-12-28"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1538,9 +1546,11 @@
    "etiqueta": "Artículo 108.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/108.md"
   },
   {
@@ -1550,9 +1560,11 @@
    "etiqueta": "Artículo 109.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/109.md"
   },
   {
@@ -1562,9 +1574,11 @@
    "etiqueta": "Artículo 110.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/110.md"
   },
   {
@@ -1574,12 +1588,13 @@
    "etiqueta": "Artículo 111.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 3,
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1944-09-21",
-    "1974-10-08"
+    "1974-10-08",
+    "1982-12-28"
    ],
    "archivo": "articulos/111.md"
   },
@@ -1590,9 +1605,11 @@
    "etiqueta": "Artículo 112.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/112.md"
   },
   {
@@ -1602,9 +1619,11 @@
    "etiqueta": "Artículo 113.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/113.md"
   },
   {
@@ -1614,9 +1633,11 @@
    "etiqueta": "Artículo 114.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/114.md"
   },
   {
@@ -1801,9 +1822,11 @@
    "etiqueta": "Artículo 127.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/127.md"
   },
   {
@@ -1890,9 +1913,11 @@
    "etiqueta": "Artículo 134.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1982-12-28",
+   "num_reformas": 1,
+   "reformas": [
+    "1982-12-28"
+   ],
    "archivo": "articulos/134.md"
   },
   {
