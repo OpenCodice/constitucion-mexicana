@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1977-02-04",
+ "version": "1977-12-06",
  "articulos": [
   {
    "clave": "001",
@@ -77,9 +77,11 @@
    "etiqueta": "Artículo 6o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/006.md"
   },
   {
@@ -532,9 +534,11 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/041.md"
   },
   {
@@ -673,10 +677,11 @@
    "etiqueta": "Artículo 51.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 1,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 2,
    "reformas": [
-    "1933-04-29"
+    "1933-04-29",
+    "1977-12-06"
    ],
    "archivo": "articulos/051.md"
   },
@@ -687,15 +692,16 @@
    "etiqueta": "Artículo 52.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 6,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 7,
    "reformas": [
     "1928-08-20",
     "1942-12-30",
     "1951-06-11",
     "1960-12-20",
     "1972-02-14",
-    "1974-10-08"
+    "1974-10-08",
+    "1977-12-06"
    ],
    "archivo": "articulos/052.md"
   },
@@ -706,9 +712,11 @@
    "etiqueta": "Artículo 53.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/053.md"
   },
   {
@@ -718,11 +726,12 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1972-02-14",
-   "num_reformas": 2,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 3,
    "reformas": [
     "1963-06-22",
-    "1972-02-14"
+    "1972-02-14",
+    "1977-12-06"
    ],
    "archivo": "articulos/054.md"
   },
@@ -733,12 +742,13 @@
    "etiqueta": "Artículo 55.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 3,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 4,
    "reformas": [
     "1933-04-29",
     "1972-02-14",
-    "1974-10-08"
+    "1974-10-08",
+    "1977-12-06"
    ],
    "archivo": "articulos/055.md"
   },
@@ -804,9 +814,11 @@
    "etiqueta": "Artículo 60.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/060.md"
   },
   {
@@ -816,9 +828,11 @@
    "etiqueta": "Artículo 61.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/061.md"
   },
   {
@@ -866,9 +880,11 @@
    "etiqueta": "Artículo 65.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/065.md"
   },
   {
@@ -930,9 +946,11 @@
    "etiqueta": "Artículo 70.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1977-12-06"
+   ],
    "archivo": "articulos/070.md"
   },
   {
@@ -968,8 +986,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1976-02-06",
-   "num_reformas": 28,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 29,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -998,7 +1016,8 @@
     "1971-07-06",
     "1974-10-08",
     "1975-02-06",
-    "1976-02-06"
+    "1976-02-06",
+    "1977-12-06"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1009,12 +1028,13 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 3,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
-    "1974-10-08"
+    "1974-10-08",
+    "1977-12-06"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1037,12 +1057,13 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 3,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1944-02-10",
-    "1974-10-08"
+    "1974-10-08",
+    "1977-12-06"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1274,10 +1295,11 @@
    "etiqueta": "Artículo 93.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1974-01-31",
-   "num_reformas": 1,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 2,
    "reformas": [
-    "1974-01-31"
+    "1974-01-31",
+    "1977-12-06"
    ],
    "archivo": "articulos/093.md"
   },
@@ -1335,12 +1357,13 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-02-19",
-   "num_reformas": 3,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1940-09-11",
-    "1951-02-19"
+    "1951-02-19",
+    "1977-12-06"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1587,15 +1610,16 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1976-02-06",
-   "num_reformas": 6,
+   "ultima_reforma": "1977-12-06",
+   "num_reformas": 7,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
     "1943-01-08",
     "1947-02-12",
     "1953-10-17",
-    "1976-02-06"
+    "1976-02-06",
+    "1977-12-06"
    ],
    "archivo": "articulos/115.md"
   },
