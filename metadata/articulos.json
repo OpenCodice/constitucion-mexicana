@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1971-07-06",
+ "version": "1971-10-22",
  "articulos": [
   {
    "clave": "001",
@@ -122,9 +122,11 @@
    "etiqueta": "Artículo 10.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1971-10-22",
+   "num_reformas": 1,
+   "reformas": [
+    "1971-10-22"
+   ],
    "archivo": "articulos/010.md"
   },
   {
