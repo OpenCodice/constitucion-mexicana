@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1953-10-17",
+ "version": "1960-01-20",
  "articulos": [
   {
    "clave": "001",
@@ -329,8 +329,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1948-12-02",
-   "num_reformas": 7,
+   "ultima_reforma": "1960-01-20",
+   "num_reformas": 8,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -338,7 +338,8 @@
     "1940-11-09",
     "1945-04-21",
     "1947-02-12",
-    "1948-12-02"
+    "1948-12-02",
+    "1960-01-20"
    ],
    "archivo": "articulos/027.md"
   },
@@ -527,10 +528,11 @@
    "etiqueta": "Artículo 42.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1934-01-18",
-   "num_reformas": 1,
+   "ultima_reforma": "1960-01-20",
+   "num_reformas": 2,
    "reformas": [
-    "1934-01-18"
+    "1934-01-18",
+    "1960-01-20"
    ],
    "archivo": "articulos/042.md"
   },
@@ -612,9 +614,11 @@
    "etiqueta": "Artículo 48.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1960-01-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1960-01-20"
+   ],
    "archivo": "articulos/048.md"
   },
   {
