@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1951-03-28",
+ "version": "1951-06-11",
  "articulos": [
   {
    "clave": "001",
@@ -661,11 +661,12 @@
    "etiqueta": "Artículo 52.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1942-12-30",
-   "num_reformas": 2,
+   "ultima_reforma": "1951-06-11",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1942-12-30"
+    "1942-12-30",
+    "1951-06-11"
    ],
    "archivo": "articulos/052.md"
   },
