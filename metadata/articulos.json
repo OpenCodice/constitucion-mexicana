@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1940-12-14",
+ "version": "1942-10-24",
  "articulos": [
   {
    "clave": "001",
@@ -920,8 +920,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1940-12-14",
-   "num_reformas": 11,
+   "ultima_reforma": "1942-10-24",
+   "num_reformas": 12,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -933,7 +933,8 @@
     "1934-12-13",
     "1934-12-15",
     "1935-01-18",
-    "1940-12-14"
+    "1940-12-14",
+    "1942-10-24"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1508,9 +1509,11 @@
    "etiqueta": "Artículo 117.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1942-10-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1942-10-24"
+   ],
    "archivo": "articulos/117.md"
   },
   {
