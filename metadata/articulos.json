@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1967-10-25",
+ "version": "1969-12-22",
  "articulos": [
   {
    "clave": "001",
@@ -431,10 +431,11 @@
    "etiqueta": "Artículo 34.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1953-10-17",
-   "num_reformas": 1,
+   "ultima_reforma": "1969-12-22",
+   "num_reformas": 2,
    "reformas": [
-    "1953-10-17"
+    "1953-10-17",
+    "1969-12-22"
    ],
    "archivo": "articulos/034.md"
   },
