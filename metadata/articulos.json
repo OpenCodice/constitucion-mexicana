@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1985-02-08",
+ "version": "1986-04-07",
  "articulos": [
   {
    "clave": "001",
@@ -902,10 +902,11 @@
    "etiqueta": "Artículo 65.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1986-04-07",
+   "num_reformas": 2,
    "reformas": [
-    "1977-12-06"
+    "1977-12-06",
+    "1986-04-07"
    ],
    "archivo": "articulos/065.md"
   },
@@ -916,9 +917,11 @@
    "etiqueta": "Artículo 66.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1986-04-07",
+   "num_reformas": 1,
+   "reformas": [
+    "1986-04-07"
+   ],
    "archivo": "articulos/066.md"
   },
   {
@@ -954,10 +957,11 @@
    "etiqueta": "Artículo 69.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1923-11-24",
-   "num_reformas": 1,
+   "ultima_reforma": "1986-04-07",
+   "num_reformas": 2,
    "reformas": [
-    "1923-11-24"
+    "1923-11-24",
+    "1986-04-07"
    ],
    "archivo": "articulos/069.md"
   },
