@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1945-04-21",
+ "version": "1946-12-30",
  "articulos": [
   {
    "clave": "001",
@@ -1358,10 +1358,11 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1934-01-18",
-   "num_reformas": 1,
+   "ultima_reforma": "1946-12-30",
+   "num_reformas": 2,
    "reformas": [
-    "1934-01-18"
+    "1934-01-18",
+    "1946-12-30"
    ],
    "archivo": "articulos/104.md"
   },
