@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1974-12-31",
+ "version": "1975-02-06",
  "articulos": [
   {
    "clave": "001",
@@ -336,8 +336,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 11,
+   "ultima_reforma": "1975-02-06",
+   "num_reformas": 12,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -349,7 +349,8 @@
     "1960-01-20",
     "1960-12-29",
     "1961-01-07",
-    "1974-10-08"
+    "1974-10-08",
+    "1975-02-06"
    ],
    "archivo": "articulos/027.md"
   },
@@ -965,8 +966,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 26,
+   "ultima_reforma": "1975-02-06",
+   "num_reformas": 27,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -993,7 +994,8 @@
     "1966-10-22",
     "1967-10-24",
     "1971-07-06",
-    "1974-10-08"
+    "1974-10-08",
+    "1975-02-06"
    ],
    "archivo": "articulos/073.md"
   },
