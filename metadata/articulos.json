@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1986-04-07",
+ "version": "1986-12-15",
  "articulos": [
   {
    "clave": "001",
@@ -713,8 +713,8 @@
    "etiqueta": "Artículo 52.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 7,
+   "ultima_reforma": "1986-12-15",
+   "num_reformas": 8,
    "reformas": [
     "1928-08-20",
     "1942-12-30",
@@ -722,7 +722,8 @@
     "1960-12-20",
     "1972-02-14",
     "1974-10-08",
-    "1977-12-06"
+    "1977-12-06",
+    "1986-12-15"
    ],
    "archivo": "articulos/052.md"
   },
@@ -733,10 +734,11 @@
    "etiqueta": "Artículo 53.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1986-12-15",
+   "num_reformas": 2,
    "reformas": [
-    "1977-12-06"
+    "1977-12-06",
+    "1986-12-15"
    ],
    "archivo": "articulos/053.md"
   },
@@ -747,12 +749,13 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 3,
+   "ultima_reforma": "1986-12-15",
+   "num_reformas": 4,
    "reformas": [
     "1963-06-22",
     "1972-02-14",
-    "1977-12-06"
+    "1977-12-06",
+    "1986-12-15"
    ],
    "archivo": "articulos/054.md"
   },
@@ -780,10 +783,11 @@
    "etiqueta": "Artículo 56.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 1,
+   "ultima_reforma": "1986-12-15",
+   "num_reformas": 2,
    "reformas": [
-    "1933-04-29"
+    "1933-04-29",
+    "1986-12-15"
    ],
    "archivo": "articulos/056.md"
   },
@@ -835,11 +839,12 @@
    "etiqueta": "Artículo 60.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1981-04-22",
-   "num_reformas": 2,
+   "ultima_reforma": "1986-12-15",
+   "num_reformas": 3,
    "reformas": [
     "1977-12-06",
-    "1981-04-22"
+    "1981-04-22",
+    "1986-12-15"
    ],
    "archivo": "articulos/060.md"
   },
@@ -1106,9 +1111,11 @@
    "etiqueta": "Artículo 77.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1986-12-15",
+   "num_reformas": 1,
+   "reformas": [
+    "1986-12-15"
+   ],
    "archivo": "articulos/077.md"
   },
   {
