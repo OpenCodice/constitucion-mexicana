@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1995-03-02",
+ "version": "1996-07-03",
  "articulos": [
   {
    "clave": "001",
@@ -211,11 +211,12 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 2,
+   "ultima_reforma": "1996-07-03",
+   "num_reformas": 3,
    "reformas": [
     "1983-02-03",
-    "1993-09-03"
+    "1993-09-03",
+    "1996-07-03"
    ],
    "archivo": "articulos/016.md"
   },
@@ -269,13 +270,14 @@
    "etiqueta": "Artículo 20.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1993-09-03",
-   "num_reformas": 4,
+   "ultima_reforma": "1996-07-03",
+   "num_reformas": 5,
    "reformas": [
     "1917-02-06",
     "1948-12-02",
     "1985-01-14",
-    "1993-09-03"
+    "1993-09-03",
+    "1996-07-03"
    ],
    "archivo": "articulos/020.md"
   },
@@ -286,11 +288,12 @@
    "etiqueta": "Artículo 21.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1996-07-03",
+   "num_reformas": 3,
    "reformas": [
     "1983-02-03",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-07-03"
    ],
    "archivo": "articulos/021.md"
   },
@@ -301,10 +304,11 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 1,
+   "ultima_reforma": "1996-07-03",
+   "num_reformas": 2,
    "reformas": [
-    "1982-12-28"
+    "1982-12-28",
+    "1996-07-03"
    ],
    "archivo": "articulos/022.md"
   },
@@ -1062,8 +1066,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 37,
+   "ultima_reforma": "1996-07-03",
+   "num_reformas": 38,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1101,7 +1105,8 @@
     "1990-04-06",
     "1993-08-20",
     "1993-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "1996-07-03"
    ],
    "archivo": "articulos/073.md"
   },
