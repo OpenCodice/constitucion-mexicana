@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1988-05-11",
+ "version": "1990-04-06",
  "articulos": [
   {
    "clave": "001",
@@ -66,11 +66,12 @@
    "etiqueta": "Artículo 5o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1974-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 3,
    "reformas": [
     "1942-11-17",
-    "1974-12-31"
+    "1974-12-31",
+    "1990-04-06"
    ],
    "archivo": "articulos/005.md"
   },
@@ -483,9 +484,11 @@
    "etiqueta": "Artículo 35.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1990-04-06"
+   ],
    "archivo": "articulos/035.md"
   },
   {
@@ -495,9 +498,11 @@
    "etiqueta": "Artículo 36.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1990-04-06"
+   ],
    "archivo": "articulos/036.md"
   },
   {
@@ -558,10 +563,11 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 1,
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 2,
    "reformas": [
-    "1977-12-06"
+    "1977-12-06",
+    "1990-04-06"
    ],
    "archivo": "articulos/041.md"
   },
@@ -754,13 +760,14 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1986-12-15",
-   "num_reformas": 4,
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 5,
    "reformas": [
     "1963-06-22",
     "1972-02-14",
     "1977-12-06",
-    "1986-12-15"
+    "1986-12-15",
+    "1990-04-06"
    ],
    "archivo": "articulos/054.md"
   },
@@ -844,12 +851,13 @@
    "etiqueta": "Artículo 60.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1986-12-15",
-   "num_reformas": 3,
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 4,
    "reformas": [
     "1977-12-06",
     "1981-04-22",
-    "1986-12-15"
+    "1986-12-15",
+    "1990-04-06"
    ],
    "archivo": "articulos/060.md"
   },
@@ -1022,8 +1030,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 33,
+   "ultima_reforma": "1990-04-06",
+   "num_reformas": 34,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1057,7 +1065,8 @@
     "1982-11-17",
     "1982-12-28",
     "1983-02-03",
-    "1987-08-10"
+    "1987-08-10",
+    "1990-04-06"
    ],
    "archivo": "articulos/073.md"
   },
