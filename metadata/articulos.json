@@ -625,9 +625,11 @@
    "etiqueta": "Artículo 52.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/052.md"
   },
   {
@@ -1424,9 +1426,11 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1928-08-20",
+   "num_reformas": 1,
+   "reformas": [
+    "1928-08-20"
+   ],
    "archivo": "articulos/115.md"
   },
   {
