@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1934-01-10",
+ "version": "1934-01-18",
  "articulos": [
   {
    "clave": "001",
@@ -507,9 +507,11 @@
    "etiqueta": "Artículo 42.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1934-01-18",
+   "num_reformas": 1,
+   "reformas": [
+    "1934-01-18"
+   ],
    "archivo": "articulos/042.md"
   },
   {
