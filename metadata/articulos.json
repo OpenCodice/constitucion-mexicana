@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2000-09-21",
+ "version": "2001-08-14",
  "articulos": [
   {
    "clave": "001",
@@ -9,9 +9,11 @@
    "etiqueta": "Artículo 1o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2001-08-14",
+   "num_reformas": 1,
+   "reformas": [
+    "2001-08-14"
+   ],
    "archivo": "articulos/001.md"
   },
   {
@@ -21,9 +23,11 @@
    "etiqueta": "Artículo 2o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2001-08-14",
+   "num_reformas": 1,
+   "reformas": [
+    "2001-08-14"
+   ],
    "archivo": "articulos/002.md"
   },
   {
@@ -52,8 +56,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2000-04-12",
-   "num_reformas": 8,
+   "ultima_reforma": "2001-08-14",
+   "num_reformas": 9,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -62,7 +66,8 @@
     "1992-01-28",
     "1999-06-28",
     "2000-04-07",
-    "2000-04-12"
+    "2000-04-12",
+    "2001-08-14"
    ],
    "archivo": "articulos/004.md"
   },
@@ -245,11 +250,12 @@
    "etiqueta": "Artículo 18.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1977-02-04",
-   "num_reformas": 2,
+   "ultima_reforma": "2001-08-14",
+   "num_reformas": 3,
    "reformas": [
     "1965-02-23",
-    "1977-02-04"
+    "1977-02-04",
+    "2001-08-14"
    ],
    "archivo": "articulos/018.md"
   },
@@ -1819,8 +1825,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1999-12-23",
-   "num_reformas": 10,
+   "ultima_reforma": "2001-08-14",
+   "num_reformas": 11,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -1831,7 +1837,8 @@
     "1977-12-06",
     "1983-02-03",
     "1987-03-17",
-    "1999-12-23"
+    "1999-12-23",
+    "2001-08-14"
    ],
    "archivo": "articulos/115.md"
   },
