@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1917-02-05",
+ "version": "1917-02-06",
  "articulos": [
   {
    "clave": "001",
@@ -237,9 +237,11 @@
    "etiqueta": "Artículo 20.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1917-02-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1917-02-06"
+   ],
    "archivo": "articulos/020.md"
   },
   {
@@ -441,9 +443,11 @@
    "etiqueta": "Artículo 37.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1917-02-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1917-02-06"
+   ],
    "archivo": "articulos/037.md"
   },
   {
@@ -873,9 +877,11 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1917-02-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1917-02-06"
+   ],
    "archivo": "articulos/073.md"
   },
   {
@@ -1017,9 +1023,11 @@
    "etiqueta": "Artículo 85.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1917-02-06",
+   "num_reformas": 1,
+   "reformas": [
+    "1917-02-06"
+   ],
    "archivo": "articulos/085.md"
   },
   {
