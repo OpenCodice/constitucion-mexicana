@@ -1048,12 +1048,13 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 3,
+   "ultima_reforma": "1966-10-21",
+   "num_reformas": 4,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
-    "1933-04-29"
+    "1933-04-29",
+    "1966-10-21"
    ],
    "archivo": "articulos/079.md"
   },
@@ -1173,9 +1174,11 @@
    "etiqueta": "Artículo 88.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1966-10-21",
+   "num_reformas": 1,
+   "reformas": [
+    "1966-10-21"
+   ],
    "archivo": "articulos/088.md"
   },
   {
@@ -1798,9 +1801,11 @@
    "etiqueta": "Artículo 135.",
    "titulo": "Título Octavo",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1966-10-21",
+   "num_reformas": 1,
+   "reformas": [
+    "1966-10-21"
+   ],
    "archivo": "articulos/135.md"
   },
   {
