@@ -1499,12 +1499,13 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1943-01-08",
-   "num_reformas": 3,
+   "ultima_reforma": "1947-02-12",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
-    "1943-01-08"
+    "1943-01-08",
+    "1947-02-12"
    ],
    "archivo": "articulos/115.md"
   },
