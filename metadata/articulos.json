@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1986-12-23",
+ "version": "1987-03-17",
  "articulos": [
   {
    "clave": "001",
@@ -219,9 +219,11 @@
    "etiqueta": "Artículo 17.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1987-03-17",
+   "num_reformas": 1,
+   "reformas": [
+    "1987-03-17"
+   ],
    "archivo": "articulos/017.md"
   },
   {
@@ -633,9 +635,11 @@
    "etiqueta": "Artículo 46.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1987-03-17",
+   "num_reformas": 1,
+   "reformas": [
+    "1987-03-17"
+   ],
    "archivo": "articulos/046.md"
   },
   {
@@ -1676,8 +1680,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1983-02-03",
-   "num_reformas": 8,
+   "ultima_reforma": "1987-03-17",
+   "num_reformas": 9,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -1686,7 +1690,8 @@
     "1953-10-17",
     "1976-02-06",
     "1977-12-06",
-    "1983-02-03"
+    "1983-02-03",
+    "1987-03-17"
    ],
    "archivo": "articulos/115.md"
   },
@@ -1697,9 +1702,11 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1987-03-17",
+   "num_reformas": 1,
+   "reformas": [
+    "1987-03-17"
+   ],
    "archivo": "articulos/116.md"
   },
   {
