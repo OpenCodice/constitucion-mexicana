@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1921-07-08",
+ "version": "1923-11-24",
  "articulos": [
   {
    "clave": "001",
@@ -805,9 +805,11 @@
    "etiqueta": "Artículo 67.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1923-11-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1923-11-24"
+   ],
    "archivo": "articulos/067.md"
   },
   {
@@ -829,9 +831,11 @@
    "etiqueta": "Artículo 69.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1923-11-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1923-11-24"
+   ],
    "archivo": "articulos/069.md"
   },
   {
@@ -865,9 +869,11 @@
    "etiqueta": "Artículo 72.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1923-11-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1923-11-24"
+   ],
    "archivo": "articulos/072.md"
   },
   {
@@ -952,9 +958,11 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1923-11-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1923-11-24"
+   ],
    "archivo": "articulos/079.md"
   },
   {
@@ -1012,9 +1020,11 @@
    "etiqueta": "Artículo 84.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1923-11-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1923-11-24"
+   ],
    "archivo": "articulos/084.md"
   },
   {
@@ -1074,9 +1084,11 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1923-11-24",
+   "num_reformas": 1,
+   "reformas": [
+    "1923-11-24"
+   ],
    "archivo": "articulos/089.md"
   },
   {
