@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1961-11-27",
+ "version": "1962-11-02",
  "articulos": [
   {
    "clave": "001",
@@ -1424,11 +1424,12 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1951-03-14",
-   "num_reformas": 2,
+   "ultima_reforma": "1962-11-02",
+   "num_reformas": 3,
    "reformas": [
     "1951-02-19",
-    "1951-03-14"
+    "1951-03-14",
+    "1962-11-02"
    ],
    "archivo": "articulos/107.md"
   },
