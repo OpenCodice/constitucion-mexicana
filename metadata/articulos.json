@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2004-07-22",
+ "version": "2004-07-30",
  "articulos": [
   {
    "clave": "001",
@@ -1150,8 +1150,8 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1999-07-30",
-   "num_reformas": 12,
+   "ultima_reforma": "2004-07-30",
+   "num_reformas": 13,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
@@ -1164,7 +1164,8 @@
     "1993-09-03",
     "1993-10-25",
     "1996-08-22",
-    "1999-07-30"
+    "1999-07-30",
+    "2004-07-30"
    ],
    "archivo": "articulos/074.md"
   },
