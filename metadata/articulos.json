@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1937-12-06",
+ "version": "1938-08-12",
  "articulos": [
   {
    "clave": "001",
@@ -611,9 +611,11 @@
    "etiqueta": "Artículo 49.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "1938-08-12",
+   "num_reformas": 1,
+   "reformas": [
+    "1938-08-12"
+   ],
    "archivo": "articulos/049.md"
   },
   {
