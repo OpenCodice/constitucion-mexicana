@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1942-11-17",
+ "version": "1942-11-18",
  "articulos": [
   {
    "clave": "001",
@@ -922,8 +922,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1942-10-24",
-   "num_reformas": 12,
+   "ultima_reforma": "1942-11-18",
+   "num_reformas": 13,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -936,7 +936,8 @@
     "1934-12-15",
     "1935-01-18",
     "1940-12-14",
-    "1942-10-24"
+    "1942-10-24",
+    "1942-11-18"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1585,12 +1586,13 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1938-12-31",
-   "num_reformas": 3,
+   "ultima_reforma": "1942-11-18",
+   "num_reformas": 4,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
-    "1938-12-31"
+    "1938-12-31",
+    "1942-11-18"
    ],
    "archivo": "articulos/123.md"
   },
