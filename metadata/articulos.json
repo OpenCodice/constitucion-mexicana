@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1971-10-22",
+ "version": "1972-02-14",
  "articulos": [
   {
    "clave": "001",
@@ -677,13 +677,14 @@
    "etiqueta": "Artículo 52.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1960-12-20",
-   "num_reformas": 4,
+   "ultima_reforma": "1972-02-14",
+   "num_reformas": 5,
    "reformas": [
     "1928-08-20",
     "1942-12-30",
     "1951-06-11",
-    "1960-12-20"
+    "1960-12-20",
+    "1972-02-14"
    ],
    "archivo": "articulos/052.md"
   },
@@ -706,10 +707,11 @@
    "etiqueta": "Artículo 54.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1963-06-22",
-   "num_reformas": 1,
+   "ultima_reforma": "1972-02-14",
+   "num_reformas": 2,
    "reformas": [
-    "1963-06-22"
+    "1963-06-22",
+    "1972-02-14"
    ],
    "archivo": "articulos/054.md"
   },
@@ -720,10 +722,11 @@
    "etiqueta": "Artículo 55.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 1,
+   "ultima_reforma": "1972-02-14",
+   "num_reformas": 2,
    "reformas": [
-    "1933-04-29"
+    "1933-04-29",
+    "1972-02-14"
    ],
    "archivo": "articulos/055.md"
   },
@@ -760,10 +763,11 @@
    "etiqueta": "Artículo 58.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 1,
+   "ultima_reforma": "1972-02-14",
+   "num_reformas": 2,
    "reformas": [
-    "1933-04-29"
+    "1933-04-29",
+    "1972-02-14"
    ],
    "archivo": "articulos/058.md"
   },
