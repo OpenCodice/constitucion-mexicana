@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1944-02-10",
+ "version": "1944-09-21",
  "articulos": [
   {
    "clave": "001",
@@ -924,8 +924,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1944-02-10",
-   "num_reformas": 14,
+   "ultima_reforma": "1944-09-21",
+   "num_reformas": 15,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -940,7 +940,8 @@
     "1940-12-14",
     "1942-10-24",
     "1942-11-18",
-    "1944-02-10"
+    "1944-02-10",
+    "1944-09-21"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1217,11 +1218,12 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1934-12-15",
-   "num_reformas": 2,
+   "ultima_reforma": "1944-09-21",
+   "num_reformas": 3,
    "reformas": [
     "1928-08-20",
-    "1934-12-15"
+    "1934-12-15",
+    "1944-09-21"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1441,10 +1443,11 @@
    "etiqueta": "Artículo 111.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1944-09-21",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1944-09-21"
    ],
    "archivo": "articulos/111.md"
   },
