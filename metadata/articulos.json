@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1969-12-26",
+ "version": "1971-07-06",
  "articulos": [
   {
    "clave": "001",
@@ -987,10 +987,11 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1928-08-20",
-   "num_reformas": 1,
+   "ultima_reforma": "1971-07-06",
+   "num_reformas": 2,
    "reformas": [
-    "1928-08-20"
+    "1928-08-20",
+    "1971-07-06"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1052,13 +1053,14 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1966-10-21",
-   "num_reformas": 4,
+   "ultima_reforma": "1971-07-06",
+   "num_reformas": 5,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
     "1933-04-29",
-    "1966-10-21"
+    "1966-10-21",
+    "1971-07-06"
    ],
    "archivo": "articulos/079.md"
   },
