@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "1999-07-29",
+ "version": "1999-07-30",
  "articulos": [
   {
    "clave": "001",
@@ -1081,8 +1081,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1999-06-28",
-   "num_reformas": 40,
+   "ultima_reforma": "1999-07-30",
+   "num_reformas": 41,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1123,7 +1123,8 @@
     "1994-12-31",
     "1996-07-03",
     "1996-08-22",
-    "1999-06-28"
+    "1999-06-28",
+    "1999-07-30"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1134,8 +1135,8 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 11,
+   "ultima_reforma": "1999-07-30",
+   "num_reformas": 12,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
@@ -1147,7 +1148,8 @@
     "1987-08-10",
     "1993-09-03",
     "1993-10-25",
-    "1996-08-22"
+    "1996-08-22",
+    "1999-07-30"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1204,11 +1206,12 @@
    "etiqueta": "Artículo 78.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 2,
+   "ultima_reforma": "1999-07-30",
+   "num_reformas": 3,
    "reformas": [
     "1980-12-29",
-    "1987-08-10"
+    "1987-08-10",
+    "1999-07-30"
    ],
    "archivo": "articulos/078.md"
   },
@@ -1219,8 +1222,8 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 10,
+   "ultima_reforma": "1999-07-30",
+   "num_reformas": 11,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1231,7 +1234,8 @@
     "1985-02-08",
     "1987-08-10",
     "1993-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "1999-07-30"
    ],
    "archivo": "articulos/079.md"
   },

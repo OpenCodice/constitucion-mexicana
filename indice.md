@@ -119,6 +119,9 @@
 #### Sección IV. De la Comisión Permanente
 
 - [Artículo 78.](articulos/078.md)
+
+#### Sección V. De la Fiscalización Superior de la Federación
+
 - [Artículo 79.](articulos/079.md)
 
 ### Capítulo III. Del Poder Ejecutivo
