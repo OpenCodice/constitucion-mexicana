@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2003-10-29",
+ "version": "2004-04-05",
  "articulos": [
   {
    "clave": "001",
@@ -1093,8 +1093,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2003-09-29",
-   "num_reformas": 43,
+   "ultima_reforma": "2004-04-05",
+   "num_reformas": 44,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1138,7 +1138,8 @@
     "1999-06-28",
     "1999-07-30",
     "2000-09-21",
-    "2003-09-29"
+    "2003-09-29",
+    "2004-04-05"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1387,8 +1388,8 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 10,
+   "ultima_reforma": "2004-04-05",
+   "num_reformas": 11,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1399,7 +1400,8 @@
     "1987-08-10",
     "1988-05-11",
     "1993-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "2004-04-05"
    ],
    "archivo": "articulos/089.md"
   },
