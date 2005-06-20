@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2004-09-27",
+ "version": "2005-06-20",
  "articulos": [
   {
    "clave": "001",
@@ -301,12 +301,13 @@
    "etiqueta": "Artículo 21.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1996-07-03",
-   "num_reformas": 3,
+   "ultima_reforma": "2005-06-20",
+   "num_reformas": 4,
    "reformas": [
     "1983-02-03",
     "1994-12-31",
-    "1996-07-03"
+    "1996-07-03",
+    "2005-06-20"
    ],
    "archivo": "articulos/021.md"
   },
