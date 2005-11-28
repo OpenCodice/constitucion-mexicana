@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2005-06-20",
+ "version": "2005-11-28",
  "articulos": [
   {
    "clave": "001",
@@ -1095,8 +1095,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2004-09-27",
-   "num_reformas": 45,
+   "ultima_reforma": "2005-11-28",
+   "num_reformas": 46,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1142,7 +1142,8 @@
     "2000-09-21",
     "2003-09-29",
     "2004-04-05",
-    "2004-09-27"
+    "2004-09-27",
+    "2005-11-28"
    ],
    "archivo": "articulos/073.md"
   },
