@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2005-12-08",
+ "version": "2005-12-09",
  "articulos": [
   {
    "clave": "001",
@@ -196,9 +196,11 @@
    "etiqueta": "Artículo 14.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2005-12-09",
+   "num_reformas": 1,
+   "reformas": [
+    "2005-12-09"
+   ],
    "archivo": "articulos/014.md"
   },
   {
@@ -318,12 +320,13 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1999-03-08",
-   "num_reformas": 3,
+   "ultima_reforma": "2005-12-09",
+   "num_reformas": 4,
    "reformas": [
     "1982-12-28",
     "1996-07-03",
-    "1999-03-08"
+    "1999-03-08",
+    "2005-12-09"
    ],
    "archivo": "articulos/022.md"
   },
