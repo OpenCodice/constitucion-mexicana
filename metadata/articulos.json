@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2005-12-12",
+ "version": "2006-04-07",
  "articulos": [
   {
    "clave": "001",
@@ -379,10 +379,11 @@
    "etiqueta": "Artículo 26.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1983-02-03",
-   "num_reformas": 1,
+   "ultima_reforma": "2006-04-07",
+   "num_reformas": 2,
    "reformas": [
-    "1983-02-03"
+    "1983-02-03",
+    "2006-04-07"
    ],
    "archivo": "articulos/026.md"
   },
@@ -1100,8 +1101,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2005-12-08",
-   "num_reformas": 47,
+   "ultima_reforma": "2006-04-07",
+   "num_reformas": 48,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1149,7 +1150,8 @@
     "2004-04-05",
     "2004-09-27",
     "2005-11-28",
-    "2005-12-08"
+    "2005-12-08",
+    "2006-04-07"
    ],
    "archivo": "articulos/073.md"
   },
