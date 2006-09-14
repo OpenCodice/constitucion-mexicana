@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2006-04-07",
+ "version": "2006-09-14",
  "articulos": [
   {
    "clave": "001",
@@ -1678,14 +1678,15 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2005-12-08",
-   "num_reformas": 5,
+   "ultima_reforma": "2006-09-14",
+   "num_reformas": 6,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
     "1994-12-31",
     "1996-08-22",
-    "2005-12-08"
+    "2005-12-08",
+    "2006-09-14"
    ],
    "archivo": "articulos/105.md"
   },
