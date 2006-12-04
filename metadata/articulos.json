@@ -9,10 +9,11 @@
    "etiqueta": "Artículo 1o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2001-08-14",
-   "num_reformas": 1,
+   "ultima_reforma": "2006-12-04",
+   "num_reformas": 2,
    "reformas": [
-    "2001-08-14"
+    "2001-08-14",
+    "2006-12-04"
    ],
    "archivo": "articulos/001.md"
   },
