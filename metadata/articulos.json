@@ -839,14 +839,15 @@
    "etiqueta": "Artículo 55.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 5,
+   "ultima_reforma": "2007-06-19",
+   "num_reformas": 6,
    "reformas": [
     "1933-04-29",
     "1972-02-14",
     "1974-10-08",
     "1977-12-06",
-    "1994-12-31"
+    "1994-12-31",
+    "2007-06-19"
    ],
    "archivo": "articulos/055.md"
   },
