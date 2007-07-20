@@ -97,10 +97,11 @@
    "etiqueta": "Artículo 6o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1977-12-06",
-   "num_reformas": 1,
+   "ultima_reforma": "2007-07-20",
+   "num_reformas": 2,
    "reformas": [
-    "1977-12-06"
+    "1977-12-06",
+    "2007-07-20"
    ],
    "archivo": "articulos/006.md"
   },
