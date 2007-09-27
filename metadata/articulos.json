@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2007-08-15",
+ "version": "2007-09-27",
  "articulos": [
   {
    "clave": "001",
@@ -1591,12 +1591,13 @@
    "etiqueta": "Artículo 99.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 3,
+   "ultima_reforma": "2007-09-27",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1994-12-31",
-    "1996-08-22"
+    "1996-08-22",
+    "2007-09-27"
    ],
    "archivo": "articulos/099.md"
   },
