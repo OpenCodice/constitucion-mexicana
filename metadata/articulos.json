@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2007-09-27",
+ "version": "2007-11-13",
  "articulos": [
   {
    "clave": "001",
@@ -97,11 +97,12 @@
    "etiqueta": "Artículo 6o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2007-07-20",
-   "num_reformas": 2,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 3,
    "reformas": [
     "1977-12-06",
-    "2007-07-20"
+    "2007-07-20",
+    "2007-11-13"
    ],
    "archivo": "articulos/006.md"
   },
@@ -618,14 +619,15 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 5,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 6,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
     "1993-09-03",
     "1994-04-19",
-    "1996-08-22"
+    "1996-08-22",
+    "2007-11-13"
    ],
    "archivo": "articulos/041.md"
   },
@@ -1359,11 +1361,12 @@
    "etiqueta": "Artículo 85.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1933-04-29",
-   "num_reformas": 2,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 3,
    "reformas": [
     "1917-02-06",
-    "1933-04-29"
+    "1933-04-29",
+    "2007-11-13"
    ],
    "archivo": "articulos/085.md"
   },
@@ -1551,8 +1554,8 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1999-06-11",
-   "num_reformas": 8,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 9,
    "reformas": [
     "1928-08-20",
     "1940-09-11",
@@ -1561,7 +1564,8 @@
     "1982-12-28",
     "1987-08-10",
     "1994-12-31",
-    "1999-06-11"
+    "1999-06-11",
+    "2007-11-13"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1591,13 +1595,14 @@
    "etiqueta": "Artículo 99.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2007-09-27",
-   "num_reformas": 4,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 5,
    "reformas": [
     "1928-08-20",
     "1994-12-31",
     "1996-08-22",
-    "2007-09-27"
+    "2007-09-27",
+    "2007-11-13"
    ],
    "archivo": "articulos/099.md"
   },
@@ -1755,12 +1760,13 @@
    "etiqueta": "Artículo 108.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 3,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 4,
    "reformas": [
     "1982-12-28",
     "1994-12-31",
-    "1996-08-22"
+    "1996-08-22",
+    "2007-11-13"
    ],
    "archivo": "articulos/108.md"
   },
@@ -1891,12 +1897,13 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 3,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 4,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
-    "1996-08-22"
+    "1996-08-22",
+    "2007-11-13"
    ],
    "archivo": "articulos/116.md"
   },
@@ -1975,13 +1982,14 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 4,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 5,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
     "1995-01-03",
-    "1996-08-22"
+    "1996-08-22",
+    "2007-11-13"
    ],
    "archivo": "articulos/122.md"
   },
@@ -2157,10 +2165,11 @@
    "etiqueta": "Artículo 134.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 1,
+   "ultima_reforma": "2007-11-13",
+   "num_reformas": 2,
    "reformas": [
-    "1982-12-28"
+    "1982-12-28",
+    "2007-11-13"
    ],
    "archivo": "articulos/134.md"
   },
