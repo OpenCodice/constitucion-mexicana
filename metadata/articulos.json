@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2008-05-07",
+ "version": "2008-06-18",
  "articulos": [
   {
    "clave": "001",
@@ -225,13 +225,14 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1999-03-08",
-   "num_reformas": 4,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 5,
    "reformas": [
     "1983-02-03",
     "1993-09-03",
     "1996-07-03",
-    "1999-03-08"
+    "1999-03-08",
+    "2008-06-18"
    ],
    "archivo": "articulos/016.md"
   },
@@ -242,10 +243,11 @@
    "etiqueta": "Artículo 17.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1987-03-17",
-   "num_reformas": 1,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 2,
    "reformas": [
-    "1987-03-17"
+    "1987-03-17",
+    "2008-06-18"
    ],
    "archivo": "articulos/017.md"
   },
@@ -256,13 +258,14 @@
    "etiqueta": "Artículo 18.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2005-12-12",
-   "num_reformas": 4,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 5,
    "reformas": [
     "1965-02-23",
     "1977-02-04",
     "2001-08-14",
-    "2005-12-12"
+    "2005-12-12",
+    "2008-06-18"
    ],
    "archivo": "articulos/018.md"
   },
@@ -273,11 +276,12 @@
    "etiqueta": "Artículo 19.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1999-03-08",
-   "num_reformas": 2,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 3,
    "reformas": [
     "1993-09-03",
-    "1999-03-08"
+    "1999-03-08",
+    "2008-06-18"
    ],
    "archivo": "articulos/019.md"
   },
@@ -288,15 +292,16 @@
    "etiqueta": "Artículo 20.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2000-09-21",
-   "num_reformas": 6,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 7,
    "reformas": [
     "1917-02-06",
     "1948-12-02",
     "1985-01-14",
     "1993-09-03",
     "1996-07-03",
-    "2000-09-21"
+    "2000-09-21",
+    "2008-06-18"
    ],
    "archivo": "articulos/020.md"
   },
@@ -307,13 +312,14 @@
    "etiqueta": "Artículo 21.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2005-06-20",
-   "num_reformas": 4,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 5,
    "reformas": [
     "1983-02-03",
     "1994-12-31",
     "1996-07-03",
-    "2005-06-20"
+    "2005-06-20",
+    "2008-06-18"
    ],
    "archivo": "articulos/021.md"
   },
@@ -324,13 +330,14 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2005-12-09",
-   "num_reformas": 4,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 5,
    "reformas": [
     "1982-12-28",
     "1996-07-03",
     "1999-03-08",
-    "2005-12-09"
+    "2005-12-09",
+    "2008-06-18"
    ],
    "archivo": "articulos/022.md"
   },
@@ -1107,8 +1114,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2008-05-07",
-   "num_reformas": 53,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 54,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1162,7 +1169,8 @@
     "2007-07-20",
     "2007-08-02",
     "2007-08-15",
-    "2008-05-07"
+    "2008-05-07",
+    "2008-06-18"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1876,8 +1884,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2001-08-14",
-   "num_reformas": 11,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 12,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -1889,7 +1897,8 @@
     "1983-02-03",
     "1987-03-17",
     "1999-12-23",
-    "2001-08-14"
+    "2001-08-14",
+    "2008-06-18"
    ],
    "archivo": "articulos/115.md"
   },
@@ -2005,8 +2014,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "1999-03-08",
-   "num_reformas": 22,
+   "ultima_reforma": "2008-06-18",
+   "num_reformas": 23,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2029,7 +2038,8 @@
     "1990-06-27",
     "1993-08-20",
     "1994-12-31",
-    "1999-03-08"
+    "1999-03-08",
+    "2008-06-18"
    ],
    "archivo": "articulos/123.md"
   },
