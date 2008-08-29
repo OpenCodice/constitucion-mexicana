@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2008-08-15",
+ "version": "2008-08-29",
  "articulos": [
   {
    "clave": "001",
@@ -1413,10 +1413,11 @@
    "etiqueta": "Artículo 88.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "1966-10-21",
-   "num_reformas": 1,
+   "ultima_reforma": "2008-08-29",
+   "num_reformas": 2,
    "reformas": [
-    "1966-10-21"
+    "1966-10-21",
+    "2008-08-29"
    ],
    "archivo": "articulos/088.md"
   },
