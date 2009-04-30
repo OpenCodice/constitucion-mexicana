@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2008-09-26",
+ "version": "2009-04-30",
  "articulos": [
   {
    "clave": "001",
@@ -58,8 +58,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2001-08-14",
-   "num_reformas": 9,
+   "ultima_reforma": "2009-04-30",
+   "num_reformas": 10,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -69,7 +69,8 @@
     "1999-06-28",
     "2000-04-07",
     "2000-04-12",
-    "2001-08-14"
+    "2001-08-14",
+    "2009-04-30"
    ],
    "archivo": "articulos/004.md"
   },
@@ -1115,8 +1116,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 54,
+   "ultima_reforma": "2009-04-30",
+   "num_reformas": 55,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1171,7 +1172,8 @@
     "2007-08-02",
     "2007-08-15",
     "2008-05-07",
-    "2008-06-18"
+    "2008-06-18",
+    "2009-04-30"
    ],
    "archivo": "articulos/073.md"
   },
