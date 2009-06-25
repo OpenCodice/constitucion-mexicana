@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2009-06-01",
+ "version": "2009-06-25",
  "articulos": [
   {
    "clave": "001",
@@ -226,15 +226,16 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2009-06-01",
-   "num_reformas": 6,
+   "ultima_reforma": "2009-06-25",
+   "num_reformas": 7,
    "reformas": [
     "1983-02-03",
     "1993-09-03",
     "1996-07-03",
     "1999-03-08",
     "2008-06-18",
-    "2009-06-01"
+    "2009-06-01",
+    "2009-06-25"
    ],
    "archivo": "articulos/016.md"
   },
