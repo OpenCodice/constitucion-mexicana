@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2009-08-14",
+ "version": "2009-08-24",
  "articulos": [
   {
    "clave": "001",
@@ -1214,9 +1214,11 @@
    "etiqueta": "Artículo 75.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2009-08-24",
+   "num_reformas": 1,
+   "reformas": [
+    "2009-08-24"
+   ],
    "archivo": "articulos/075.md"
   },
   {
@@ -1892,8 +1894,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 12,
+   "ultima_reforma": "2009-08-24",
+   "num_reformas": 13,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -1906,7 +1908,8 @@
     "1987-03-17",
     "1999-12-23",
     "2001-08-14",
-    "2008-06-18"
+    "2008-06-18",
+    "2009-08-24"
    ],
    "archivo": "articulos/115.md"
   },
@@ -1917,15 +1920,16 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2008-09-26",
-   "num_reformas": 6,
+   "ultima_reforma": "2009-08-24",
+   "num_reformas": 7,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
     "1996-08-22",
     "2007-11-13",
     "2008-05-07",
-    "2008-09-26"
+    "2008-09-26",
+    "2009-08-24"
    ],
    "archivo": "articulos/116.md"
   },
@@ -2004,15 +2008,16 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2008-05-07",
-   "num_reformas": 6,
+   "ultima_reforma": "2009-08-24",
+   "num_reformas": 7,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
     "1995-01-03",
     "1996-08-22",
     "2007-11-13",
-    "2008-05-07"
+    "2008-05-07",
+    "2009-08-24"
    ],
    "archivo": "articulos/122.md"
   },
@@ -2023,8 +2028,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 23,
+   "ultima_reforma": "2009-08-24",
+   "num_reformas": 24,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2048,7 +2053,8 @@
     "1993-08-20",
     "1994-12-31",
     "1999-03-08",
-    "2008-06-18"
+    "2008-06-18",
+    "2009-08-24"
    ],
    "archivo": "articulos/123.md"
   },
@@ -2095,11 +2101,12 @@
    "etiqueta": "Artículo 127.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "1987-08-10",
-   "num_reformas": 2,
+   "ultima_reforma": "2009-08-24",
+   "num_reformas": 3,
    "reformas": [
     "1982-12-28",
-    "1987-08-10"
+    "1987-08-10",
+    "2009-08-24"
    ],
    "archivo": "articulos/127.md"
   },
