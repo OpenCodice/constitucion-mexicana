@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2009-08-24",
+ "version": "2010-04-27",
  "articulos": [
   {
    "clave": "001",
@@ -2008,8 +2008,8 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2009-08-24",
-   "num_reformas": 7,
+   "ultima_reforma": "2010-04-27",
+   "num_reformas": 8,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
@@ -2017,7 +2017,8 @@
     "1996-08-22",
     "2007-11-13",
     "2008-05-07",
-    "2009-08-24"
+    "2009-08-24",
+    "2010-04-27"
    ],
    "archivo": "articulos/122.md"
   },
