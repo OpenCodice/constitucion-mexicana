@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2010-04-27",
+ "version": "2010-07-29",
  "articulos": [
   {
    "clave": "001",
@@ -246,11 +246,12 @@
    "etiqueta": "Artículo 17.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 2,
+   "ultima_reforma": "2010-07-29",
+   "num_reformas": 3,
    "reformas": [
     "1987-03-17",
-    "2008-06-18"
+    "2008-06-18",
+    "2010-07-29"
    ],
    "archivo": "articulos/017.md"
   },
