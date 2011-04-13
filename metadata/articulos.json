@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2010-07-29",
+ "version": "2011-04-13",
  "articulos": [
   {
    "clave": "001",
@@ -664,14 +664,15 @@
    "etiqueta": "Artículo 43.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 5,
+   "ultima_reforma": "2011-04-13",
+   "num_reformas": 6,
    "reformas": [
     "1931-02-07",
     "1931-12-19",
     "1935-01-16",
     "1952-01-16",
-    "1974-10-08"
+    "1974-10-08",
+    "2011-04-13"
    ],
    "archivo": "articulos/043.md"
   },
