@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2011-04-13",
+ "version": "2011-06-06",
  "articulos": [
   {
    "clave": "001",
@@ -1522,8 +1522,8 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1999-06-11",
-   "num_reformas": 11,
+   "ultima_reforma": "2011-06-06",
+   "num_reformas": 12,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
@@ -1535,7 +1535,8 @@
     "1987-08-10",
     "1994-12-31",
     "1996-08-22",
-    "1999-06-11"
+    "1999-06-11",
+    "2011-06-06"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1688,10 +1689,11 @@
    "etiqueta": "Artículo 103.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 1,
+   "ultima_reforma": "2011-06-06",
+   "num_reformas": 2,
    "reformas": [
-    "1994-12-31"
+    "1994-12-31",
+    "2011-06-06"
    ],
    "archivo": "articulos/103.md"
   },
@@ -1702,8 +1704,8 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 7,
+   "ultima_reforma": "2011-06-06",
+   "num_reformas": 8,
    "reformas": [
     "1934-01-18",
     "1946-12-30",
@@ -1711,7 +1713,8 @@
     "1974-10-08",
     "1987-08-10",
     "1993-10-25",
-    "1994-12-31"
+    "1994-12-31",
+    "2011-06-06"
    ],
    "archivo": "articulos/104.md"
   },
@@ -1756,8 +1759,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1999-06-11",
-   "num_reformas": 14,
+   "ultima_reforma": "2011-06-06",
+   "num_reformas": 15,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1772,7 +1775,8 @@
     "1993-09-03",
     "1993-10-25",
     "1994-12-31",
-    "1999-06-11"
+    "1999-06-11",
+    "2011-06-06"
    ],
    "archivo": "articulos/107.md"
   },
