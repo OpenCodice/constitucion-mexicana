@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2011-06-06",
+ "version": "2011-06-10",
  "articulos": [
   {
    "clave": "001",
@@ -9,11 +9,12 @@
    "etiqueta": "Artículo 1o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2006-12-04",
-   "num_reformas": 2,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 3,
    "reformas": [
     "2001-08-14",
-    "2006-12-04"
+    "2006-12-04",
+    "2011-06-10"
    ],
    "archivo": "articulos/001.md"
   },
@@ -38,8 +39,8 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2002-11-12",
-   "num_reformas": 7,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 8,
    "reformas": [
     "1934-12-13",
     "1946-12-30",
@@ -47,7 +48,8 @@
     "1992-01-28",
     "1993-03-05",
     "1993-03-09",
-    "2002-11-12"
+    "2002-11-12",
+    "2011-06-10"
    ],
    "archivo": "articulos/003.md"
   },
@@ -164,9 +166,11 @@
    "etiqueta": "Artículo 11.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 1,
+   "reformas": [
+    "2011-06-10"
+   ],
    "archivo": "articulos/011.md"
   },
   {
@@ -214,9 +218,11 @@
    "etiqueta": "Artículo 15.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 1,
+   "reformas": [
+    "2011-06-10"
+   ],
    "archivo": "articulos/015.md"
   },
   {
@@ -262,14 +268,15 @@
    "etiqueta": "Artículo 18.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 5,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 6,
    "reformas": [
     "1965-02-23",
     "1977-02-04",
     "2001-08-14",
     "2005-12-12",
-    "2008-06-18"
+    "2008-06-18",
+    "2011-06-10"
    ],
    "archivo": "articulos/018.md"
   },
@@ -457,11 +464,12 @@
    "etiqueta": "Artículo 29.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2007-08-02",
-   "num_reformas": 2,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 3,
    "reformas": [
     "1981-04-21",
-    "2007-08-02"
+    "2007-08-02",
+    "2011-06-10"
    ],
    "archivo": "articulos/029.md"
   },
@@ -521,9 +529,11 @@
    "etiqueta": "Artículo 33.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 1,
+   "reformas": [
+    "2011-06-10"
+   ],
    "archivo": "articulos/033.md"
   },
   {
@@ -1437,8 +1447,8 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "2007-02-12",
-   "num_reformas": 12,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 13,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1451,7 +1461,8 @@
     "1993-10-25",
     "1994-12-31",
     "2004-04-05",
-    "2007-02-12"
+    "2007-02-12",
+    "2011-06-10"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1578,8 +1589,8 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2007-11-13",
-   "num_reformas": 9,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 10,
    "reformas": [
     "1928-08-20",
     "1940-09-11",
@@ -1589,7 +1600,8 @@
     "1987-08-10",
     "1994-12-31",
     "1999-06-11",
-    "2007-11-13"
+    "2007-11-13",
+    "2011-06-10"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1671,14 +1683,15 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1999-09-13",
-   "num_reformas": 5,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 6,
    "reformas": [
     "1940-09-11",
     "1967-10-25",
     "1992-01-28",
     "1994-12-31",
-    "1999-09-13"
+    "1999-09-13",
+    "2011-06-10"
    ],
    "archivo": "articulos/102.md"
   },
@@ -1725,15 +1738,16 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2006-09-14",
-   "num_reformas": 6,
+   "ultima_reforma": "2011-06-10",
+   "num_reformas": 7,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
     "1994-12-31",
     "1996-08-22",
     "2005-12-08",
-    "2006-09-14"
+    "2006-09-14",
+    "2011-06-10"
    ],
    "archivo": "articulos/105.md"
   },

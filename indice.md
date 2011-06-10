@@ -2,7 +2,7 @@
 
 ## Título Primero
 
-### Capítulo I. De las Garantías Individuales
+### Capítulo I. De los Derechos Humanos y sus Garantías
 
 - [Artículo 1o.](articulos/001.md)
 - [Artículo 2o.](articulos/002.md)
