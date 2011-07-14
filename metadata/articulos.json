@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2011-06-10",
+ "version": "2011-07-14",
  "articulos": [
   {
    "clave": "001",
@@ -287,12 +287,13 @@
    "etiqueta": "Artículo 19.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 3,
+   "ultima_reforma": "2011-07-14",
+   "num_reformas": 4,
    "reformas": [
     "1993-09-03",
     "1999-03-08",
-    "2008-06-18"
+    "2008-06-18",
+    "2011-07-14"
    ],
    "archivo": "articulos/019.md"
   },
@@ -303,8 +304,8 @@
    "etiqueta": "Artículo 20.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 7,
+   "ultima_reforma": "2011-07-14",
+   "num_reformas": 8,
    "reformas": [
     "1917-02-06",
     "1948-12-02",
@@ -312,7 +313,8 @@
     "1993-09-03",
     "1996-07-03",
     "2000-09-21",
-    "2008-06-18"
+    "2008-06-18",
+    "2011-07-14"
    ],
    "archivo": "articulos/020.md"
   },
@@ -1130,8 +1132,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2009-05-04",
-   "num_reformas": 56,
+   "ultima_reforma": "2011-07-14",
+   "num_reformas": 57,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1188,7 +1190,8 @@
     "2008-05-07",
     "2008-06-18",
     "2009-04-30",
-    "2009-05-04"
+    "2009-05-04",
+    "2011-07-14"
    ],
    "archivo": "articulos/073.md"
   },
