@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2011-07-14",
+ "version": "2011-08-17",
  "articulos": [
   {
    "clave": "001",
@@ -1106,9 +1106,11 @@
    "etiqueta": "Artículo 71.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2011-08-17",
+   "num_reformas": 1,
+   "reformas": [
+    "2011-08-17"
+   ],
    "archivo": "articulos/071.md"
   },
   {
@@ -1118,10 +1120,11 @@
    "etiqueta": "Artículo 72.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1923-11-24",
-   "num_reformas": 1,
+   "ultima_reforma": "2011-08-17",
+   "num_reformas": 2,
    "reformas": [
-    "1923-11-24"
+    "1923-11-24",
+    "2011-08-17"
    ],
    "archivo": "articulos/072.md"
   },
@@ -1280,12 +1283,13 @@
    "etiqueta": "Artículo 78.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1999-07-30",
-   "num_reformas": 3,
+   "ultima_reforma": "2011-08-17",
+   "num_reformas": 4,
    "reformas": [
     "1980-12-29",
     "1987-08-10",
-    "1999-07-30"
+    "1999-07-30",
+    "2011-08-17"
    ],
    "archivo": "articulos/078.md"
   },
