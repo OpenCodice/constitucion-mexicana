@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2012-02-08",
+ "version": "2012-02-09",
  "articulos": [
   {
    "clave": "001",
@@ -39,8 +39,8 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2011-06-10",
-   "num_reformas": 8,
+   "ultima_reforma": "2012-02-09",
+   "num_reformas": 9,
    "reformas": [
     "1934-12-13",
     "1946-12-30",
@@ -49,7 +49,8 @@
     "1993-03-05",
     "1993-03-09",
     "2002-11-12",
-    "2011-06-10"
+    "2011-06-10",
+    "2012-02-09"
    ],
    "archivo": "articulos/003.md"
   },
@@ -503,12 +504,13 @@
    "etiqueta": "Artículo 31.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2002-11-12",
-   "num_reformas": 3,
+   "ultima_reforma": "2012-02-09",
+   "num_reformas": 4,
    "reformas": [
     "1993-03-05",
     "1993-10-25",
-    "2002-11-12"
+    "2002-11-12",
+    "2012-02-09"
    ],
    "archivo": "articulos/031.md"
   },
