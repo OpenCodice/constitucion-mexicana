@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2012-10-15",
+ "version": "2012-11-30",
  "articulos": [
   {
    "clave": "001",
@@ -638,9 +638,11 @@
    "etiqueta": "Artículo 40.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2012-11-30",
+   "num_reformas": 1,
+   "reformas": [
+    "2012-11-30"
+   ],
    "archivo": "articulos/040.md"
   },
   {
