@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2013-06-11",
+ "version": "2013-07-19",
  "articulos": [
   {
    "clave": "001",
@@ -381,10 +381,11 @@
    "etiqueta": "Artículo 24.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1992-01-28",
-   "num_reformas": 1,
+   "ultima_reforma": "2013-07-19",
+   "num_reformas": 2,
    "reformas": [
-    "1992-01-28"
+    "1992-01-28",
+    "2013-07-19"
    ],
    "archivo": "articulos/024.md"
   },
