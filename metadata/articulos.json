@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2013-07-19",
+ "version": "2013-09-30",
  "articulos": [
   {
    "clave": "001",
@@ -607,12 +607,13 @@
    "etiqueta": "Artículo 37.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1997-03-20",
-   "num_reformas": 3,
+   "ultima_reforma": "2013-09-30",
+   "num_reformas": 4,
    "reformas": [
     "1917-02-06",
     "1934-01-18",
-    "1997-03-20"
+    "1997-03-20",
+    "2013-09-30"
    ],
    "archivo": "articulos/037.md"
   },
