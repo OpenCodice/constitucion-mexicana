@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2013-10-08",
+ "version": "2013-12-20",
  "articulos": [
   {
    "clave": "001",
@@ -396,12 +396,13 @@
    "etiqueta": "Artículo 25.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2013-06-05",
-   "num_reformas": 3,
+   "ultima_reforma": "2013-12-20",
+   "num_reformas": 4,
    "reformas": [
     "1983-02-03",
     "1999-06-28",
-    "2013-06-05"
+    "2013-06-05",
+    "2013-12-20"
    ],
    "archivo": "articulos/025.md"
   },
@@ -428,8 +429,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2013-06-11",
-   "num_reformas": 19,
+   "ultima_reforma": "2013-12-20",
+   "num_reformas": 20,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -449,7 +450,8 @@
     "1992-01-06",
     "1992-01-28",
     "2011-10-13",
-    "2013-06-11"
+    "2013-06-11",
+    "2013-12-20"
    ],
    "archivo": "articulos/027.md"
   },
@@ -460,8 +462,8 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2013-06-11",
-   "num_reformas": 7,
+   "ultima_reforma": "2013-12-20",
+   "num_reformas": 8,
    "reformas": [
     "1982-11-17",
     "1983-02-03",
@@ -469,7 +471,8 @@
     "1993-08-20",
     "1993-08-23",
     "1995-03-02",
-    "2013-06-11"
+    "2013-06-11",
+    "2013-12-20"
    ],
    "archivo": "articulos/028.md"
   },
