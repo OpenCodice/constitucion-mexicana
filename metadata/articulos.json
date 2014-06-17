@@ -1885,14 +1885,15 @@
    "etiqueta": "Artículo 108.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2014-02-07",
-   "num_reformas": 5,
+   "ultima_reforma": "2014-06-17",
+   "num_reformas": 6,
    "reformas": [
     "1982-12-28",
     "1994-12-31",
     "1996-08-22",
     "2007-11-13",
-    "2014-02-07"
+    "2014-02-07",
+    "2014-06-17"
    ],
    "archivo": "articulos/108.md"
   },
