@@ -2149,8 +2149,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2009-08-24",
-   "num_reformas": 24,
+   "ultima_reforma": "2014-06-17",
+   "num_reformas": 25,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2175,7 +2175,8 @@
     "1994-12-31",
     "1999-03-08",
     "2008-06-18",
-    "2009-08-24"
+    "2009-08-24",
+    "2014-06-17"
    ],
    "archivo": "articulos/123.md"
   },
