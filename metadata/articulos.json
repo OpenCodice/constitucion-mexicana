@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2014-06-17",
+ "version": "2014-07-07",
  "articulos": [
   {
    "clave": "001",
@@ -671,8 +671,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 7,
+   "ultima_reforma": "2014-07-07",
+   "num_reformas": 8,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -680,7 +680,8 @@
     "1994-04-19",
     "1996-08-22",
     "2007-11-13",
-    "2014-02-10"
+    "2014-02-10",
+    "2014-07-07"
    ],
    "archivo": "articulos/041.md"
   },
