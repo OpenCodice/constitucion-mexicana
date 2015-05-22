@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2014-07-07",
+ "version": "2015-05-22",
  "articulos": [
   {
    "clave": "001",
@@ -25,10 +25,11 @@
    "etiqueta": "Artículo 2o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2001-08-14",
-   "num_reformas": 1,
+   "ultima_reforma": "2015-05-22",
+   "num_reformas": 2,
    "reformas": [
-    "2001-08-14"
+    "2001-08-14",
+    "2015-05-22"
    ],
    "archivo": "articulos/002.md"
   },
