@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2015-05-26",
+ "version": "2015-05-27",
  "articulos": [
   {
    "clave": "001",
@@ -354,14 +354,15 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 5,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 6,
    "reformas": [
     "1982-12-28",
     "1996-07-03",
     "1999-03-08",
     "2005-12-09",
-    "2008-06-18"
+    "2008-06-18",
+    "2015-05-27"
    ],
    "archivo": "articulos/022.md"
   },
@@ -467,8 +468,8 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 9,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 10,
    "reformas": [
     "1982-11-17",
     "1983-02-03",
@@ -478,7 +479,8 @@
     "1995-03-02",
     "2013-06-11",
     "2013-12-20",
-    "2014-02-10"
+    "2014-02-10",
+    "2015-05-27"
    ],
    "archivo": "articulos/028.md"
   },
@@ -673,8 +675,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2014-07-07",
-   "num_reformas": 8,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 9,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -683,7 +685,8 @@
     "1996-08-22",
     "2007-11-13",
     "2014-02-10",
-    "2014-07-07"
+    "2014-07-07",
+    "2015-05-27"
    ],
    "archivo": "articulos/041.md"
   },
@@ -1175,8 +1178,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2015-05-26",
-   "num_reformas": 67,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 68,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1244,7 +1247,8 @@
     "2013-12-27",
     "2014-02-07",
     "2014-02-10",
-    "2015-05-26"
+    "2015-05-26",
+    "2015-05-27"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1255,8 +1259,8 @@
    "etiqueta": "Artículo 74.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 16,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 17,
    "reformas": [
     "1928-08-20",
     "1971-07-06",
@@ -1273,7 +1277,8 @@
     "2004-07-30",
     "2008-05-07",
     "2012-08-09",
-    "2014-02-10"
+    "2014-02-10",
+    "2015-05-27"
    ],
    "archivo": "articulos/074.md"
   },
@@ -1298,8 +1303,8 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 13,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 14,
    "reformas": [
     "1928-08-20",
     "1944-02-10",
@@ -1313,7 +1318,8 @@
     "2012-08-09",
     "2012-10-15",
     "2014-02-07",
-    "2014-02-10"
+    "2014-02-10",
+    "2015-05-27"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1359,8 +1365,8 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2015-05-26",
-   "num_reformas": 13,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 14,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1374,7 +1380,8 @@
     "1994-12-31",
     "1999-07-30",
     "2008-05-07",
-    "2015-05-26"
+    "2015-05-26",
+    "2015-05-27"
    ],
    "archivo": "articulos/079.md"
   },
@@ -1801,8 +1808,8 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2011-06-06",
-   "num_reformas": 8,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 9,
    "reformas": [
     "1934-01-18",
     "1946-12-30",
@@ -1811,7 +1818,8 @@
     "1987-08-10",
     "1993-10-25",
     "1994-12-31",
-    "2011-06-06"
+    "2011-06-06",
+    "2015-05-27"
    ],
    "archivo": "articulos/104.md"
   },
@@ -1890,15 +1898,16 @@
    "etiqueta": "Artículo 108.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2014-06-17",
-   "num_reformas": 6,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 7,
    "reformas": [
     "1982-12-28",
     "1994-12-31",
     "1996-08-22",
     "2007-11-13",
     "2014-02-07",
-    "2014-06-17"
+    "2014-06-17",
+    "2015-05-27"
    ],
    "archivo": "articulos/108.md"
   },
@@ -1909,10 +1918,11 @@
    "etiqueta": "Artículo 109.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 1,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 2,
    "reformas": [
-    "1982-12-28"
+    "1982-12-28",
+    "2015-05-27"
    ],
    "archivo": "articulos/109.md"
   },
@@ -1980,11 +1990,12 @@
    "etiqueta": "Artículo 113.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2002-06-14",
-   "num_reformas": 2,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 3,
    "reformas": [
     "1982-12-28",
-    "2002-06-14"
+    "2002-06-14",
+    "2015-05-27"
    ],
    "archivo": "articulos/113.md"
   },
@@ -1995,10 +2006,11 @@
    "etiqueta": "Artículo 114.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "1982-12-28",
-   "num_reformas": 1,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 2,
    "reformas": [
-    "1982-12-28"
+    "1982-12-28",
+    "2015-05-27"
    ],
    "archivo": "articulos/114.md"
   },
@@ -2036,8 +2048,8 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2015-05-26",
-   "num_reformas": 12,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 13,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
@@ -2050,7 +2062,8 @@
     "2013-12-27",
     "2014-02-07",
     "2014-02-10",
-    "2015-05-26"
+    "2015-05-26",
+    "2015-05-27"
    ],
    "archivo": "articulos/116.md"
   },
@@ -2131,8 +2144,8 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 12,
+   "ultima_reforma": "2015-05-27",
+   "num_reformas": 13,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
@@ -2145,7 +2158,8 @@
     "2012-08-09",
     "2013-12-27",
     "2014-02-07",
-    "2014-02-10"
+    "2014-02-10",
+    "2015-05-27"
    ],
    "archivo": "articulos/122.md"
   },

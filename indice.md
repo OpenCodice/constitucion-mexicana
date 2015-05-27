@@ -158,7 +158,7 @@
 - [Artículo 106.](articulos/106.md)
 - [Artículo 107.](articulos/107.md)
 
-## Título Cuarto. De las responsabilidades de los servidores públicos y patrimonial del Estado.
+## Título Cuarto. De las Responsabilidades de los Servidores Públicos, Particulares Vinculados con faltas administrativas graves o hechos de Corrupción, y Patrimonial del Estado.
 
 - [Artículo 108.](articulos/108.md)
 - [Artículo 109.](articulos/109.md)
