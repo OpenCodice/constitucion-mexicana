@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2015-05-27",
+ "version": "2015-07-02",
  "articulos": [
   {
    "clave": "001",
@@ -279,15 +279,16 @@
    "etiqueta": "Artículo 18.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2011-06-10",
-   "num_reformas": 6,
+   "ultima_reforma": "2015-07-02",
+   "num_reformas": 7,
    "reformas": [
     "1965-02-23",
     "1977-02-04",
     "2001-08-14",
     "2005-12-12",
     "2008-06-18",
-    "2011-06-10"
+    "2011-06-10",
+    "2015-07-02"
    ],
    "archivo": "articulos/018.md"
   },
@@ -1178,8 +1179,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 68,
+   "ultima_reforma": "2015-07-02",
+   "num_reformas": 69,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1248,7 +1249,8 @@
     "2014-02-07",
     "2014-02-10",
     "2015-05-26",
-    "2015-05-27"
+    "2015-05-27",
+    "2015-07-02"
    ],
    "archivo": "articulos/073.md"
   },
