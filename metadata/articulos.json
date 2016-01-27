@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2015-07-10",
+ "version": "2016-01-27",
  "articulos": [
   {
    "clave": "001",
@@ -419,13 +419,14 @@
    "etiqueta": "Artículo 26.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 4,
+   "ultima_reforma": "2016-01-27",
+   "num_reformas": 5,
    "reformas": [
     "1983-02-03",
     "2006-04-07",
     "2013-06-05",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-27"
    ],
    "archivo": "articulos/026.md"
   },
@@ -676,8 +677,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 9,
+   "ultima_reforma": "2016-01-27",
+   "num_reformas": 10,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -687,7 +688,8 @@
     "2007-11-13",
     "2014-02-10",
     "2014-07-07",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-27"
    ],
    "archivo": "articulos/041.md"
   },
@@ -2173,8 +2175,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2014-06-17",
-   "num_reformas": 25,
+   "ultima_reforma": "2016-01-27",
+   "num_reformas": 26,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2200,7 +2202,8 @@
     "1999-03-08",
     "2008-06-18",
     "2009-08-24",
-    "2014-06-17"
+    "2014-06-17",
+    "2016-01-27"
    ],
    "archivo": "articulos/123.md"
   },
