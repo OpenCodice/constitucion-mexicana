@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2016-01-27",
+ "version": "2016-01-29",
  "articulos": [
   {
    "clave": "001",
@@ -25,11 +25,12 @@
    "etiqueta": "Artículo 2o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2015-05-22",
-   "num_reformas": 2,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 3,
    "reformas": [
     "2001-08-14",
-    "2015-05-22"
+    "2015-05-22",
+    "2016-01-29"
    ],
    "archivo": "articulos/002.md"
   },
@@ -40,8 +41,8 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2013-02-26",
-   "num_reformas": 10,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 11,
    "reformas": [
     "1934-12-13",
     "1946-12-30",
@@ -52,7 +53,8 @@
     "2002-11-12",
     "2011-06-10",
     "2012-02-09",
-    "2013-02-26"
+    "2013-02-26",
+    "2016-01-29"
    ],
    "archivo": "articulos/003.md"
   },
@@ -90,13 +92,14 @@
    "etiqueta": "Artículo 5o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "1992-01-28",
-   "num_reformas": 4,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 5,
    "reformas": [
     "1942-11-17",
     "1974-12-31",
     "1990-04-06",
-    "1992-01-28"
+    "1992-01-28",
+    "2016-01-29"
    ],
    "archivo": "articulos/005.md"
   },
@@ -107,14 +110,15 @@
    "etiqueta": "Artículo 6o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2014-02-07",
-   "num_reformas": 5,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 6,
    "reformas": [
     "1977-12-06",
     "2007-07-20",
     "2007-11-13",
     "2013-06-11",
-    "2014-02-07"
+    "2014-02-07",
+    "2016-01-29"
    ],
    "archivo": "articulos/006.md"
   },
@@ -263,12 +267,13 @@
    "etiqueta": "Artículo 17.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2010-07-29",
-   "num_reformas": 3,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 4,
    "reformas": [
     "1987-03-17",
     "2008-06-18",
-    "2010-07-29"
+    "2010-07-29",
+    "2016-01-29"
    ],
    "archivo": "articulos/017.md"
   },
@@ -279,8 +284,8 @@
    "etiqueta": "Artículo 18.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2015-07-02",
-   "num_reformas": 7,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 8,
    "reformas": [
     "1965-02-23",
     "1977-02-04",
@@ -288,7 +293,8 @@
     "2005-12-12",
     "2008-06-18",
     "2011-06-10",
-    "2015-07-02"
+    "2015-07-02",
+    "2016-01-29"
    ],
    "archivo": "articulos/018.md"
   },
@@ -337,14 +343,15 @@
    "etiqueta": "Artículo 21.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2008-06-18",
-   "num_reformas": 5,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 6,
    "reformas": [
     "1983-02-03",
     "1994-12-31",
     "1996-07-03",
     "2005-06-20",
-    "2008-06-18"
+    "2008-06-18",
+    "2016-01-29"
    ],
    "archivo": "articulos/021.md"
   },
@@ -419,14 +426,15 @@
    "etiqueta": "Artículo 26.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-27",
-   "num_reformas": 5,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 6,
    "reformas": [
     "1983-02-03",
     "2006-04-07",
     "2013-06-05",
     "2014-02-10",
-    "2016-01-27"
+    "2016-01-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/026.md"
   },
@@ -437,8 +445,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2013-12-20",
-   "num_reformas": 20,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 21,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -459,7 +467,8 @@
     "1992-01-28",
     "2011-10-13",
     "2013-06-11",
-    "2013-12-20"
+    "2013-12-20",
+    "2016-01-29"
    ],
    "archivo": "articulos/027.md"
   },
@@ -470,8 +479,8 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 10,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 11,
    "reformas": [
     "1982-11-17",
     "1983-02-03",
@@ -482,7 +491,8 @@
     "2013-06-11",
     "2013-12-20",
     "2014-02-10",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/028.md"
   },
@@ -527,13 +537,14 @@
    "etiqueta": "Artículo 31.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2012-02-09",
-   "num_reformas": 4,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 5,
    "reformas": [
     "1993-03-05",
     "1993-10-25",
     "2002-11-12",
-    "2012-02-09"
+    "2012-02-09",
+    "2016-01-29"
    ],
    "archivo": "articulos/031.md"
   },
@@ -606,12 +617,13 @@
    "etiqueta": "Artículo 36.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2012-08-09",
-   "num_reformas": 3,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 4,
    "reformas": [
     "1990-04-06",
     "1996-08-22",
-    "2012-08-09"
+    "2012-08-09",
+    "2016-01-29"
    ],
    "archivo": "articulos/036.md"
   },
@@ -663,10 +675,11 @@
    "etiqueta": "Artículo 40.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2012-11-30",
-   "num_reformas": 1,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 2,
    "reformas": [
-    "2012-11-30"
+    "2012-11-30",
+    "2016-01-29"
    ],
    "archivo": "articulos/040.md"
   },
@@ -677,8 +690,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-27",
-   "num_reformas": 10,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 11,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -689,7 +702,8 @@
     "2014-02-10",
     "2014-07-07",
     "2015-05-27",
-    "2016-01-27"
+    "2016-01-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/041.md"
   },
@@ -715,15 +729,16 @@
    "etiqueta": "Artículo 43.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2011-04-13",
-   "num_reformas": 6,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 7,
    "reformas": [
     "1931-02-07",
     "1931-12-19",
     "1935-01-16",
     "1952-01-16",
     "1974-10-08",
-    "2011-04-13"
+    "2011-04-13",
+    "2016-01-29"
    ],
    "archivo": "articulos/043.md"
   },
@@ -734,10 +749,11 @@
    "etiqueta": "Artículo 44.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1993-10-25",
-   "num_reformas": 1,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 2,
    "reformas": [
-    "1993-10-25"
+    "1993-10-25",
+    "2016-01-29"
    ],
    "archivo": "articulos/044.md"
   },
@@ -872,11 +888,12 @@
    "etiqueta": "Artículo 53.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1986-12-15",
-   "num_reformas": 2,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 3,
    "reformas": [
     "1977-12-06",
-    "1986-12-15"
+    "1986-12-15",
+    "2016-01-29"
    ],
    "archivo": "articulos/053.md"
   },
@@ -908,8 +925,8 @@
    "etiqueta": "Artículo 55.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 7,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 8,
    "reformas": [
     "1933-04-29",
     "1972-02-14",
@@ -917,7 +934,8 @@
     "1977-12-06",
     "1994-12-31",
     "2007-06-19",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/055.md"
   },
@@ -928,13 +946,14 @@
    "etiqueta": "Artículo 56.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 4,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 5,
    "reformas": [
     "1933-04-29",
     "1986-12-15",
     "1993-09-03",
-    "1996-08-22"
+    "1996-08-22",
+    "2016-01-29"
    ],
    "archivo": "articulos/056.md"
   },
@@ -1021,9 +1040,11 @@
    "etiqueta": "Artículo 62.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 1,
+   "reformas": [
+    "2016-01-29"
+   ],
    "archivo": "articulos/062.md"
   },
   {
@@ -1151,11 +1172,12 @@
    "etiqueta": "Artículo 71.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2012-08-09",
-   "num_reformas": 2,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 3,
    "reformas": [
     "2011-08-17",
-    "2012-08-09"
+    "2012-08-09",
+    "2016-01-29"
    ],
    "archivo": "articulos/071.md"
   },
@@ -1181,8 +1203,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2015-07-10",
-   "num_reformas": 70,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 71,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1253,7 +1275,8 @@
     "2015-05-26",
     "2015-05-27",
     "2015-07-02",
-    "2015-07-10"
+    "2015-07-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/073.md"
   },
@@ -1308,8 +1331,8 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 14,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 15,
    "reformas": [
     "1928-08-20",
     "1944-02-10",
@@ -1324,7 +1347,8 @@
     "2012-10-15",
     "2014-02-07",
     "2014-02-10",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1370,8 +1394,8 @@
    "etiqueta": "Artículo 79.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 14,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 15,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1386,7 +1410,8 @@
     "1999-07-30",
     "2008-05-07",
     "2015-05-26",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/079.md"
   },
@@ -1421,8 +1446,8 @@
    "etiqueta": "Artículo 82.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 7,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 8,
    "reformas": [
     "1927-01-22",
     "1943-01-08",
@@ -1430,7 +1455,8 @@
     "1993-08-20",
     "1994-07-01",
     "2007-06-19",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/082.md"
   },
@@ -1534,8 +1560,8 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 16,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 17,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1552,7 +1578,8 @@
     "2011-06-10",
     "2012-08-09",
     "2014-02-07",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1651,13 +1678,14 @@
    "etiqueta": "Artículo 95.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 4,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 5,
    "reformas": [
     "1934-12-15",
     "1994-12-31",
     "2007-08-02",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/095.md"
   },
@@ -1762,12 +1790,13 @@
    "etiqueta": "Artículo 101.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1996-08-22",
-   "num_reformas": 3,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 4,
    "reformas": [
     "1987-08-10",
     "1994-12-31",
-    "1996-08-22"
+    "1996-08-22",
+    "2016-01-29"
    ],
    "archivo": "articulos/101.md"
   },
@@ -1778,8 +1807,8 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 7,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 8,
    "reformas": [
     "1940-09-11",
     "1967-10-25",
@@ -1787,7 +1816,8 @@
     "1994-12-31",
     "1999-09-13",
     "2011-06-10",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/102.md"
   },
@@ -1798,11 +1828,12 @@
    "etiqueta": "Artículo 103.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2011-06-06",
-   "num_reformas": 2,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 3,
    "reformas": [
     "1994-12-31",
-    "2011-06-06"
+    "2011-06-06",
+    "2016-01-29"
    ],
    "archivo": "articulos/103.md"
   },
@@ -1813,8 +1844,8 @@
    "etiqueta": "Artículo 104.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 9,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 10,
    "reformas": [
     "1934-01-18",
     "1946-12-30",
@@ -1824,7 +1855,8 @@
     "1993-10-25",
     "1994-12-31",
     "2011-06-06",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/104.md"
   },
@@ -1835,8 +1867,8 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 11,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 12,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
@@ -1848,7 +1880,8 @@
     "2012-10-15",
     "2013-06-11",
     "2014-02-07",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/105.md"
   },
@@ -1859,11 +1892,12 @@
    "etiqueta": "Artículo 106.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1994-12-31",
-   "num_reformas": 2,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 3,
    "reformas": [
     "1986-04-07",
-    "1994-12-31"
+    "1994-12-31",
+    "2016-01-29"
    ],
    "archivo": "articulos/106.md"
   },
@@ -1874,8 +1908,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 16,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 17,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1892,7 +1926,8 @@
     "1994-12-31",
     "1999-06-11",
     "2011-06-06",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/107.md"
   },
@@ -1903,8 +1938,8 @@
    "etiqueta": "Artículo 108.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 7,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 8,
    "reformas": [
     "1982-12-28",
     "1994-12-31",
@@ -1912,7 +1947,8 @@
     "2007-11-13",
     "2014-02-07",
     "2014-06-17",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/108.md"
   },
@@ -1938,8 +1974,8 @@
    "etiqueta": "Artículo 110.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 7,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 8,
    "reformas": [
     "1982-12-28",
     "1987-08-10",
@@ -1947,7 +1983,8 @@
     "1996-08-22",
     "2007-08-02",
     "2014-02-07",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/110.md"
   },
@@ -1958,8 +1995,8 @@
    "etiqueta": "Artículo 111.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 10,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 11,
    "reformas": [
     "1928-08-20",
     "1944-09-21",
@@ -1970,7 +2007,8 @@
     "1996-08-22",
     "2007-08-02",
     "2014-02-07",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/111.md"
   },
@@ -2026,8 +2064,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 14,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 15,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -2042,7 +2080,8 @@
     "2001-08-14",
     "2008-06-18",
     "2009-08-24",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/115.md"
   },
@@ -2079,14 +2118,15 @@
    "etiqueta": "Artículo 117.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2015-05-26",
-   "num_reformas": 5,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 6,
    "reformas": [
     "1942-10-24",
     "1946-12-30",
     "1966-10-21",
     "1981-04-21",
-    "2015-05-26"
+    "2015-05-26",
+    "2016-01-29"
    ],
    "archivo": "articulos/117.md"
   },
@@ -2109,12 +2149,13 @@
    "etiqueta": "Artículo 119.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 3,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 4,
    "reformas": [
     "1993-09-03",
     "1993-10-25",
-    "2014-02-10"
+    "2014-02-10",
+    "2016-01-29"
    ],
    "archivo": "articulos/119.md"
   },
@@ -2125,9 +2166,11 @@
    "etiqueta": "Artículo 120.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 1,
+   "reformas": [
+    "2016-01-29"
+   ],
    "archivo": "articulos/120.md"
   },
   {
@@ -2137,9 +2180,11 @@
    "etiqueta": "Artículo 121.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 1,
+   "reformas": [
+    "2016-01-29"
+   ],
    "archivo": "articulos/121.md"
   },
   {
@@ -2149,8 +2194,8 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 13,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 14,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
@@ -2164,7 +2209,8 @@
     "2013-12-27",
     "2014-02-07",
     "2014-02-10",
-    "2015-05-27"
+    "2015-05-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/122.md"
   },
@@ -2175,8 +2221,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2016-01-27",
-   "num_reformas": 26,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 27,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2203,7 +2249,8 @@
     "2008-06-18",
     "2009-08-24",
     "2014-06-17",
-    "2016-01-27"
+    "2016-01-27",
+    "2016-01-29"
    ],
    "archivo": "articulos/123.md"
   },
@@ -2214,9 +2261,11 @@
    "etiqueta": "Artículo 124.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 1,
+   "reformas": [
+    "2016-01-29"
+   ],
    "archivo": "articulos/124.md"
   },
   {
@@ -2226,9 +2275,11 @@
    "etiqueta": "Artículo 125.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 1,
+   "reformas": [
+    "2016-01-29"
+   ],
    "archivo": "articulos/125.md"
   },
   {
@@ -2250,12 +2301,13 @@
    "etiqueta": "Artículo 127.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "2009-08-24",
-   "num_reformas": 3,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 4,
    "reformas": [
     "1982-12-28",
     "1987-08-10",
-    "2009-08-24"
+    "2009-08-24",
+    "2016-01-29"
    ],
    "archivo": "articulos/127.md"
   },
@@ -2290,10 +2342,11 @@
    "etiqueta": "Artículo 130.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "1992-01-28",
-   "num_reformas": 1,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 2,
    "reformas": [
-    "1992-01-28"
+    "1992-01-28",
+    "2016-01-29"
    ],
    "archivo": "articulos/130.md"
   },
@@ -2304,11 +2357,12 @@
    "etiqueta": "Artículo 131.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "1974-10-08",
-   "num_reformas": 2,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 3,
    "reformas": [
     "1951-03-28",
-    "1974-10-08"
+    "1974-10-08",
+    "2016-01-29"
    ],
    "archivo": "articulos/131.md"
   },
@@ -2331,10 +2385,11 @@
    "etiqueta": "Artículo 133.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "1934-01-18",
-   "num_reformas": 1,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 2,
    "reformas": [
-    "1934-01-18"
+    "1934-01-18",
+    "2016-01-29"
    ],
    "archivo": "articulos/133.md"
   },
@@ -2345,12 +2400,13 @@
    "etiqueta": "Artículo 134.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "2008-05-07",
-   "num_reformas": 3,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 4,
    "reformas": [
     "1982-12-28",
     "2007-11-13",
-    "2008-05-07"
+    "2008-05-07",
+    "2016-01-29"
    ],
    "archivo": "articulos/134.md"
   },
@@ -2361,10 +2417,11 @@
    "etiqueta": "Artículo 135.",
    "titulo": "Título Octavo",
    "capitulo": "",
-   "ultima_reforma": "1966-10-21",
-   "num_reformas": 1,
+   "ultima_reforma": "2016-01-29",
+   "num_reformas": 2,
    "reformas": [
-    "1966-10-21"
+    "1966-10-21",
+    "2016-01-29"
    ],
    "archivo": "articulos/135.md"
   },
