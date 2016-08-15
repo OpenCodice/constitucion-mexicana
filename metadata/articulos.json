@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2016-07-25",
+ "version": "2016-08-15",
  "articulos": [
   {
    "clave": "001",
@@ -181,10 +181,11 @@
    "etiqueta": "Artículo 11.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2011-06-10",
-   "num_reformas": 1,
+   "ultima_reforma": "2016-08-15",
+   "num_reformas": 2,
    "reformas": [
-    "2011-06-10"
+    "2011-06-10",
+    "2016-08-15"
    ],
    "archivo": "articulos/011.md"
   },
