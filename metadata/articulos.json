@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2017-02-05",
+ "version": "2017-02-24",
  "articulos": [
   {
    "clave": "001",
@@ -1912,8 +1912,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 17,
+   "ultima_reforma": "2017-02-24",
+   "num_reformas": 18,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1931,7 +1931,8 @@
     "1999-06-11",
     "2011-06-06",
     "2014-02-10",
-    "2016-01-29"
+    "2016-01-29",
+    "2017-02-24"
    ],
    "archivo": "articulos/107.md"
   },
@@ -2225,8 +2226,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 27,
+   "ultima_reforma": "2017-02-24",
+   "num_reformas": 28,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2254,7 +2255,8 @@
     "2009-08-24",
     "2014-06-17",
     "2016-01-27",
-    "2016-01-29"
+    "2016-01-29",
+    "2017-02-24"
    ],
    "archivo": "articulos/123.md"
   },
