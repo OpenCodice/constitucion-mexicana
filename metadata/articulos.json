@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2017-02-24",
+ "version": "2017-09-15",
  "articulos": [
   {
    "clave": "001",
@@ -248,8 +248,8 @@
    "etiqueta": "Artículo 16.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2009-06-25",
-   "num_reformas": 7,
+   "ultima_reforma": "2017-09-15",
+   "num_reformas": 8,
    "reformas": [
     "1983-02-03",
     "1993-09-03",
@@ -257,7 +257,8 @@
     "1999-03-08",
     "2008-06-18",
     "2009-06-01",
-    "2009-06-25"
+    "2009-06-25",
+    "2017-09-15"
    ],
    "archivo": "articulos/016.md"
   },
@@ -268,13 +269,14 @@
    "etiqueta": "Artículo 17.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 4,
+   "ultima_reforma": "2017-09-15",
+   "num_reformas": 5,
    "reformas": [
     "1987-03-17",
     "2008-06-18",
     "2010-07-29",
-    "2016-01-29"
+    "2016-01-29",
+    "2017-09-15"
    ],
    "archivo": "articulos/017.md"
   },
@@ -1205,8 +1207,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2017-02-05",
-   "num_reformas": 73,
+   "ultima_reforma": "2017-09-15",
+   "num_reformas": 74,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1280,7 +1282,8 @@
     "2015-07-10",
     "2016-01-29",
     "2016-07-25",
-    "2017-02-05"
+    "2017-02-05",
+    "2017-09-15"
    ],
    "archivo": "articulos/073.md"
   },
