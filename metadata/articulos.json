@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2018-08-27",
+ "version": "2019-03-14",
  "articulos": [
   {
    "clave": "001",
@@ -365,15 +365,16 @@
    "etiqueta": "Artículo 22.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 6,
+   "ultima_reforma": "2019-03-14",
+   "num_reformas": 7,
    "reformas": [
     "1982-12-28",
     "1996-07-03",
     "1999-03-08",
     "2005-12-09",
     "2008-06-18",
-    "2015-05-27"
+    "2015-05-27",
+    "2019-03-14"
    ],
    "archivo": "articulos/022.md"
   },
@@ -1207,8 +1208,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2017-09-15",
-   "num_reformas": 74,
+   "ultima_reforma": "2019-03-14",
+   "num_reformas": 75,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1283,7 +1284,8 @@
     "2016-01-29",
     "2016-07-25",
     "2017-02-05",
-    "2017-09-15"
+    "2017-09-15",
+    "2019-03-14"
    ],
    "archivo": "articulos/073.md"
   },
