@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2019-03-26",
+ "version": "2019-04-12",
  "articulos": [
   {
    "clave": "001",
@@ -310,13 +310,14 @@
    "etiqueta": "Artículo 19.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2011-07-14",
-   "num_reformas": 4,
+   "ultima_reforma": "2019-04-12",
+   "num_reformas": 5,
    "reformas": [
     "1993-09-03",
     "1999-03-08",
     "2008-06-18",
-    "2011-07-14"
+    "2011-07-14",
+    "2019-04-12"
    ],
    "archivo": "articulos/019.md"
   },
