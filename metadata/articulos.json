@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2019-05-15",
+ "version": "2019-06-06",
  "articulos": [
   {
    "clave": "001",
@@ -25,12 +25,13 @@
    "etiqueta": "Artículo 2o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 3,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 4,
    "reformas": [
     "2001-08-14",
     "2015-05-22",
-    "2016-01-29"
+    "2016-01-29",
+    "2019-06-06"
    ],
    "archivo": "articulos/002.md"
   },
@@ -66,8 +67,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2014-06-17",
-   "num_reformas": 14,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 15,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -82,7 +83,8 @@
     "2011-10-12",
     "2011-10-13",
     "2012-02-08",
-    "2014-06-17"
+    "2014-06-17",
+    "2019-06-06"
    ],
    "archivo": "articulos/004.md"
   },
@@ -612,14 +614,15 @@
    "etiqueta": "Artículo 35.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2019-03-26",
-   "num_reformas": 5,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 6,
    "reformas": [
     "1990-04-06",
     "1996-08-22",
     "2012-08-09",
     "2014-02-10",
-    "2019-03-26"
+    "2019-03-26",
+    "2019-06-06"
    ],
    "archivo": "articulos/035.md"
   },
@@ -704,8 +707,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 11,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 12,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -717,7 +720,8 @@
     "2014-07-07",
     "2015-05-27",
     "2016-01-27",
-    "2016-01-29"
+    "2016-01-29",
+    "2019-06-06"
    ],
    "archivo": "articulos/041.md"
   },
@@ -881,8 +885,8 @@
    "etiqueta": "Artículo 52.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1986-12-15",
-   "num_reformas": 8,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 9,
    "reformas": [
     "1928-08-20",
     "1942-12-30",
@@ -891,7 +895,8 @@
     "1972-02-14",
     "1974-10-08",
     "1977-12-06",
-    "1986-12-15"
+    "1986-12-15",
+    "2019-06-06"
    ],
    "archivo": "articulos/052.md"
   },
@@ -902,12 +907,13 @@
    "etiqueta": "Artículo 53.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 3,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 4,
    "reformas": [
     "1977-12-06",
     "1986-12-15",
-    "2016-01-29"
+    "2016-01-29",
+    "2019-06-06"
    ],
    "archivo": "articulos/053.md"
   },
@@ -960,14 +966,15 @@
    "etiqueta": "Artículo 56.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 5,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 6,
    "reformas": [
     "1933-04-29",
     "1986-12-15",
     "1993-09-03",
     "1996-08-22",
-    "2016-01-29"
+    "2016-01-29",
+    "2019-06-06"
    ],
    "archivo": "articulos/056.md"
   },
@@ -1675,8 +1682,8 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2013-06-11",
-   "num_reformas": 13,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 14,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
@@ -1690,7 +1697,8 @@
     "1996-08-22",
     "1999-06-11",
     "2011-06-06",
-    "2013-06-11"
+    "2013-06-11",
+    "2019-06-06"
    ],
    "archivo": "articulos/094.md"
   },
@@ -2088,8 +2096,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 15,
+   "ultima_reforma": "2019-06-06",
+   "num_reformas": 16,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -2105,7 +2113,8 @@
     "2008-06-18",
     "2009-08-24",
     "2014-02-10",
-    "2016-01-29"
+    "2016-01-29",
+    "2019-06-06"
    ],
    "archivo": "articulos/115.md"
   },
