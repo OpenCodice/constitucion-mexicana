@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2019-06-06",
+ "version": "2019-08-09",
  "articulos": [
   {
    "clave": "001",
@@ -25,13 +25,14 @@
    "etiqueta": "Artículo 2o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2019-06-06",
-   "num_reformas": 4,
+   "ultima_reforma": "2019-08-09",
+   "num_reformas": 5,
    "reformas": [
     "2001-08-14",
     "2015-05-22",
     "2016-01-29",
-    "2019-06-06"
+    "2019-06-06",
+    "2019-08-09"
    ],
    "archivo": "articulos/002.md"
   },
