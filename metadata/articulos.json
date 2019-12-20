@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2019-08-09",
+ "version": "2019-12-20",
  "articulos": [
   {
    "clave": "001",
@@ -615,15 +615,16 @@
    "etiqueta": "Artículo 35.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2019-06-06",
-   "num_reformas": 6,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 7,
    "reformas": [
     "1990-04-06",
     "1996-08-22",
     "2012-08-09",
     "2014-02-10",
     "2019-03-26",
-    "2019-06-06"
+    "2019-06-06",
+    "2019-12-20"
    ],
    "archivo": "articulos/035.md"
   },
@@ -634,14 +635,15 @@
    "etiqueta": "Artículo 36.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2019-03-26",
-   "num_reformas": 5,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 6,
    "reformas": [
     "1990-04-06",
     "1996-08-22",
     "2012-08-09",
     "2016-01-29",
-    "2019-03-26"
+    "2019-03-26",
+    "2019-12-20"
    ],
    "archivo": "articulos/036.md"
   },
@@ -708,8 +710,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2019-06-06",
-   "num_reformas": 12,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 13,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -722,7 +724,8 @@
     "2015-05-27",
     "2016-01-27",
     "2016-01-29",
-    "2019-06-06"
+    "2019-06-06",
+    "2019-12-20"
    ],
    "archivo": "articulos/041.md"
   },
@@ -1464,9 +1467,11 @@
    "etiqueta": "Artículo 81.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 1,
+   "reformas": [
+    "2019-12-20"
+   ],
    "archivo": "articulos/081.md"
   },
   {
@@ -1515,13 +1520,14 @@
    "etiqueta": "Artículo 84.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 4,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 5,
    "reformas": [
     "1923-11-24",
     "1933-04-29",
     "2012-08-09",
-    "2014-02-10"
+    "2014-02-10",
+    "2019-12-20"
    ],
    "archivo": "articulos/084.md"
   },
@@ -1785,15 +1791,16 @@
    "etiqueta": "Artículo 99.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 6,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 7,
    "reformas": [
     "1928-08-20",
     "1994-12-31",
     "1996-08-22",
     "2007-09-27",
     "2007-11-13",
-    "2014-02-10"
+    "2014-02-10",
+    "2019-12-20"
    ],
    "archivo": "articulos/099.md"
   },
@@ -2126,8 +2133,8 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2015-05-27",
-   "num_reformas": 13,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 14,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
@@ -2141,7 +2148,8 @@
     "2014-02-07",
     "2014-02-10",
     "2015-05-26",
-    "2015-05-27"
+    "2015-05-27",
+    "2019-12-20"
    ],
    "archivo": "articulos/116.md"
   },
@@ -2228,8 +2236,8 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 14,
+   "ultima_reforma": "2019-12-20",
+   "num_reformas": 15,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
@@ -2244,7 +2252,8 @@
     "2014-02-07",
     "2014-02-10",
     "2015-05-27",
-    "2016-01-29"
+    "2016-01-29",
+    "2019-12-20"
    ],
    "archivo": "articulos/122.md"
   },
