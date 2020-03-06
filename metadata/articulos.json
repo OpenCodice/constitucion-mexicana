@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2019-12-20",
+ "version": "2020-03-06",
  "articulos": [
   {
    "clave": "001",
@@ -492,8 +492,8 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 11,
+   "ultima_reforma": "2020-03-06",
+   "num_reformas": 12,
    "reformas": [
     "1982-11-17",
     "1983-02-03",
@@ -505,7 +505,8 @@
     "2013-12-20",
     "2014-02-10",
     "2015-05-27",
-    "2016-01-29"
+    "2016-01-29",
+    "2020-03-06"
    ],
    "archivo": "articulos/028.md"
   },
