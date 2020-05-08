@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2020-03-06",
+ "version": "2020-05-08",
  "articulos": [
   {
    "clave": "001",
@@ -68,8 +68,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2019-06-06",
-   "num_reformas": 15,
+   "ultima_reforma": "2020-05-08",
+   "num_reformas": 16,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -85,7 +85,8 @@
     "2011-10-13",
     "2012-02-08",
     "2014-06-17",
-    "2019-06-06"
+    "2019-06-06",
+    "2020-05-08"
    ],
    "archivo": "articulos/004.md"
   },
