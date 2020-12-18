@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2020-05-08",
+ "version": "2020-12-18",
  "articulos": [
   {
    "clave": "001",
@@ -68,8 +68,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2020-05-08",
-   "num_reformas": 16,
+   "ultima_reforma": "2020-12-18",
+   "num_reformas": 17,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -86,7 +86,8 @@
     "2012-02-08",
     "2014-06-17",
     "2019-06-06",
-    "2020-05-08"
+    "2020-05-08",
+    "2020-12-18"
    ],
    "archivo": "articulos/004.md"
   },
@@ -1230,8 +1231,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2019-05-15",
-   "num_reformas": 77,
+   "ultima_reforma": "2020-12-18",
+   "num_reformas": 78,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1309,7 +1310,8 @@
     "2017-09-15",
     "2019-03-14",
     "2019-03-26",
-    "2019-05-15"
+    "2019-05-15",
+    "2020-12-18"
    ],
    "archivo": "articulos/073.md"
   },
@@ -2106,8 +2108,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2019-06-06",
-   "num_reformas": 16,
+   "ultima_reforma": "2020-12-18",
+   "num_reformas": 17,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -2124,7 +2126,8 @@
     "2009-08-24",
     "2014-02-10",
     "2016-01-29",
-    "2019-06-06"
+    "2019-06-06",
+    "2020-12-18"
    ],
    "archivo": "articulos/115.md"
   },
@@ -2238,8 +2241,8 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2019-12-20",
-   "num_reformas": 15,
+   "ultima_reforma": "2020-12-18",
+   "num_reformas": 16,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
@@ -2255,7 +2258,8 @@
     "2014-02-10",
     "2015-05-27",
     "2016-01-29",
-    "2019-12-20"
+    "2019-12-20",
+    "2020-12-18"
    ],
    "archivo": "articulos/122.md"
   },
