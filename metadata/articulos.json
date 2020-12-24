@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2020-12-18",
+ "version": "2020-12-24",
  "articulos": [
   {
    "clave": "001",
@@ -68,8 +68,8 @@
    "etiqueta": "Artículo 4o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2020-12-18",
-   "num_reformas": 17,
+   "ultima_reforma": "2020-12-24",
+   "num_reformas": 18,
    "reformas": [
     "1974-12-31",
     "1980-03-18",
@@ -87,7 +87,8 @@
     "2014-06-17",
     "2019-06-06",
     "2020-05-08",
-    "2020-12-18"
+    "2020-12-18",
+    "2020-12-24"
    ],
    "archivo": "articulos/004.md"
   },
@@ -1231,8 +1232,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2020-12-18",
-   "num_reformas": 78,
+   "ultima_reforma": "2020-12-24",
+   "num_reformas": 79,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1311,7 +1312,8 @@
     "2019-03-14",
     "2019-03-26",
     "2019-05-15",
-    "2020-12-18"
+    "2020-12-18",
+    "2020-12-24"
    ],
    "archivo": "articulos/073.md"
   },
