@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2021-02-19",
+ "version": "2021-03-11",
  "articulos": [
   {
    "clave": "001",
@@ -1695,8 +1695,8 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2019-06-06",
-   "num_reformas": 14,
+   "ultima_reforma": "2021-03-11",
+   "num_reformas": 15,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
@@ -1711,7 +1711,8 @@
     "1999-06-11",
     "2011-06-06",
     "2013-06-11",
-    "2019-06-06"
+    "2019-06-06",
+    "2021-03-11"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1755,8 +1756,8 @@
    "etiqueta": "Artículo 97.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2011-06-10",
-   "num_reformas": 10,
+   "ultima_reforma": "2021-03-11",
+   "num_reformas": 11,
    "reformas": [
     "1928-08-20",
     "1940-09-11",
@@ -1767,7 +1768,8 @@
     "1994-12-31",
     "1999-06-11",
     "2007-11-13",
-    "2011-06-10"
+    "2011-06-10",
+    "2021-03-11"
    ],
    "archivo": "articulos/097.md"
   },
@@ -1797,8 +1799,8 @@
    "etiqueta": "Artículo 99.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2019-12-20",
-   "num_reformas": 7,
+   "ultima_reforma": "2021-03-11",
+   "num_reformas": 8,
    "reformas": [
     "1928-08-20",
     "1994-12-31",
@@ -1806,7 +1808,8 @@
     "2007-09-27",
     "2007-11-13",
     "2014-02-10",
-    "2019-12-20"
+    "2019-12-20",
+    "2021-03-11"
    ],
    "archivo": "articulos/099.md"
   },
@@ -1817,14 +1820,15 @@
    "etiqueta": "Artículo 100.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "1999-06-11",
-   "num_reformas": 5,
+   "ultima_reforma": "2021-03-11",
+   "num_reformas": 6,
    "reformas": [
     "1928-08-20",
     "1967-10-25",
     "1993-09-03",
     "1994-12-31",
-    "1999-06-11"
+    "1999-06-11",
+    "2021-03-11"
    ],
    "archivo": "articulos/100.md"
   },
@@ -1912,8 +1916,8 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 12,
+   "ultima_reforma": "2021-03-11",
+   "num_reformas": 13,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
@@ -1926,7 +1930,8 @@
     "2013-06-11",
     "2014-02-07",
     "2014-02-10",
-    "2016-01-29"
+    "2016-01-29",
+    "2021-03-11"
    ],
    "archivo": "articulos/105.md"
   },
@@ -1953,8 +1958,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2017-02-24",
-   "num_reformas": 18,
+   "ultima_reforma": "2021-03-11",
+   "num_reformas": 19,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -1973,7 +1978,8 @@
     "2011-06-06",
     "2014-02-10",
     "2016-01-29",
-    "2017-02-24"
+    "2017-02-24",
+    "2021-03-11"
    ],
    "archivo": "articulos/107.md"
   },
