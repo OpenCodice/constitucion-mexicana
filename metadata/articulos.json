@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2021-03-11",
+ "version": "2021-05-17",
  "articulos": [
   {
    "clave": "001",
@@ -537,13 +537,14 @@
    "etiqueta": "Artículo 30.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "1997-03-20",
-   "num_reformas": 4,
+   "ultima_reforma": "2021-05-17",
+   "num_reformas": 5,
    "reformas": [
     "1934-01-18",
     "1969-12-26",
     "1974-12-31",
-    "1997-03-20"
+    "1997-03-20",
+    "2021-05-17"
    ],
    "archivo": "articulos/030.md"
   },
