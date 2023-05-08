@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2022-11-18",
+ "version": "2023-05-08",
  "articulos": [
   {
    "clave": "001",
@@ -2152,8 +2152,8 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2019-12-20",
-   "num_reformas": 14,
+   "ultima_reforma": "2023-05-08",
+   "num_reformas": 15,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
@@ -2168,7 +2168,8 @@
     "2014-02-10",
     "2015-05-26",
     "2015-05-27",
-    "2019-12-20"
+    "2019-12-20",
+    "2023-05-08"
    ],
    "archivo": "articulos/116.md"
   },
