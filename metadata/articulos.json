@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2023-05-08",
+ "version": "2023-05-29",
  "articulos": [
   {
    "clave": "001",
@@ -676,9 +676,11 @@
    "etiqueta": "Artículo 38.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2023-05-29",
+   "num_reformas": 1,
+   "reformas": [
+    "2023-05-29"
+   ],
    "archivo": "articulos/038.md"
   },
   {
@@ -1860,8 +1862,8 @@
    "etiqueta": "Artículo 102.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 8,
+   "ultima_reforma": "2023-05-29",
+   "num_reformas": 9,
    "reformas": [
     "1940-09-11",
     "1967-10-25",
@@ -1870,7 +1872,8 @@
     "1999-09-13",
     "2011-06-10",
     "2014-02-10",
-    "2016-01-29"
+    "2016-01-29",
+    "2023-05-29"
    ],
    "archivo": "articulos/102.md"
   },
