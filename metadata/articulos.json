@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2023-05-29",
+ "version": "2023-06-06",
  "articulos": [
   {
    "clave": "001",
@@ -957,8 +957,8 @@
    "etiqueta": "Artículo 55.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 8,
+   "ultima_reforma": "2023-06-06",
+   "num_reformas": 9,
    "reformas": [
     "1933-04-29",
     "1972-02-14",
@@ -967,7 +967,8 @@
     "1994-12-31",
     "2007-06-19",
     "2014-02-10",
-    "2016-01-29"
+    "2016-01-29",
+    "2023-06-06"
    ],
    "archivo": "articulos/055.md"
   },
@@ -1655,9 +1656,11 @@
    "etiqueta": "Artículo 91.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": null,
-   "num_reformas": 0,
-   "reformas": [],
+   "ultima_reforma": "2023-06-06",
+   "num_reformas": 1,
+   "reformas": [
+    "2023-06-06"
+   ],
    "archivo": "articulos/091.md"
   },
   {
