@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2023-06-06",
+ "version": "2024-01-24",
  "articulos": [
   {
    "clave": "001",
@@ -1116,14 +1116,15 @@
    "etiqueta": "Artículo 65.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2014-02-10",
-   "num_reformas": 5,
+   "ultima_reforma": "2024-01-24",
+   "num_reformas": 6,
    "reformas": [
     "1977-12-06",
     "1986-04-07",
     "1993-09-03",
     "2004-08-02",
-    "2014-02-10"
+    "2014-02-10",
+    "2024-01-24"
    ],
    "archivo": "articulos/065.md"
   },
