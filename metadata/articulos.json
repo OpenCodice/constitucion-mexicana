@@ -1955,8 +1955,8 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 14,
+   "ultima_reforma": "2024-10-31",
+   "num_reformas": 15,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
@@ -1971,7 +1971,8 @@
     "2014-02-10",
     "2016-01-29",
     "2021-03-11",
-    "2024-09-15"
+    "2024-09-15",
+    "2024-10-31"
    ],
    "archivo": "articulos/105.md"
   },
@@ -1998,8 +1999,8 @@
    "etiqueta": "Artículo 107.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 20,
+   "ultima_reforma": "2024-10-31",
+   "num_reformas": 21,
    "reformas": [
     "1951-02-19",
     "1951-03-14",
@@ -2020,7 +2021,8 @@
     "2016-01-29",
     "2017-02-24",
     "2021-03-11",
-    "2024-09-15"
+    "2024-09-15",
+    "2024-10-31"
    ],
    "archivo": "articulos/107.md"
   },
