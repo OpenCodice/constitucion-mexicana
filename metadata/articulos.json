@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2024-12-02",
+ "version": "2024-12-20",
  "articulos": [
   {
    "clave": "001",
@@ -44,8 +44,8 @@
    "etiqueta": "Artículo 3o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-12-02",
-   "num_reformas": 13,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 14,
    "reformas": [
     "1934-12-13",
     "1946-12-30",
@@ -59,7 +59,8 @@
     "2013-02-26",
     "2016-01-29",
     "2019-05-15",
-    "2024-12-02"
+    "2024-12-02",
+    "2024-12-20"
    ],
    "archivo": "articulos/003.md"
   },
@@ -121,15 +122,16 @@
    "etiqueta": "Artículo 6o.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 6,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 7,
    "reformas": [
     "1977-12-06",
     "2007-07-20",
     "2007-11-13",
     "2013-06-11",
     "2014-02-07",
-    "2016-01-29"
+    "2016-01-29",
+    "2024-12-20"
    ],
    "archivo": "articulos/006.md"
   },
@@ -454,15 +456,16 @@
    "etiqueta": "Artículo 26.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 6,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 7,
    "reformas": [
     "1983-02-03",
     "2006-04-07",
     "2013-06-05",
     "2014-02-10",
     "2016-01-27",
-    "2016-01-29"
+    "2016-01-29",
+    "2024-12-20"
    ],
    "archivo": "articulos/026.md"
   },
@@ -473,8 +476,8 @@
    "etiqueta": "Artículo 27.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-12-02",
-   "num_reformas": 23,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 24,
    "reformas": [
     "1934-01-10",
     "1934-03-03",
@@ -498,7 +501,8 @@
     "2013-12-20",
     "2016-01-29",
     "2024-10-31",
-    "2024-12-02"
+    "2024-12-02",
+    "2024-12-20"
    ],
    "archivo": "articulos/027.md"
   },
@@ -509,8 +513,8 @@
    "etiqueta": "Artículo 28.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-10-31",
-   "num_reformas": 14,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 15,
    "reformas": [
     "1982-11-17",
     "1983-02-03",
@@ -525,7 +529,8 @@
     "2016-01-29",
     "2020-03-06",
     "2024-10-30",
-    "2024-10-31"
+    "2024-10-31",
+    "2024-12-20"
    ],
    "archivo": "articulos/028.md"
   },
@@ -734,8 +739,8 @@
    "etiqueta": "Artículo 41.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-11-15",
-   "num_reformas": 14,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 15,
    "reformas": [
     "1977-12-06",
     "1990-04-06",
@@ -750,7 +755,8 @@
     "2016-01-29",
     "2019-06-06",
     "2019-12-20",
-    "2024-11-15"
+    "2024-11-15",
+    "2024-12-20"
    ],
    "archivo": "articulos/041.md"
   },
@@ -1398,8 +1404,8 @@
    "etiqueta": "Artículo 76.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2024-09-30",
-   "num_reformas": 18,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 19,
    "reformas": [
     "1928-08-20",
     "1944-02-10",
@@ -1418,7 +1424,8 @@
     "2016-01-29",
     "2019-03-26",
     "2024-09-15",
-    "2024-09-30"
+    "2024-09-30",
+    "2024-12-20"
    ],
    "archivo": "articulos/076.md"
   },
@@ -1444,8 +1451,8 @@
    "etiqueta": "Artículo 78.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2024-09-30",
-   "num_reformas": 9,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 10,
    "reformas": [
     "1980-12-29",
     "1987-08-10",
@@ -1455,7 +1462,8 @@
     "2013-06-11",
     "2014-02-10",
     "2019-03-26",
-    "2024-09-30"
+    "2024-09-30",
+    "2024-12-20"
    ],
    "archivo": "articulos/078.md"
   },
@@ -1636,8 +1644,8 @@
    "etiqueta": "Artículo 89.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo III",
-   "ultima_reforma": "2024-09-30",
-   "num_reformas": 20,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 21,
    "reformas": [
     "1923-11-24",
     "1928-08-20",
@@ -1658,7 +1666,8 @@
     "2016-01-29",
     "2019-03-26",
     "2024-09-15",
-    "2024-09-30"
+    "2024-09-30",
+    "2024-12-20"
    ],
    "archivo": "articulos/089.md"
   },
@@ -1963,8 +1972,8 @@
    "etiqueta": "Artículo 105.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-10-31",
-   "num_reformas": 15,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 16,
    "reformas": [
     "1967-10-25",
     "1993-10-25",
@@ -1980,7 +1989,8 @@
     "2016-01-29",
     "2021-03-11",
     "2024-09-15",
-    "2024-10-31"
+    "2024-10-31",
+    "2024-12-20"
    ],
    "archivo": "articulos/105.md"
   },
@@ -2140,13 +2150,14 @@
    "etiqueta": "Artículo 113.",
    "titulo": "Título Cuarto",
    "capitulo": "",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 4,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 5,
    "reformas": [
     "1982-12-28",
     "2002-06-14",
     "2015-05-27",
-    "2024-09-15"
+    "2024-09-15",
+    "2024-12-20"
    ],
    "archivo": "articulos/113.md"
   },
@@ -2202,8 +2213,8 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2024-11-15",
-   "num_reformas": 17,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 18,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
@@ -2221,7 +2232,8 @@
     "2019-12-20",
     "2023-05-08",
     "2024-09-15",
-    "2024-11-15"
+    "2024-11-15",
+    "2024-12-20"
    ],
    "archivo": "articulos/116.md"
   },
@@ -2339,8 +2351,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2024-12-02",
-   "num_reformas": 32,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 33,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2373,7 +2385,8 @@
     "2024-09-15",
     "2024-09-30",
     "2024-11-15",
-    "2024-12-02"
+    "2024-12-02",
+    "2024-12-20"
    ],
    "archivo": "articulos/123.md"
   },
@@ -2525,13 +2538,14 @@
    "etiqueta": "Artículo 134.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 4,
+   "ultima_reforma": "2024-12-20",
+   "num_reformas": 5,
    "reformas": [
     "1982-12-28",
     "2007-11-13",
     "2008-05-07",
-    "2016-01-29"
+    "2016-01-29",
+    "2024-12-20"
    ],
    "archivo": "articulos/134.md"
   },
