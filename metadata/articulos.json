@@ -368,8 +368,8 @@
    "etiqueta": "Artículo 21.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-11-15",
-   "num_reformas": 9,
+   "ultima_reforma": "2024-12-31",
+   "num_reformas": 10,
    "reformas": [
     "1983-02-03",
     "1994-12-31",
@@ -379,7 +379,8 @@
     "2016-01-29",
     "2019-03-26",
     "2024-09-30",
-    "2024-11-15"
+    "2024-11-15",
+    "2024-12-31"
    ],
    "archivo": "articulos/021.md"
   },
