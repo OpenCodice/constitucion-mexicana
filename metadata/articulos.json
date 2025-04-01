@@ -2365,8 +2365,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2024-12-20",
-   "num_reformas": 33,
+   "ultima_reforma": "2025-04-01",
+   "num_reformas": 34,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2400,7 +2400,8 @@
     "2024-09-30",
     "2024-11-15",
     "2024-12-02",
-    "2024-12-20"
+    "2024-12-20",
+    "2025-04-01"
    ],
    "archivo": "articulos/123.md"
   },
