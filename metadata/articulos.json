@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2025-03-17",
+ "version": "2025-04-01",
  "articulos": [
   {
    "clave": "001",
@@ -330,15 +330,16 @@
    "etiqueta": "Artículo 19.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-12-31",
-   "num_reformas": 6,
+   "ultima_reforma": "2025-04-01",
+   "num_reformas": 7,
    "reformas": [
     "1993-09-03",
     "1999-03-08",
     "2008-06-18",
     "2011-07-14",
     "2019-04-12",
-    "2024-12-31"
+    "2024-12-31",
+    "2025-04-01"
    ],
    "archivo": "articulos/019.md"
   },
@@ -730,11 +731,12 @@
    "etiqueta": "Artículo 40.",
    "titulo": "Título Segundo",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2016-01-29",
-   "num_reformas": 2,
+   "ultima_reforma": "2025-04-01",
+   "num_reformas": 3,
    "reformas": [
     "2012-11-30",
-    "2016-01-29"
+    "2016-01-29",
+    "2025-04-01"
    ],
    "archivo": "articulos/040.md"
   },
