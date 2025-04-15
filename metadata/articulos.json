@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2025-04-01",
+ "version": "2025-04-15",
  "articulos": [
   {
    "clave": "001",
@@ -442,8 +442,8 @@
    "etiqueta": "Artículo 25.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo I",
-   "ultima_reforma": "2024-10-31",
-   "num_reformas": 7,
+   "ultima_reforma": "2025-04-15",
+   "num_reformas": 8,
    "reformas": [
     "1983-02-03",
     "1999-06-28",
@@ -451,7 +451,8 @@
     "2013-12-20",
     "2015-05-26",
     "2017-02-05",
-    "2024-10-31"
+    "2024-10-31",
+    "2025-04-15"
    ],
    "archivo": "articulos/025.md"
   },
@@ -1273,8 +1274,8 @@
    "etiqueta": "Artículo 73.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo II",
-   "ultima_reforma": "2024-12-02",
-   "num_reformas": 83,
+   "ultima_reforma": "2025-04-15",
+   "num_reformas": 84,
    "reformas": [
     "1917-02-06",
     "1921-07-08",
@@ -1358,7 +1359,8 @@
     "2021-05-28",
     "2024-09-30",
     "2024-11-15",
-    "2024-12-02"
+    "2024-12-02",
+    "2025-04-15"
    ],
    "archivo": "articulos/073.md"
   },
