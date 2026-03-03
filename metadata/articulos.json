@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2025-10-15",
+ "version": "2026-03-03",
  "articulos": [
   {
    "clave": "001",
@@ -2370,8 +2370,8 @@
    "etiqueta": "Artículo 123.",
    "titulo": "Título Sexto",
    "capitulo": "",
-   "ultima_reforma": "2025-04-01",
-   "num_reformas": 34,
+   "ultima_reforma": "2026-03-03",
+   "num_reformas": 35,
    "reformas": [
     "1929-09-06",
     "1933-11-04",
@@ -2406,7 +2406,8 @@
     "2024-11-15",
     "2024-12-02",
     "2024-12-20",
-    "2025-04-01"
+    "2025-04-01",
+    "2026-03-03"
    ],
    "archivo": "articulos/123.md"
   },
