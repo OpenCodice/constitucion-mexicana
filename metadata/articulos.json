@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2026-04-10",
+ "version": "2026-04-23",
  "articulos": [
   {
    "clave": "001",
@@ -2199,8 +2199,8 @@
    "etiqueta": "Artículo 115.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2025-04-01",
-   "num_reformas": 18,
+   "ultima_reforma": "2026-04-23",
+   "num_reformas": 19,
    "reformas": [
     "1928-08-20",
     "1933-04-29",
@@ -2219,7 +2219,8 @@
     "2016-01-29",
     "2019-06-06",
     "2020-12-18",
-    "2025-04-01"
+    "2025-04-01",
+    "2026-04-23"
    ],
    "archivo": "articulos/115.md"
   },
@@ -2230,8 +2231,8 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2025-04-01",
-   "num_reformas": 19,
+   "ultima_reforma": "2026-04-23",
+   "num_reformas": 20,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
@@ -2251,7 +2252,8 @@
     "2024-09-15",
     "2024-11-15",
     "2024-12-20",
-    "2025-04-01"
+    "2025-04-01",
+    "2026-04-23"
    ],
    "archivo": "articulos/116.md"
   },
@@ -2560,14 +2562,15 @@
    "etiqueta": "Artículo 134.",
    "titulo": "Título Séptimo",
    "capitulo": "",
-   "ultima_reforma": "2024-12-20",
-   "num_reformas": 5,
+   "ultima_reforma": "2026-04-23",
+   "num_reformas": 6,
    "reformas": [
     "1982-12-28",
     "2007-11-13",
     "2008-05-07",
     "2016-01-29",
-    "2024-12-20"
+    "2024-12-20",
+    "2026-04-23"
    ],
    "archivo": "articulos/134.md"
   },
