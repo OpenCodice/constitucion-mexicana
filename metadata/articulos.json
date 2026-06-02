@@ -1,6 +1,6 @@
 {
  "fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados",
- "version": "2026-05-06",
+ "version": "2026-06-02",
  "articulos": [
   {
    "clave": "001",
@@ -650,8 +650,8 @@
    "etiqueta": "Artículo 35.",
    "titulo": "Título Primero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2019-12-20",
-   "num_reformas": 7,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 8,
    "reformas": [
     "1990-04-06",
     "1996-08-22",
@@ -659,7 +659,8 @@
     "2014-02-10",
     "2019-03-26",
     "2019-06-06",
-    "2019-12-20"
+    "2019-12-20",
+    "2026-06-02"
    ],
    "archivo": "articulos/035.md"
   },
@@ -1759,8 +1760,8 @@
    "etiqueta": "Artículo 94.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 16,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 17,
    "reformas": [
     "1928-08-20",
     "1934-12-15",
@@ -1777,7 +1778,8 @@
     "2013-06-11",
     "2019-06-06",
     "2021-03-11",
-    "2024-09-15"
+    "2024-09-15",
+    "2026-06-02"
    ],
    "archivo": "articulos/094.md"
   },
@@ -1807,12 +1809,13 @@
    "etiqueta": "Artículo 96.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 3,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 4,
    "reformas": [
     "1928-08-20",
     "1994-12-31",
-    "2024-09-15"
+    "2024-09-15",
+    "2026-06-02"
    ],
    "archivo": "articulos/096.md"
   },
@@ -1848,8 +1851,8 @@
    "etiqueta": "Artículo 98.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 7,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 8,
    "reformas": [
     "1928-08-20",
     "1951-02-19",
@@ -1857,7 +1860,8 @@
     "1967-10-25",
     "1994-12-31",
     "1996-08-22",
-    "2024-09-15"
+    "2024-09-15",
+    "2026-06-02"
    ],
    "archivo": "articulos/098.md"
   },
@@ -1890,8 +1894,8 @@
    "etiqueta": "Artículo 100.",
    "titulo": "Título Tercero",
    "capitulo": "Capítulo IV",
-   "ultima_reforma": "2024-09-15",
-   "num_reformas": 7,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 8,
    "reformas": [
     "1928-08-20",
     "1967-10-25",
@@ -1899,7 +1903,8 @@
     "1994-12-31",
     "1999-06-11",
     "2021-03-11",
-    "2024-09-15"
+    "2024-09-15",
+    "2026-06-02"
    ],
    "archivo": "articulos/100.md"
   },
@@ -2232,8 +2237,8 @@
    "etiqueta": "Artículo 116.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2026-04-23",
-   "num_reformas": 20,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 21,
    "reformas": [
     "1987-03-17",
     "1994-12-31",
@@ -2254,7 +2259,8 @@
     "2024-11-15",
     "2024-12-20",
     "2025-04-01",
-    "2026-04-23"
+    "2026-04-23",
+    "2026-06-02"
    ],
    "archivo": "articulos/116.md"
   },
@@ -2341,8 +2347,8 @@
    "etiqueta": "Artículo 122.",
    "titulo": "Título Quinto",
    "capitulo": "",
-   "ultima_reforma": "2025-04-01",
-   "num_reformas": 19,
+   "ultima_reforma": "2026-06-02",
+   "num_reformas": 20,
    "reformas": [
     "1993-10-25",
     "1994-12-31",
@@ -2362,7 +2368,8 @@
     "2020-12-18",
     "2024-09-15",
     "2024-11-15",
-    "2025-04-01"
+    "2025-04-01",
+    "2026-06-02"
    ],
    "archivo": "articulos/122.md"
   },
