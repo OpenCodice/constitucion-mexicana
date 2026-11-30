@@ -20,6 +20,69 @@
             "1942-10-24",
             "1944-02-10"
           ]
+        },
+        {
+          "nota": "Numeral reformado DOF 29-01-2016",
+          "fechas": [
+            "2016-01-29"
+          ]
+        },
+        {
+          "nota": "Numeral reformado DOF 29-01-2016",
+          "fechas": [
+            "2016-01-29"
+          ]
+        },
+        {
+          "nota": "Numeral reformado DOF 29-01-2016",
+          "fechas": [
+            "2016-01-29"
+          ]
+        },
+        {
+          "nota": "Reformada DOF 08-10-1974, 06-12-1977, 28-12-1982, 10-08-1987, 06-04-1990, 25-10-1993. Derogada DOF 22-08-1996",
+          "fechas": [
+            "1974-10-08",
+            "1977-12-06",
+            "1982-12-28",
+            "1987-08-10",
+            "1990-04-06",
+            "1993-10-25",
+            "1996-08-22"
+          ]
+        },
+        {
+          "nota": "Párrafo reformado DOF 18-01-1934",
+          "fechas": [
+            "1934-01-18"
+          ]
+        },
+        {
+          "nota": "Base reformada DOF 02-08-2007",
+          "fechas": [
+            "2007-08-02"
+          ]
+        },
+        {
+          "nota": "Base reformada DOF 06-07-1971",
+          "fechas": [
+            "1971-07-06"
+          ]
+        },
+        {
+          "nota": "Párrafo reformado DOF 10-02-2014, 10-07-2015, 09-10-2025, 06-05-2026",
+          "fechas": [
+            "2014-02-10",
+            "2015-07-10",
+            "2025-10-09",
+            "2026-05-06"
+          ]
+        },
+        {
+          "nota": "Párrafo reformado DOF 29-01-2016",
+          "fechas": [
+            "2016-01-29"
+          ]
         }
       ]
     },
@@ -64,7 +127,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › Fracción III",
-      "texto": "III. Para formar nuevos Estados dentro de los límites de los existentes, siendo necesario al efecto:\n\n1o. Que la fracción o fracciones que pidan erigirse en Estados, cuenten con una población de ciento veinte mil habitantes, por lo menos.\n\n2o. Que se compruebe ante el Congreso que tiene los elementos bastantes para proveer a su existencia política.\n\n3o. Que sean oídas las Legislaturas de las entidades federativas de cuyo territorio se trate, sobre la conveniencia o inconveniencia de la erección del nuevo Estado, quedando obligadas a dar su informe dentro de seis meses, contados desde el día en que se les remita la comunicación respectiva.\n\nNumeral reformado DOF 29-01-2016 4o. Que igualmente se oiga al Ejecutivo de la Federación, el cual enviará su informe dentro de siete días contados desde la fecha en que le sea pedido.\n\n5o. Que sea votada la erección del nuevo Estado por dos terceras partes de los diputados y senadores presentes en sus respectivas Cámaras.\n\n6o. Que la resolución del Congreso sea ratificada por la mayoría de las Legislaturas de las entidades federativas, previo examen de la copia del expediente, siempre que hayan dado su consentimiento las Legislaturas de las entidades federativas de cuyo territorio se trate.\n\nNumeral reformado DOF 29-01-2016 7o. Si las Legislaturas de las entidades federativas de cuyo territorio se trate, no hubieren dado su consentimiento, la ratificación de que habla la fracción anterior, deberá ser hecha por las dos terceras partes del total de Legislaturas de las demás entidades federativas.\n\nNumeral reformado DOF 29-01-2016"
+      "texto": "III. Para formar nuevos Estados dentro de los límites de los existentes, siendo necesario al efecto:\n\n1o. Que la fracción o fracciones que pidan erigirse en Estados, cuenten con una población de ciento veinte mil habitantes, por lo menos.\n\n2o. Que se compruebe ante el Congreso que tiene los elementos bastantes para proveer a su existencia política.\n\n3o. Que sean oídas las Legislaturas de las entidades federativas de cuyo territorio se trate, sobre la conveniencia o inconveniencia de la erección del nuevo Estado, quedando obligadas a dar su informe dentro de seis meses, contados desde el día en que se les remita la comunicación respectiva.\n\n4o. Que igualmente se oiga al Ejecutivo de la Federación, el cual enviará su informe dentro de siete días contados desde la fecha en que le sea pedido.\n\n5o. Que sea votada la erección del nuevo Estado por dos terceras partes de los diputados y senadores presentes en sus respectivas Cámaras.\n\n6o. Que la resolución del Congreso sea ratificada por la mayoría de las Legislaturas de las entidades federativas, previo examen de la copia del expediente, siempre que hayan dado su consentimiento las Legislaturas de las entidades federativas de cuyo territorio se trate.\n\n7o. Si las Legislaturas de las entidades federativas de cuyo territorio se trate, no hubieren dado su consentimiento, la ratificación de que habla la fracción anterior, deberá ser hecha por las dos terceras partes del total de Legislaturas de las demás entidades federativas."
     },
     {
       "id": "073.IV",
@@ -107,38 +170,6 @@
           "fechas": [
             "1928-08-20",
             "1951-03-14"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "073.p2",
-      "tipo": "parrafo",
-      "marca": "",
-      "apartado": "",
-      "fraccion": "",
-      "ruta": "Artículo 73. › párrafo 2",
-      "texto": "Reformada DOF 08-10-1974, 06-12-1977, 28-12-1982, 10-08-1987, 06-04-1990, 25-10-1993. Derogada DOF 22-08-1996",
-      "reformas": [
-        {
-          "nota": "Párrafo reformado DOF 18-01-1934",
-          "fechas": [
-            "1934-01-18"
-          ]
-        },
-        {
-          "nota": "Párrafo reformado DOF 10-02-2014, 10-07-2015, 09-10-2025, 06-05-2026",
-          "fechas": [
-            "2014-02-10",
-            "2015-07-10",
-            "2025-10-09",
-            "2026-05-06"
-          ]
-        },
-        {
-          "nota": "Párrafo reformado DOF 29-01-2016",
-          "fechas": [
-            "2016-01-29"
           ]
         }
       ]
@@ -295,7 +326,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › Fracción XVI",
-      "texto": "XVI. Para dictar leyes sobre nacionalidad, condición jurídica de los extranjeros, ciudadanía, naturalización, colonización, emigración e inmigración y salubridad general de la República.\n\n1a. El Consejo de Salubridad General dependerá directamente del Presidente de la República, sin intervención de ninguna Secretaría de Estado, y sus disposiciones generales serán obligatorias en el país.\n\n2a. En caso de epidemias de carácter grave o peligro de invasión de enfermedades exóticas en el país, la Secretaría de Salud tendrá obligación de dictar inmediatamente las medidas preventivas indispensables, a reserva de ser después sancionadas por el Presidente de la República.\n\nBase reformada DOF 02-08-2007 3a. La autoridad sanitaria será ejecutiva y sus disposiciones serán obedecidas por las autoridades administrativas del País.\n\n4a. Las medidas que el Consejo haya puesto en vigor en la Campaña contra el alcoholismo y la venta de sustancias que envenenan al individuo o degeneran la especie humana, así como las adoptadas para prevenir y combatir la contaminación ambiental, serán después revisadas por el Congreso de la Unión en los casos que le competan.\n\nBase reformada DOF 06-07-1971"
+      "texto": "XVI. Para dictar leyes sobre nacionalidad, condición jurídica de los extranjeros, ciudadanía, naturalización, colonización, emigración e inmigración y salubridad general de la República.\n\n1a. El Consejo de Salubridad General dependerá directamente del Presidente de la República, sin intervención de ninguna Secretaría de Estado, y sus disposiciones generales serán obligatorias en el país.\n\n2a. En caso de epidemias de carácter grave o peligro de invasión de enfermedades exóticas en el país, la Secretaría de Salud tendrá obligación de dictar inmediatamente las medidas preventivas indispensables, a reserva de ser después sancionadas por el Presidente de la República.\n\n3a. La autoridad sanitaria será ejecutiva y sus disposiciones serán obedecidas por las autoridades administrativas del País.\n\n4a. Las medidas que el Consejo haya puesto en vigor en la Campaña contra el alcoholismo y la venta de sustancias que envenenan al individuo o degeneran la especie humana, así como las adoptadas para prevenir y combatir la contaminación ambiental, serán después revisadas por el Congreso de la Unión en los casos que le competan."
     },
     {
       "id": "073.XVII",
@@ -409,12 +440,12 @@
       ]
     },
     {
-      "id": "073.p3",
+      "id": "073.p2",
       "tipo": "parrafo",
       "marca": "",
       "apartado": "",
       "fraccion": "",
-      "ruta": "Artículo 73. › párrafo 3",
+      "ruta": "Artículo 73. › párrafo 2",
       "texto": "Las autoridades federales podrán conocer de los delitos del fuero común, cuando éstos tengan conexidad con delitos federales o delitos contra periodistas, personas o instalaciones que afecten, limiten o menoscaben el derecho a la información o las libertades de expresión o imprenta. También podrán conocer de las medidas u órdenes de protección que deriven de violencias de género en contra de las mujeres o de delitos del fuero común relacionados con las violencias de género contra las mujeres, en términos de las leyes correspondientes.",
       "reformas": [
         {
@@ -426,12 +457,12 @@
       ]
     },
     {
-      "id": "073.p4",
+      "id": "073.p3",
       "tipo": "parrafo",
       "marca": "",
       "apartado": "",
       "fraccion": "",
-      "ruta": "Artículo 73. › párrafo 4",
+      "ruta": "Artículo 73. › párrafo 3",
       "texto": "En las materias concurrentes previstas en esta Constitución, las leyes federales establecerán los supuestos en que las autoridades del fuero común podrán conocer y resolver sobre delitos federales;"
     },
     {
@@ -471,12 +502,12 @@
       ]
     },
     {
-      "id": "073.p5",
+      "id": "073.p4",
       "tipo": "parrafo",
       "marca": "",
       "apartado": "",
       "fraccion": "",
-      "ruta": "Artículo 73. › párrafo 5",
+      "ruta": "Artículo 73. › párrafo 4",
       "texto": "XXIII Bis. Para expedir la ley general en materia de seguridad privada, que establezca:"
     },
     {
@@ -887,13 +918,22 @@
       ]
     },
     {
+      "id": "073.p5",
+      "tipo": "parrafo",
+      "marca": "",
+      "apartado": "",
+      "fraccion": "",
+      "ruta": "Artículo 73. › párrafo 5",
+      "texto": "Las entidades federativas participarán en el rendimiento de estas contribuciones especiales, en la proporción que la ley secundaria federal determine. Las legislaturas locales fijarán el porcentaje correspondiente a los Municipios, en sus ingresos por concepto del impuesto sobre energía eléctrica."
+    },
+    {
       "id": "073.p6",
       "tipo": "parrafo",
       "marca": "",
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 6",
-      "texto": "Las entidades federativas participarán en el rendimiento de estas contribuciones especiales, en la proporción que la ley secundaria federal determine. Las legislaturas locales fijarán el porcentaje correspondiente a los Municipios, en sus ingresos por concepto del impuesto sobre energía eléctrica."
+      "texto": "XXIX-A. Para expedir la ley general que establezca los principios y bases en materia de mecanismos alternativos de solución de controversias, con excepción de la materia penal;"
     },
     {
       "id": "073.p7",
@@ -902,7 +942,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 7",
-      "texto": "XXIX-A. Para expedir la ley general que establezca los principios y bases en materia de mecanismos alternativos de solución de controversias, con excepción de la materia penal;"
+      "texto": "XXIX-B. Para legislar sobre las características y uso de la Bandera, Escudo e Himno Nacionales."
     },
     {
       "id": "073.p8",
@@ -911,7 +951,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 8",
-      "texto": "XXIX-B. Para legislar sobre las características y uso de la Bandera, Escudo e Himno Nacionales."
+      "texto": "XXIX-C. Para expedir las leyes que establezcan la concurrencia del Gobierno Federal, de las entidades federativas, de los Municipios y, en su caso, de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de asentamientos humanos, con objeto de cumplir los fines previstos en el párrafo tercero del artículo 27 de esta Constitución, así como en materia de movilidad y seguridad vial;"
     },
     {
       "id": "073.p9",
@@ -920,7 +960,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 9",
-      "texto": "XXIX-C. Para expedir las leyes que establezcan la concurrencia del Gobierno Federal, de las entidades federativas, de los Municipios y, en su caso, de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de asentamientos humanos, con objeto de cumplir los fines previstos en el párrafo tercero del artículo 27 de esta Constitución, así como en materia de movilidad y seguridad vial;"
+      "texto": "XXIX-D. Para expedir leyes sobre planeación nacional del desarrollo económico y social, así como en materia de información estadística y geográfica de interés nacional;"
     },
     {
       "id": "073.p10",
@@ -929,7 +969,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 10",
-      "texto": "XXIX-D. Para expedir leyes sobre planeación nacional del desarrollo económico y social, así como en materia de información estadística y geográfica de interés nacional;"
+      "texto": "XXIX-E. Para expedir leyes para la programación, promoción, concertación y ejecución de acciones de orden económico, especialmente las referentes al abasto y otras que tengan como fin la producción suficiente y oportuna de bienes y servicios, social y nacionalmente necesarios."
     },
     {
       "id": "073.p11",
@@ -938,7 +978,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 11",
-      "texto": "XXIX-E. Para expedir leyes para la programación, promoción, concertación y ejecución de acciones de orden económico, especialmente las referentes al abasto y otras que tengan como fin la producción suficiente y oportuna de bienes y servicios, social y nacionalmente necesarios."
+      "texto": "XXIX-F. Para expedir leyes tendientes a la promoción de la inversión mexicana, la regulación de la inversión extranjera, la transferencia de tecnología y la generación, difusión y aplicación de los conocimientos científicos y tecnológicos que requiere el desarrollo nacional. Asimismo, para legislar en materia de ciencia, tecnología e innovación, estableciendo bases generales de coordinación entre la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, así como la participación de los sectores social y privado, con el objeto de consolidar el Sistema Nacional de Ciencia, Tecnología e Innovación;"
     },
     {
       "id": "073.p12",
@@ -947,7 +987,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 12",
-      "texto": "XXIX-F. Para expedir leyes tendientes a la promoción de la inversión mexicana, la regulación de la inversión extranjera, la transferencia de tecnología y la generación, difusión y aplicación de los conocimientos científicos y tecnológicos que requiere el desarrollo nacional. Asimismo, para legislar en materia de ciencia, tecnología e innovación, estableciendo bases generales de coordinación entre la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, así como la participación de los sectores social y privado, con el objeto de consolidar el Sistema Nacional de Ciencia, Tecnología e Innovación;"
+      "texto": "XXIX-G. Para expedir leyes que establezcan la concurrencia del Gobierno Federal, de los gobiernos de las entidades federativas, de los Municipios y, en su caso, de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de protección al ambiente, preservación y restauración del equilibrio ecológico; y de protección y bienestar de los animales;"
     },
     {
       "id": "073.p13",
@@ -956,7 +996,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 13",
-      "texto": "XXIX-G. Para expedir leyes que establezcan la concurrencia del Gobierno Federal, de los gobiernos de las entidades federativas, de los Municipios y, en su caso, de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de protección al ambiente, preservación y restauración del equilibrio ecológico; y de protección y bienestar de los animales;"
+      "texto": "XXIX-H. Para expedir la ley que instituya el Tribunal Federal de Justicia Administrativa, dotado de plena autonomía para dictar sus fallos, y que establezca su organización, su funcionamiento y los recursos para impugnar sus resoluciones."
     },
     {
       "id": "073.p14",
@@ -965,7 +1005,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 14",
-      "texto": "XXIX-H. Para expedir la ley que instituya el Tribunal Federal de Justicia Administrativa, dotado de plena autonomía para dictar sus fallos, y que establezca su organización, su funcionamiento y los recursos para impugnar sus resoluciones."
+      "texto": "El Tribunal tendrá a su cargo dirimir las controversias que se susciten entre la administración pública federal y los particulares."
     },
     {
       "id": "073.p15",
@@ -974,7 +1014,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 15",
-      "texto": "El Tribunal tendrá a su cargo dirimir las controversias que se susciten entre la administración pública federal y los particulares."
+      "texto": "Asimismo, será el órgano competente para imponer las sanciones a los servidores públicos por las responsabilidades administrativas que la ley determine como graves y a los particulares que participen en actos vinculados con dichas responsabilidades, así como fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Federal o al patrimonio de los entes públicos federales."
     },
     {
       "id": "073.p16",
@@ -983,7 +1023,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 16",
-      "texto": "Asimismo, será el órgano competente para imponer las sanciones a los servidores públicos por las responsabilidades administrativas que la ley determine como graves y a los particulares que participen en actos vinculados con dichas responsabilidades, así como fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Federal o al patrimonio de los entes públicos federales."
+      "texto": "El Tribunal funcionará en Pleno o en Salas Regionales."
     },
     {
       "id": "073.p17",
@@ -992,7 +1032,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 17",
-      "texto": "El Tribunal funcionará en Pleno o en Salas Regionales."
+      "texto": "La Sala Superior del Tribunal se compondrá de dieciséis Magistrados y actuará en Pleno o en Secciones, de las cuales a una corresponderá la resolución de los procedimientos a que se refiere el párrafo tercero de la presente fracción."
     },
     {
       "id": "073.p18",
@@ -1001,7 +1041,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 18",
-      "texto": "La Sala Superior del Tribunal se compondrá de dieciséis Magistrados y actuará en Pleno o en Secciones, de las cuales a una corresponderá la resolución de los procedimientos a que se refiere el párrafo tercero de la presente fracción."
+      "texto": "Los Magistrados de la Sala Superior serán designados por el Presidente de la República y ratificados por el voto de las dos terceras partes de los miembros presentes del Senado de la República o, en sus recesos, por la Comisión Permanente. Durarán en su encargo quince años improrrogables."
     },
     {
       "id": "073.p19",
@@ -1010,7 +1050,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 19",
-      "texto": "Los Magistrados de la Sala Superior serán designados por el Presidente de la República y ratificados por el voto de las dos terceras partes de los miembros presentes del Senado de la República o, en sus recesos, por la Comisión Permanente. Durarán en su encargo quince años improrrogables."
+      "texto": "Los Magistrados de Sala Regional serán designados por el Presidente de la República y ratificados por mayoría de los miembros presentes del Senado de la República o, en sus recesos, por la Comisión Permanente. Durarán en su encargo diez años pudiendo ser considerados para nuevos nombramientos."
     },
     {
       "id": "073.p20",
@@ -1019,7 +1059,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 20",
-      "texto": "Los Magistrados de Sala Regional serán designados por el Presidente de la República y ratificados por mayoría de los miembros presentes del Senado de la República o, en sus recesos, por la Comisión Permanente. Durarán en su encargo diez años pudiendo ser considerados para nuevos nombramientos."
+      "texto": "Los Magistrados sólo podrán ser removidos de sus cargos por las causas graves que señale la ley."
     },
     {
       "id": "073.p21",
@@ -1028,7 +1068,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 21",
-      "texto": "Los Magistrados sólo podrán ser removidos de sus cargos por las causas graves que señale la ley."
+      "texto": "XXIX-I. Para expedir leyes que establezcan las bases sobre las cuales la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, coordinarán sus acciones en materia de protección civil;"
     },
     {
       "id": "073.p22",
@@ -1037,7 +1077,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 22",
-      "texto": "XXIX-I. Para expedir leyes que establezcan las bases sobre las cuales la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, coordinarán sus acciones en materia de protección civil;"
+      "texto": "XXIX-J. Para legislar en materia de cultura física y deporte con objeto de cumplir lo previsto en el artículo 4o. de esta Constitución, estableciendo la concurrencia entre la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias; así como la participación de los sectores social y privado;"
     },
     {
       "id": "073.p23",
@@ -1046,7 +1086,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 23",
-      "texto": "XXIX-J. Para legislar en materia de cultura física y deporte con objeto de cumplir lo previsto en el artículo 4o. de esta Constitución, estableciendo la concurrencia entre la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias; así como la participación de los sectores social y privado;"
+      "texto": "XXIX-K. Para expedir leyes en materia de turismo, estableciendo las bases generales de coordinación de las facultades concurrentes entre la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, así como la participación de los sectores social y privado;"
     },
     {
       "id": "073.p24",
@@ -1055,7 +1095,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 24",
-      "texto": "XXIX-K. Para expedir leyes en materia de turismo, estableciendo las bases generales de coordinación de las facultades concurrentes entre la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, así como la participación de los sectores social y privado;"
+      "texto": "XXIX-L. Para expedir leyes que establezcan la concurrencia del gobierno federal, de los gobiernos de las entidades federativas y de los municipios, en el ámbito de sus respectivas competencias, en materia de pesca y acuacultura, así como la participación de los sectores social y privado, y"
     },
     {
       "id": "073.p25",
@@ -1064,7 +1104,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 25",
-      "texto": "XXIX-L. Para expedir leyes que establezcan la concurrencia del gobierno federal, de los gobiernos de las entidades federativas y de los municipios, en el ámbito de sus respectivas competencias, en materia de pesca y acuacultura, así como la participación de los sectores social y privado, y"
+      "texto": "XXIX-M. Para expedir leyes en materia de seguridad nacional, estableciendo los requisitos y límites a las investigaciones correspondientes."
     },
     {
       "id": "073.p26",
@@ -1073,7 +1113,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 26",
-      "texto": "XXIX-M. Para expedir leyes en materia de seguridad nacional, estableciendo los requisitos y límites a las investigaciones correspondientes."
+      "texto": "XXIX-N. Para expedir leyes en materia de constitución, organización, funcionamiento y extinción de las sociedades cooperativas. Estas leyes establecerán las bases para la concurrencia en materia de fomento y desarrollo sustentable de la actividad cooperativa de la Federación, entidades federativas, Municipios y, en su caso, demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias;"
     },
     {
       "id": "073.p27",
@@ -1082,7 +1122,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 27",
-      "texto": "XXIX-N. Para expedir leyes en materia de constitución, organización, funcionamiento y extinción de las sociedades cooperativas. Estas leyes establecerán las bases para la concurrencia en materia de fomento y desarrollo sustentable de la actividad cooperativa de la Federación, entidades federativas, Municipios y, en su caso, demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias;"
+      "texto": "XXIX-Ñ. Para expedir leyes que establezcan las bases sobre las cuales la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, coordinarán sus acciones en materia de cultura, salvo lo dispuesto en la fracción XXV de este artículo. Asimismo, establecerán los mecanismos de participación de los sectores social y privado, con objeto de cumplir los fines previstos en el párrafo décimo segundo del artículo 4o. de esta Constitución."
     },
     {
       "id": "073.p28",
@@ -1091,7 +1131,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 28",
-      "texto": "XXIX-Ñ. Para expedir leyes que establezcan las bases sobre las cuales la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, coordinarán sus acciones en materia de cultura, salvo lo dispuesto en la fracción XXV de este artículo. Asimismo, establecerán los mecanismos de participación de los sectores social y privado, con objeto de cumplir los fines previstos en el párrafo décimo segundo del artículo 4o. de esta Constitución."
+      "texto": "XXIX-O. Para legislar en materia de protección de datos personales en posesión de particulares."
     },
     {
       "id": "073.p29",
@@ -1100,7 +1140,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 29",
-      "texto": "XXIX-O. Para legislar en materia de protección de datos personales en posesión de particulares."
+      "texto": "XXIX-P. Expedir leyes que establezcan la concurrencia de la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de derechos de niñas, niños y adolescentes, velando en todo momento por el interés superior de los mismos, así como en materia de formación y desarrollo integral de la juventud, cumpliendo con los tratados internacionales de la materia de los que México sea parte;"
     },
     {
       "id": "073.p30",
@@ -1109,7 +1149,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 30",
-      "texto": "XXIX-P. Expedir leyes que establezcan la concurrencia de la Federación, las entidades federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de derechos de niñas, niños y adolescentes, velando en todo momento por el interés superior de los mismos, así como en materia de formación y desarrollo integral de la juventud, cumpliendo con los tratados internacionales de la materia de los que México sea parte;"
+      "texto": "XXIX-Q. Para legislar sobre iniciativa ciudadana y consultas populares."
     },
     {
       "id": "073.p31",
@@ -1118,7 +1158,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 31",
-      "texto": "XXIX-Q. Para legislar sobre iniciativa ciudadana y consultas populares."
+      "texto": "XXIX-R. Para expedir las leyes generales que armonicen y homologuen la organización y el funcionamiento de los registros civiles, los registros públicos inmobiliarios y de personas morales de las entidades federativas y los catastros municipales;"
     },
     {
       "id": "073.p32",
@@ -1127,7 +1167,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 32",
-      "texto": "XXIX-R. Para expedir las leyes generales que armonicen y homologuen la organización y el funcionamiento de los registros civiles, los registros públicos inmobiliarios y de personas morales de las entidades federativas y los catastros municipales;"
+      "texto": "XXIX-S. Para expedir las leyes generales reglamentarias que desarrollen los principios y bases en materia de transparencia gubernamental, acceso a la información y protección de datos personales en posesión de las autoridades, entidades, órganos y organismos gubernamentales de todos los niveles de gobierno."
     },
     {
       "id": "073.p33",
@@ -1136,7 +1176,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 33",
-      "texto": "XXIX-S. Para expedir las leyes generales reglamentarias que desarrollen los principios y bases en materia de transparencia gubernamental, acceso a la información y protección de datos personales en posesión de las autoridades, entidades, órganos y organismos gubernamentales de todos los niveles de gobierno."
+      "texto": "XXIX-T. Para expedir la ley general que establezca la organización y administración homogénea de los archivos de la Federación, de las entidades federativas, de los Municipios y de las demarcaciones territoriales de la Ciudad de México, y determine las bases de organización y funcionamiento del Sistema Nacional de Archivos."
     },
     {
       "id": "073.p34",
@@ -1145,7 +1185,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 34",
-      "texto": "XXIX-T. Para expedir la ley general que establezca la organización y administración homogénea de los archivos de la Federación, de las entidades federativas, de los Municipios y de las demarcaciones territoriales de la Ciudad de México, y determine las bases de organización y funcionamiento del Sistema Nacional de Archivos."
+      "texto": "XXIX-U. Para expedir las leyes generales que distribuyan competencias entre la Federación y las entidades federativas en materias de partidos políticos; organismos electorales, y procesos electorales, conforme a las bases previstas en esta Constitución."
     },
     {
       "id": "073.p35",
@@ -1154,7 +1194,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 35",
-      "texto": "XXIX-U. Para expedir las leyes generales que distribuyan competencias entre la Federación y las entidades federativas en materias de partidos políticos; organismos electorales, y procesos electorales, conforme a las bases previstas en esta Constitución."
+      "texto": "XXIX-V. Para expedir la ley general que distribuya competencias entre los órdenes de gobierno para establecer las responsabilidades administrativas de los servidores públicos, sus obligaciones, las sanciones aplicables por los actos u omisiones en que éstos incurran y las que correspondan a los particulares vinculados con faltas administrativas graves que al efecto prevea, así como los procedimientos para su aplicación."
     },
     {
       "id": "073.p36",
@@ -1163,7 +1203,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 36",
-      "texto": "XXIX-V. Para expedir la ley general que distribuya competencias entre los órdenes de gobierno para establecer las responsabilidades administrativas de los servidores públicos, sus obligaciones, las sanciones aplicables por los actos u omisiones en que éstos incurran y las que correspondan a los particulares vinculados con faltas administrativas graves que al efecto prevea, así como los procedimientos para su aplicación."
+      "texto": "XXIX-W. Para expedir leyes en materia de responsabilidad hacendaria que tengan por objeto el manejo sostenible de las finanzas públicas en la Federación, los Estados, Municipios y el Distrito Federal, con base en el principio establecido en el párrafo segundo del artículo 25;"
     },
     {
       "id": "073.p37",
@@ -1172,7 +1212,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 37",
-      "texto": "XXIX-W. Para expedir leyes en materia de responsabilidad hacendaria que tengan por objeto el manejo sostenible de las finanzas públicas en la Federación, los Estados, Municipios y el Distrito Federal, con base en el principio establecido en el párrafo segundo del artículo 25;"
+      "texto": "XXIX-X. Para expedir la ley general que establezca la concurrencia de la federación, las entidades federativas, los municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de derechos de las víctimas."
     },
     {
       "id": "073.p38",
@@ -1181,7 +1221,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 38",
-      "texto": "XXIX-X. Para expedir la ley general que establezca la concurrencia de la federación, las entidades federativas, los municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, en materia de derechos de las víctimas."
+      "texto": "XXIX-Y. Para expedir la ley nacional que establezca los principios y obligaciones a los que deberán sujetarse los órdenes de gobierno, en materia de simplificación administrativa y digitalización de trámites y servicios, buenas prácticas regulatorias, desarrollo y fortalecimiento de capacidades tecnológicas públicas;"
     },
     {
       "id": "073.p39",
@@ -1190,15 +1230,6 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 73. › párrafo 39",
-      "texto": "XXIX-Y. Para expedir la ley nacional que establezca los principios y obligaciones a los que deberán sujetarse los órdenes de gobierno, en materia de simplificación administrativa y digitalización de trámites y servicios, buenas prácticas regulatorias, desarrollo y fortalecimiento de capacidades tecnológicas públicas;"
-    },
-    {
-      "id": "073.p40",
-      "tipo": "parrafo",
-      "marca": "",
-      "apartado": "",
-      "fraccion": "",
-      "ruta": "Artículo 73. › párrafo 40",
       "texto": "XXIX-Z. Para expedir la ley general que establezca los principios y bases a los que deberán sujetarse los órdenes de gobierno, en el ámbito de su respectiva competencia, en materia de justicia cívica e itinerante, y",
       "reformas": [
         {
