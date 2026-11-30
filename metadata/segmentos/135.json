@@ -19,6 +19,12 @@
           "fechas": [
             "1966-10-21"
           ]
+        },
+        {
+          "nota": "Reformado DOF 29-01-2016",
+          "fechas": [
+            "2016-01-29"
+          ]
         }
       ]
     },
@@ -29,7 +35,7 @@
       "apartado": "",
       "fraccion": "",
       "ruta": "Artículo 135. › párrafo 2",
-      "texto": "Reformado DOF 29-01-2016 El Congreso de la Unión o la Comisión Permanente en su caso, harán el cómputo de los votos de las Legislaturas y la declaración de haber sido aprobadas las adiciones o reformas.",
+      "texto": "El Congreso de la Unión o la Comisión Permanente en su caso, harán el cómputo de los votos de las Legislaturas y la declaración de haber sido aprobadas las adiciones o reformas.",
       "reformas": [
         {
           "nota": "Párrafo adicionado DOF 21-10-1966",

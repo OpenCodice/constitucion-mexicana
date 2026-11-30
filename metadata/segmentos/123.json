@@ -544,6 +544,31 @@
           "fechas": [
             "1978-01-13"
           ]
+        },
+        {
+          "nota": "Numeral adicionado DOF 27-06-1990",
+          "fechas": [
+            "1990-06-27"
+          ]
+        },
+        {
+          "nota": "Párrafo reformado DOF 08-10-1974, 29-01-2016",
+          "fechas": [
+            "1974-10-08",
+            "2016-01-29"
+          ]
+        },
+        {
+          "nota": "Párrafo reformado DOF 24-08-2009",
+          "fechas": [
+            "2009-08-24"
+          ]
+        },
+        {
+          "nota": "Párrafo reformado DOF 29-01-2016",
+          "fechas": [
+            "2016-01-29"
+          ]
         }
       ]
     },
@@ -768,7 +793,15 @@
       "apartado": "A",
       "fraccion": "XXXI",
       "ruta": "Artículo 123. › Apartado A › Fracción XXXI › inciso a)",
-      "texto": "a) Ramas industriales y servicios.\n\nEncabezado de inciso reformado DOF 27-06-1990"
+      "texto": "a) Ramas industriales y servicios.",
+      "reformas": [
+        {
+          "nota": "Encabezado de inciso reformado DOF 27-06-1990",
+          "fechas": [
+            "1990-06-27"
+          ]
+        }
+      ]
     },
     {
       "id": "123.A.XXXI.1",
@@ -967,36 +1000,6 @@
       "fraccion": "XXXI",
       "ruta": "Artículo 123. › Apartado A › Fracción XXXI › 22.",
       "texto": "22. Servicios de banca y crédito."
-    },
-    {
-      "id": "123.p5",
-      "tipo": "parrafo",
-      "marca": "",
-      "apartado": "A",
-      "fraccion": "",
-      "ruta": "Artículo 123. › Apartado A › párrafo 5",
-      "texto": "Numeral adicionado DOF 27-06-1990",
-      "reformas": [
-        {
-          "nota": "Párrafo reformado DOF 08-10-1974, 29-01-2016",
-          "fechas": [
-            "1974-10-08",
-            "2016-01-29"
-          ]
-        },
-        {
-          "nota": "Párrafo reformado DOF 24-08-2009",
-          "fechas": [
-            "2009-08-24"
-          ]
-        },
-        {
-          "nota": "Párrafo reformado DOF 29-01-2016",
-          "fechas": [
-            "2016-01-29"
-          ]
-        }
-      ]
     },
     {
       "id": "123.A.XXXI.b",
@@ -1210,21 +1213,21 @@
       ]
     },
     {
+      "id": "123.p5",
+      "tipo": "parrafo",
+      "marca": "",
+      "apartado": "B",
+      "fraccion": "",
+      "ruta": "Artículo 123. › Apartado B › párrafo 5",
+      "texto": "XI (sic 05-12-1960). Los trabajadores sólo podrán ser suspendidos o cesados por causa justificada, en los términos que fije la ley."
+    },
+    {
       "id": "123.p6",
       "tipo": "parrafo",
       "marca": "",
       "apartado": "B",
       "fraccion": "",
       "ruta": "Artículo 123. › Apartado B › párrafo 6",
-      "texto": "XI (sic 05-12-1960). Los trabajadores sólo podrán ser suspendidos o cesados por causa justificada, en los términos que fije la ley."
-    },
-    {
-      "id": "123.p7",
-      "tipo": "parrafo",
-      "marca": "",
-      "apartado": "B",
-      "fraccion": "",
-      "ruta": "Artículo 123. › Apartado B › párrafo 7",
       "texto": "En caso de separación injustificada tendrá derecho a optar por la reinstalación en su trabajo o por la indemnización correspondiente, previo el procedimiento legal. En los casos de supresión de plazas, los trabajadores afectados tendrán derecho a que se les otorgue otra equivalente a la suprimida o a la indemnización de ley;",
       "reformas": [
         {
@@ -1392,12 +1395,12 @@
       ]
     },
     {
-      "id": "123.p8",
+      "id": "123.p7",
       "tipo": "parrafo",
       "marca": "",
       "apartado": "B",
       "fraccion": "",
-      "ruta": "Artículo 123. › Apartado B › párrafo 8",
+      "ruta": "Artículo 123. › Apartado B › párrafo 7",
       "texto": "XIII bis. El banco central y las entidades de la Administración Pública Federal que formen parte del sistema bancario mexicano regirán sus relaciones laborales con sus trabajadores por lo dispuesto en el presente Apartado."
     },
     {
